@@ -1,0 +1,10703 @@
+15556298 - EMEI COMUNITARIA PACOVAL
+
+SSID: Administrativo
+Senha: 1555629815556298
+
+SSID: Pedagogico
+Senha: 8926555189265551
+
+SSID: Visitantes
+Senha: emei15556298
+----------------------------------------
+
+15005615 - EMEI F FLAVIA MORAES
+
+SSID: Administrativo
+Senha: 1500561515005615
+
+SSID: Pedagogico
+Senha: 5165005151650051
+
+SSID: Visitantes
+Senha: emei15005615
+----------------------------------------
+
+15006301 - EMEI PROF CONSTANCIA TOMAZIA DOS SANTOS
+
+SSID: Administrativo
+Senha: 1500630115006301
+
+SSID: Pedagogico
+Senha: 1036005110360051
+
+SSID: Visitantes
+Senha: emei15006301
+----------------------------------------
+
+15535070 - EMEI F JESUS CONOSCO
+
+SSID: Administrativo
+Senha: 1553507015535070
+
+SSID: Pedagogico
+Senha: 0705355107053551
+
+SSID: Visitantes
+Senha: emei15535070
+----------------------------------------
+
+15556123 - EMEI F RITA FERNANDES DE ALMEIDA
+
+SSID: Administrativo
+Senha: 1555612315556123
+
+SSID: Pedagogico
+Senha: 3216555132165551
+
+SSID: Visitantes
+Senha: emei15556123
+----------------------------------------
+
+15005593 - EMEI F CHAPEUZINHO VERMELHO
+
+SSID: Administrativo
+Senha: 1500559315005593
+
+SSID: Pedagogico
+Senha: 3955005139550051
+
+SSID: Visitantes
+Senha: emei15005593
+----------------------------------------
+
+15005739 - EMEI F LUZIA MICHEL
+
+SSID: Administrativo
+Senha: 1500573915005739
+
+SSID: Pedagogico
+Senha: 9375005193750051
+
+SSID: Visitantes
+Senha: emei15005739
+----------------------------------------
+
+15005747 - EMEI PROFESSORA MARIA COSTA DOMINGUES
+
+SSID: Administrativo
+Senha: 1500574715005747
+
+SSID: Pedagogico
+Senha: 7475005174750051
+
+SSID: Visitantes
+Senha: emei15005747
+----------------------------------------
+
+15005801 - EMEI F EMANUEL
+
+SSID: Administrativo
+Senha: 1500580115005801
+
+SSID: Pedagogico
+Senha: 1085005110850051
+
+SSID: Visitantes
+Senha: emei15005801
+----------------------------------------
+
+15006930 - EMEI F SANTA RITA DE CASSIA I
+
+SSID: Administrativo
+Senha: 1500693015006930
+
+SSID: Pedagogico
+Senha: 0396005103960051
+
+SSID: Visitantes
+Senha: emei15006930
+----------------------------------------
+
+15156443 - EMEI PROF FERDELICIA FERREIRA
+
+SSID: Administrativo
+Senha: 1515644315156443
+
+SSID: Pedagogico
+Senha: 3446515134465151
+
+SSID: Visitantes
+Senha: emei15156443
+----------------------------------------
+
+15172970 - EMEI F TIAGO OLIVEIRA
+
+SSID: Administrativo
+Senha: 1517297015172970
+
+SSID: Pedagogico
+Senha: 0792715107927151
+
+SSID: Visitantes
+Senha: emei15172970
+----------------------------------------
+
+15005356 - EMEI F MARIO BATISTA DE MACEDO
+
+SSID: Administrativo
+Senha: 1500535615005356
+
+SSID: Pedagogico
+Senha: 6535005165350051
+
+SSID: Visitantes
+Senha: emei15005356
+----------------------------------------
+
+15005771 - EMEF VEREADOR JOAQUIM VALENTE
+
+SSID: Administrativo
+Senha: 1500577115005771
+
+SSID: Pedagogico
+Senha: 1775005117750051
+
+SSID: Visitantes
+Senha: emef15005771
+----------------------------------------
+
+15005887 - EMEI F IZOLINA DASSUNCAO LOPES VALENTE
+
+SSID: Administrativo
+Senha: 1500588715005887
+
+SSID: Pedagogico
+Senha: 7885005178850051
+
+SSID: Visitantes
+Senha: emei15005887
+----------------------------------------
+
+15005950 - EMEI E F JOSE FARIAS
+
+SSID: Administrativo
+Senha: 1500595015005950
+
+SSID: Pedagogico
+Senha: 0595005105950051
+
+SSID: Visitantes
+Senha: emei15005950
+----------------------------------------
+
+15005968 - EMEI F JOSE PORFIRIO
+
+SSID: Administrativo
+Senha: 1500596815005968
+
+SSID: Pedagogico
+Senha: 8695005186950051
+
+SSID: Visitantes
+Senha: emei15005968
+----------------------------------------
+
+15005089 - EMEF ETERIO TEIXEIRA
+
+SSID: Administrativo
+Senha: 1500508915005089
+
+SSID: Pedagogico
+Senha: 9805005198050051
+
+SSID: Visitantes
+Senha: emef15005089
+----------------------------------------
+
+15006220 - EMEI E F NOSSA SENHORA DA CONCEICAO I
+
+SSID: Administrativo
+Senha: 1500622015006220
+
+SSID: Pedagogico
+Senha: 0226005102260051
+
+SSID: Visitantes
+Senha: emei15006220
+----------------------------------------
+
+15005275 - EMEI F JORGE SADALA
+
+SSID: Administrativo
+Senha: 1500527515005275
+
+SSID: Pedagogico
+Senha: 5725005157250051
+
+SSID: Visitantes
+Senha: emei15005275
+----------------------------------------
+
+15006107 - EMEI F NOR MICHEL GANTUSS
+
+SSID: Administrativo
+Senha: 1500610715006107
+
+SSID: Pedagogico
+Senha: 7016005170160051
+
+SSID: Visitantes
+Senha: emei15006107
+----------------------------------------
+
+15577848 - EMEI E F DULCINEIA CAMPOS DOS SANTOS SA
+
+SSID: Administrativo
+Senha: 1557784815577848
+
+SSID: Pedagogico
+Senha: 8487755184877551
+
+SSID: Visitantes
+Senha: emei15577848
+----------------------------------------
+
+15006492 - EMEI F SANTA LUZIA I
+
+SSID: Administrativo
+Senha: 1500649215006492
+
+SSID: Pedagogico
+Senha: 2946005129460051
+
+SSID: Visitantes
+Senha: emei15006492
+----------------------------------------
+
+15156435 - EMEI E F PROF MARIA BARRETO VINHOTE
+
+SSID: Administrativo
+Senha: 1515643515156435
+
+SSID: Pedagogico
+Senha: 5346515153465151
+
+SSID: Visitantes
+Senha: emei15156435
+----------------------------------------
+
+15005755 - EMEF PROF VERIDIANA DE OLIVEIRA CORREA
+
+SSID: Administrativo
+Senha: 1500575515005755
+
+SSID: Pedagogico
+Senha: 5575005155750051
+
+SSID: Visitantes
+Senha: emef15005755
+----------------------------------------
+
+15544567 - EMEI F NOVA ESPERANCA I
+
+SSID: Administrativo
+Senha: 1554456715544567
+
+SSID: Pedagogico
+Senha: 7654455176544551
+
+SSID: Visitantes
+Senha: emei15544567
+----------------------------------------
+
+15553779 - EMEF DRª AURISTELA TAVARES BENTES
+
+SSID: Administrativo
+Senha: 1555377915553779
+
+SSID: Pedagogico
+Senha: 9773555197735551
+
+SSID: Visitantes
+Senha: emef15553779
+----------------------------------------
+
+15568601 - EMEF PROFª FLAVIA SMITH DE MORAES
+
+SSID: Administrativo
+Senha: 1556860115568601
+
+SSID: Pedagogico
+Senha: 1068655110686551
+
+SSID: Visitantes
+Senha: emef15568601
+----------------------------------------
+
+15016730 - EMEF MENDONCA FURTADO
+
+SSID: Administrativo
+Senha: 1501673015016730
+
+SSID: Pedagogico
+Senha: 0376105103761051
+
+SSID: Visitantes
+Senha: emef15016730
+----------------------------------------
+
+15017257 - EMEF SAO GABRIEL
+
+SSID: Administrativo
+Senha: 1501725715017257
+
+SSID: Pedagogico
+Senha: 7527105175271051
+
+SSID: Visitantes
+Senha: emef15017257
+----------------------------------------
+
+15553876 - EEEI PROFESSORA LIDIA DE SOUSA TELES
+
+SSID: Administrativo
+Senha: 1555387615553876
+
+SSID: Pedagogico
+Senha: 6783555167835551
+
+SSID: Visitantes
+Senha: eeei15553876
+----------------------------------------
+
+15016765 - EMEF DR PEDRO BATISTA DE SOUZA
+
+SSID: Administrativo
+Senha: 1501676515016765
+
+SSID: Pedagogico
+Senha: 5676105156761051
+
+SSID: Visitantes
+Senha: emef15016765
+----------------------------------------
+
+15549020 - EMEF FREI CONSTANCIO
+
+SSID: Administrativo
+Senha: 1554902015549020
+
+SSID: Pedagogico
+Senha: 0209455102094551
+
+SSID: Visitantes
+Senha: emef15549020
+----------------------------------------
+
+15016714 - ER C DE ENS FUND NOSSA SENHORA DA CONCEICAO
+
+SSID: Administrativo
+Senha: 1501671415016714
+
+SSID: Pedagogico
+Senha: 4176105141761051
+
+SSID: Visitantes
+Senha: er15016714
+----------------------------------------
+
+15017150 - EMEF PROF IERECE DA SILVA SANTOS
+
+SSID: Administrativo
+Senha: 1501715015017150
+
+SSID: Pedagogico
+Senha: 0517105105171051
+
+SSID: Visitantes
+Senha: emef15017150
+----------------------------------------
+
+15017648 - EMEI E F PROF ANTONIO GOMES MOREIRA JUNIOR
+
+SSID: Administrativo
+Senha: 1501764815017648
+
+SSID: Pedagogico
+Senha: 8467105184671051
+
+SSID: Visitantes
+Senha: emei15017648
+----------------------------------------
+
+15533956 - EMEF PROF RAIMUNDO NONATO DOS SANTOS
+
+SSID: Administrativo
+Senha: 1553395615533956
+
+SSID: Pedagogico
+Senha: 6593355165933551
+
+SSID: Visitantes
+Senha: emef15533956
+----------------------------------------
+
+15016749 - EMEF PROF ELEY D ELLERES
+
+SSID: Administrativo
+Senha: 1501674915016749
+
+SSID: Pedagogico
+Senha: 9476105194761051
+
+SSID: Visitantes
+Senha: emef15016749
+----------------------------------------
+
+15549038 - ESCOLA MUNICIPAL DE ENSINO INFANTIL E ENSINO FUNDAMENTAL DE MONTE DOURADO
+
+SSID: Administrativo
+Senha: 1554903815549038
+
+SSID: Pedagogico
+Senha: 8309455183094551
+
+SSID: Visitantes
+Senha: escola15549038
+----------------------------------------
+
+15104737 - CRECHE MUNICIPAL VOVO BEZERRA
+
+SSID: Administrativo
+Senha: 1510473715104737
+
+SSID: Pedagogico
+Senha: 7374015173740151
+
+SSID: Visitantes
+Senha: creche15104737
+----------------------------------------
+
+15587460 - EMEI ABAPA
+
+SSID: Administrativo
+Senha: 1558746015587460
+
+SSID: Pedagogico
+Senha: 0647855106478551
+
+SSID: Visitantes
+Senha: emei15587460
+----------------------------------------
+
+15105962 - EMEIF SAO PEDRO
+
+SSID: Administrativo
+Senha: 1510596215105962
+
+SSID: Pedagogico
+Senha: 2695015126950151
+
+SSID: Visitantes
+Senha: emeif15105962
+----------------------------------------
+
+15104761 - EMEIF RUI BARBOSA
+
+SSID: Administrativo
+Senha: 1510476115104761
+
+SSID: Pedagogico
+Senha: 1674015116740151
+
+SSID: Visitantes
+Senha: emeif15104761
+----------------------------------------
+
+15104788 - EMEIF ESTHER DE FIGUEIREDO FERRAZ
+
+SSID: Administrativo
+Senha: 1510478815104788
+
+SSID: Pedagogico
+Senha: 8874015188740151
+
+SSID: Visitantes
+Senha: emeif15104788
+----------------------------------------
+
+15105148 - EMEIF ONEIDE DE SOUZA TAVARES
+
+SSID: Administrativo
+Senha: 1510514815105148
+
+SSID: Pedagogico
+Senha: 8415015184150151
+
+SSID: Visitantes
+Senha: emeif15105148
+----------------------------------------
+
+15172740 - CRECHE MUNICIPAL SANTA BENEDITA
+
+SSID: Administrativo
+Senha: 1517274015172740
+
+SSID: Pedagogico
+Senha: 0472715104727151
+
+SSID: Visitantes
+Senha: creche15172740
+----------------------------------------
+
+15174107 - CRECHE MUNICIPAL IRMA VITALINA MARIA GONTIJO
+
+SSID: Administrativo
+Senha: 1517410715174107
+
+SSID: Pedagogico
+Senha: 7014715170147151
+
+SSID: Visitantes
+Senha: creche15174107
+----------------------------------------
+
+15104885 - EMEIF DA FRATERNIDADE ANTONIO INACIO DE LUCENA
+
+SSID: Administrativo
+Senha: 1510488515104885
+
+SSID: Pedagogico
+Senha: 5884015158840151
+
+SSID: Visitantes
+Senha: emeif15104885
+----------------------------------------
+
+15104982 - EMEIF DEODORO DA FONSECA
+
+SSID: Administrativo
+Senha: 1510498215104982
+
+SSID: Pedagogico
+Senha: 2894015128940151
+
+SSID: Visitantes
+Senha: emeif15104982
+----------------------------------------
+
+15105024 - EMEF PROF ANTONIO GONDIM LINS
+
+SSID: Administrativo
+Senha: 1510502415105024
+
+SSID: Pedagogico
+Senha: 4205015142050151
+
+SSID: Visitantes
+Senha: emef15105024
+----------------------------------------
+
+15105059 - EMEF SAINT CLAIR PASSARINHO
+
+SSID: Administrativo
+Senha: 1510505915105059
+
+SSID: Pedagogico
+Senha: 9505015195050151
+
+SSID: Visitantes
+Senha: emef15105059
+----------------------------------------
+
+15105172 - EMEI F PRINCESA DO XINGU
+
+SSID: Administrativo
+Senha: 1510517215105172
+
+SSID: Pedagogico
+Senha: 2715015127150151
+
+SSID: Visitantes
+Senha: emei15105172
+----------------------------------------
+
+15105229 - EMEF DR OCTACILIO LINO
+
+SSID: Administrativo
+Senha: 1510522915105229
+
+SSID: Pedagogico
+Senha: 9225015192250151
+
+SSID: Visitantes
+Senha: emef15105229
+----------------------------------------
+
+15165035 - EMEF SEBASTIAO DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 1516503515165035
+
+SSID: Pedagogico
+Senha: 5305615153056151
+
+SSID: Visitantes
+Senha: emef15165035
+----------------------------------------
+
+15105261 - EMEF CARLOS LEOCARPIO SOARES
+
+SSID: Administrativo
+Senha: 1510526115105261
+
+SSID: Pedagogico
+Senha: 1625015116250151
+
+SSID: Visitantes
+Senha: emef15105261
+----------------------------------------
+
+15105369 - EMEF JOAO RODRIGUES DA SILVA
+
+SSID: Administrativo
+Senha: 1510536915105369
+
+SSID: Pedagogico
+Senha: 9635015196350151
+
+SSID: Visitantes
+Senha: emef15105369
+----------------------------------------
+
+15560520 - EMEI GIRASSOL
+
+SSID: Administrativo
+Senha: 1556052015560520
+
+SSID: Pedagogico
+Senha: 0250655102506551
+
+SSID: Visitantes
+Senha: emei15560520
+----------------------------------------
+
+15105415 - EMEIF NOVA COLINA
+
+SSID: Administrativo
+Senha: 1510541515105415
+
+SSID: Pedagogico
+Senha: 5145015151450151
+
+SSID: Visitantes
+Senha: emeif15105415
+----------------------------------------
+
+15105822 - EMEI F JOSE DE ALENCAR
+
+SSID: Administrativo
+Senha: 1510582215105822
+
+SSID: Pedagogico
+Senha: 2285015122850151
+
+SSID: Visitantes
+Senha: emei15105822
+----------------------------------------
+
+15105890 - EMEIF PROFESSORA NAIR DE NAZARE LEMOS
+
+SSID: Administrativo
+Senha: 1510589015105890
+
+SSID: Pedagogico
+Senha: 0985015109850151
+
+SSID: Visitantes
+Senha: emeif15105890
+----------------------------------------
+
+15105903 - EMEF NOSSA SENHORA APARECIDA
+
+SSID: Administrativo
+Senha: 1510590315105903
+
+SSID: Pedagogico
+Senha: 3095015130950151
+
+SSID: Visitantes
+Senha: emef15105903
+----------------------------------------
+
+15105938 - EMEIF PROF MARIA FARIAS FERREIRA
+
+SSID: Administrativo
+Senha: 1510593815105938
+
+SSID: Pedagogico
+Senha: 8395015183950151
+
+SSID: Visitantes
+Senha: emeif15105938
+----------------------------------------
+
+15159671 - EMEF PAULO BENICIO DOS SANTOS
+
+SSID: Administrativo
+Senha: 1515967115159671
+
+SSID: Pedagogico
+Senha: 1769515117695151
+
+SSID: Visitantes
+Senha: emef15159671
+----------------------------------------
+
+15163148 - EMEIF RAIMUNDO MARIO CASTELO SANTANA
+
+SSID: Administrativo
+Senha: 1516314815163148
+
+SSID: Pedagogico
+Senha: 8413615184136151
+
+SSID: Visitantes
+Senha: emeif15163148
+----------------------------------------
+
+15106063 - CRECHE MUNICIPAL PASTOR RAYMUNDO MARQUES MARINHO
+
+SSID: Administrativo
+Senha: 1510606315106063
+
+SSID: Pedagogico
+Senha: 3606015136060151
+
+SSID: Visitantes
+Senha: creche15106063
+----------------------------------------
+
+15174280 - EMEIF PROF M CELESTE VIEIRA DA SILVA
+
+SSID: Administrativo
+Senha: 1517428015174280
+
+SSID: Pedagogico
+Senha: 0824715108247151
+
+SSID: Visitantes
+Senha: emeif15174280
+----------------------------------------
+
+15118002 - EMEF PROF RILZA MARIA DE MOURA ACACIO
+
+SSID: Administrativo
+Senha: 1511800215118002
+
+SSID: Pedagogico
+Senha: 2008115120081151
+
+SSID: Visitantes
+Senha: emef15118002
+----------------------------------------
+
+15140417 - EMEF ARTUR TEIXEIRA
+
+SSID: Administrativo
+Senha: 1514041715140417
+
+SSID: Pedagogico
+Senha: 7140415171404151
+
+SSID: Visitantes
+Senha: emef15140417
+----------------------------------------
+
+15163156 - EMEI PROFESSOR UBIRAJARA MARQUES UMBUZEIRO
+
+SSID: Administrativo
+Senha: 1516315615163156
+
+SSID: Pedagogico
+Senha: 6513615165136151
+
+SSID: Visitantes
+Senha: emei15163156
+----------------------------------------
+
+15165523 - CRECHE MUNICIPAL VEREADOR ADEMAR TEIXEIRA
+
+SSID: Administrativo
+Senha: 1516552315165523
+
+SSID: Pedagogico
+Senha: 3255615132556151
+
+SSID: Visitantes
+Senha: creche15165523
+----------------------------------------
+
+15169782 - EMEF SANTA BENEDITA
+
+SSID: Administrativo
+Senha: 1516978215169782
+
+SSID: Pedagogico
+Senha: 2879615128796151
+
+SSID: Visitantes
+Senha: emef15169782
+----------------------------------------
+
+15172759 - EMEF RAIMUNDA RODRIGUES MOTA
+
+SSID: Administrativo
+Senha: 1517275915172759
+
+SSID: Pedagogico
+Senha: 9572715195727151
+
+SSID: Visitantes
+Senha: emef15172759
+----------------------------------------
+
+15172821 - CRECHE MUNICIPAL PARAISO INFANTIL
+
+SSID: Administrativo
+Senha: 1517282115172821
+
+SSID: Pedagogico
+Senha: 1282715112827151
+
+SSID: Visitantes
+Senha: creche15172821
+----------------------------------------
+
+15175120 - EMEI SANTA ANA
+
+SSID: Administrativo
+Senha: 1517512015175120
+
+SSID: Pedagogico
+Senha: 0215715102157151
+
+SSID: Visitantes
+Senha: emei15175120
+----------------------------------------
+
+15227006 - CRECHE PROFESSORA ALDENIRA CASTELO SANTANA
+
+SSID: Administrativo
+Senha: 1522700615227006
+
+SSID: Pedagogico
+Senha: 6007225160072251
+
+SSID: Visitantes
+Senha: creche15227006
+----------------------------------------
+
+15227200 - EMEI PROFESSORA MARIA CARMELIA FURTADO DA ROCHA
+
+SSID: Administrativo
+Senha: 1522720015227200
+
+SSID: Pedagogico
+Senha: 0027225100272251
+
+SSID: Visitantes
+Senha: emei15227200
+----------------------------------------
+
+15560473 - CRECHE SAO SEBASTIAO
+
+SSID: Administrativo
+Senha: 1556047315560473
+
+SSID: Pedagogico
+Senha: 3740655137406551
+
+SSID: Visitantes
+Senha: creche15560473
+----------------------------------------
+
+15560490 - CRECHE MUNICIPAL RUTH PASSARINHO
+
+SSID: Administrativo
+Senha: 1556049015560490
+
+SSID: Pedagogico
+Senha: 0940655109406551
+
+SSID: Visitantes
+Senha: creche15560490
+----------------------------------------
+
+15560503 - CRECHE JARDIM PRIMAVERA
+
+SSID: Administrativo
+Senha: 1556050315560503
+
+SSID: Pedagogico
+Senha: 3050655130506551
+
+SSID: Visitantes
+Senha: creche15560503
+----------------------------------------
+
+15560511 - CRECHE IRMA SERAFINA
+
+SSID: Administrativo
+Senha: 1556051115560511
+
+SSID: Pedagogico
+Senha: 1150655111506551
+
+SSID: Visitantes
+Senha: creche15560511
+----------------------------------------
+
+15563820 - EMEI F JOAO E MARIA
+
+SSID: Administrativo
+Senha: 1556382015563820
+
+SSID: Pedagogico
+Senha: 0283655102836551
+
+SSID: Visitantes
+Senha: emei15563820
+----------------------------------------
+
+15572854 - EMEIF GETULIO VARGAS
+
+SSID: Administrativo
+Senha: 1557285415572854
+
+SSID: Pedagogico
+Senha: 4582755145827551
+
+SSID: Visitantes
+Senha: emeif15572854
+----------------------------------------
+
+15575349 - EMEF GERALDO EMIDIO BEZERRA
+
+SSID: Administrativo
+Senha: 1557534915575349
+
+SSID: Pedagogico
+Senha: 9435755194357551
+
+SSID: Visitantes
+Senha: emef15575349
+----------------------------------------
+
+15580172 - EMEIF CACHOEIRA DA SERRA
+
+SSID: Administrativo
+Senha: 1558017215580172
+
+SSID: Pedagogico
+Senha: 2710855127108551
+
+SSID: Visitantes
+Senha: emeif15580172
+----------------------------------------
+
+15584372 - EMEI AZIMAR ALMEIDA
+
+SSID: Administrativo
+Senha: 1558437215584372
+
+SSID: Pedagogico
+Senha: 2734855127348551
+
+SSID: Visitantes
+Senha: emei15584372
+----------------------------------------
+
+15104826 - ESCOLA SESI ALTAMIRA
+
+SSID: Administrativo
+Senha: 1510482615104826
+
+SSID: Pedagogico
+Senha: 6284015162840151
+
+SSID: Visitantes
+Senha: escola15104826
+----------------------------------------
+
+15584380 - EMEIF DR ULYSSES GUIMARAES
+
+SSID: Administrativo
+Senha: 1558438015584380
+
+SSID: Pedagogico
+Senha: 0834855108348551
+
+SSID: Visitantes
+Senha: emeif15584380
+----------------------------------------
+
+15172783 - EMEIF MARIA LUIZA DA SILVA HOLANDA
+
+SSID: Administrativo
+Senha: 1517278315172783
+
+SSID: Pedagogico
+Senha: 3872715138727151
+
+SSID: Visitantes
+Senha: emeif15172783
+----------------------------------------
+
+15587452 - CRECHE MUNICIPAL CONHECER
+
+SSID: Administrativo
+Senha: 1558745215587452
+
+SSID: Pedagogico
+Senha: 2547855125478551
+
+SSID: Visitantes
+Senha: creche15587452
+----------------------------------------
+
+15587479 - EMEIF IDEAL
+
+SSID: Administrativo
+Senha: 1558747915587479
+
+SSID: Pedagogico
+Senha: 9747855197478551
+
+SSID: Visitantes
+Senha: emeif15587479
+----------------------------------------
+
+15587487 - EMEIF FLORENCIO FILHO
+
+SSID: Administrativo
+Senha: 1558748715587487
+
+SSID: Pedagogico
+Senha: 7847855178478551
+
+SSID: Visitantes
+Senha: emeif15587487
+----------------------------------------
+
+15587550 - EMEI PROFESSORA EULALIA SOARES DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 1558755015587550
+
+SSID: Pedagogico
+Senha: 0557855105578551
+
+SSID: Visitantes
+Senha: emei15587550
+----------------------------------------
+
+15105555 - EMEF LEO HECK
+
+SSID: Administrativo
+Senha: 1510555515105555
+
+SSID: Pedagogico
+Senha: 5555015155550151
+
+SSID: Visitantes
+Senha: emef15105555
+----------------------------------------
+
+15152022 - UEI SAO JOSE
+
+SSID: Administrativo
+Senha: 1515202215152022
+
+SSID: Pedagogico
+Senha: 2202515122025151
+
+SSID: Visitantes
+Senha: uei15152022
+----------------------------------------
+
+15152324 - UEI CATALINA III
+
+SSID: Administrativo
+Senha: 1515232415152324
+
+SSID: Pedagogico
+Senha: 4232515142325151
+
+SSID: Visitantes
+Senha: uei15152324
+----------------------------------------
+
+15152332 - EMEI PROFA AURORA GUIMARAES VIEIRA
+
+SSID: Administrativo
+Senha: 1515233215152332
+
+SSID: Pedagogico
+Senha: 2332515123325151
+
+SSID: Visitantes
+Senha: emei15152332
+----------------------------------------
+
+15166805 - UEI AURA
+
+SSID: Administrativo
+Senha: 1516680515166805
+
+SSID: Pedagogico
+Senha: 5086615150866151
+
+SSID: Visitantes
+Senha: uei15166805
+----------------------------------------
+
+15166813 - UEI VERDEJANTE
+
+SSID: Administrativo
+Senha: 1516681315166813
+
+SSID: Pedagogico
+Senha: 3186615131866151
+
+SSID: Visitantes
+Senha: uei15166813
+----------------------------------------
+
+15173895 - EMEIF PROFA RENILDES NUNES BATISTA
+
+SSID: Administrativo
+Senha: 1517389515173895
+
+SSID: Pedagogico
+Senha: 5983715159837151
+
+SSID: Visitantes
+Senha: emeif15173895
+----------------------------------------
+
+15174557 - EMEI PROFA RAIMUNDA LUCIA GUERREIRO
+
+SSID: Administrativo
+Senha: 1517455715174557
+
+SSID: Pedagogico
+Senha: 7554715175547151
+
+SSID: Visitantes
+Senha: emei15174557
+----------------------------------------
+
+15175570 - EMEI PROFESSORA ALDAIR NERI LOPES
+
+SSID: Administrativo
+Senha: 1517557015175570
+
+SSID: Pedagogico
+Senha: 0755715107557151
+
+SSID: Visitantes
+Senha: emei15175570
+----------------------------------------
+
+15543234 - EMEI PROFA ANGELICA DO CARMO SANTOS PAIVA
+
+SSID: Administrativo
+Senha: 1554323415543234
+
+SSID: Pedagogico
+Senha: 4323455143234551
+
+SSID: Visitantes
+Senha: emei15543234
+----------------------------------------
+
+15543390 - UEI MONTE ALEGRE
+
+SSID: Administrativo
+Senha: 1554339015543390
+
+SSID: Pedagogico
+Senha: 0933455109334551
+
+SSID: Visitantes
+Senha: uei15543390
+----------------------------------------
+
+15152030 - UEI ALLAN KARDEC
+
+SSID: Administrativo
+Senha: 1515203015152030
+
+SSID: Pedagogico
+Senha: 0302515103025151
+
+SSID: Visitantes
+Senha: uei15152030
+----------------------------------------
+
+15152340 - UEI SANTA ROSA
+
+SSID: Administrativo
+Senha: 1515234015152340
+
+SSID: Pedagogico
+Senha: 0432515104325151
+
+SSID: Visitantes
+Senha: uei15152340
+----------------------------------------
+
+15164160 - UEI SAO GASPAR
+
+SSID: Administrativo
+Senha: 1516416015164160
+
+SSID: Pedagogico
+Senha: 0614615106146151
+
+SSID: Visitantes
+Senha: uei15164160
+----------------------------------------
+
+15166368 - EMEI GENESIS
+
+SSID: Administrativo
+Senha: 1516636815166368
+
+SSID: Pedagogico
+Senha: 8636615186366151
+
+SSID: Visitantes
+Senha: emei15166368
+----------------------------------------
+
+15167380 - EMEIF SANTANA DO AURA
+
+SSID: Administrativo
+Senha: 1516738015167380
+
+SSID: Pedagogico
+Senha: 0837615108376151
+
+SSID: Visitantes
+Senha: emeif15167380
+----------------------------------------
+
+15167658 - EMEI SAO FRANCISCO
+
+SSID: Administrativo
+Senha: 1516765815167658
+
+SSID: Pedagogico
+Senha: 8567615185676151
+
+SSID: Visitantes
+Senha: emei15167658
+----------------------------------------
+
+15168484 - EMEI PROFA RENATA SALES PENA
+
+SSID: Administrativo
+Senha: 1516848415168484
+
+SSID: Pedagogico
+Senha: 4848615148486151
+
+SSID: Visitantes
+Senha: emei15168484
+----------------------------------------
+
+15170829 - EMEI PROFA ELVIRA SACRAMENTO DE QUADROS
+
+SSID: Administrativo
+Senha: 1517082915170829
+
+SSID: Pedagogico
+Senha: 9280715192807151
+
+SSID: Visitantes
+Senha: emei15170829
+----------------------------------------
+
+15170845 - EMEI PROFA CLEONICE OLIVEIRA CONCEICAO
+
+SSID: Administrativo
+Senha: 1517084515170845
+
+SSID: Pedagogico
+Senha: 5480715154807151
+
+SSID: Visitantes
+Senha: emei15170845
+----------------------------------------
+
+15170853 - EMEI PROFA GILVANIA MARCIA BARROS DA SILVA
+
+SSID: Administrativo
+Senha: 1517085315170853
+
+SSID: Pedagogico
+Senha: 3580715135807151
+
+SSID: Visitantes
+Senha: emei15170853
+----------------------------------------
+
+15173844 - EMEI PRATINHA
+
+SSID: Administrativo
+Senha: 1517384415173844
+
+SSID: Pedagogico
+Senha: 4483715144837151
+
+SSID: Visitantes
+Senha: emei15173844
+----------------------------------------
+
+15543226 - UEI PERPETUO SOCORRO
+
+SSID: Administrativo
+Senha: 1554322615543226
+
+SSID: Pedagogico
+Senha: 6223455162234551
+
+SSID: Visitantes
+Senha: uei15543226
+----------------------------------------
+
+15543285 - UEI CATALINA I
+
+SSID: Administrativo
+Senha: 1554328515543285
+
+SSID: Pedagogico
+Senha: 5823455158234551
+
+SSID: Visitantes
+Senha: uei15543285
+----------------------------------------
+
+15543307 - UEI IZA CUNHA
+
+SSID: Administrativo
+Senha: 1554330715543307
+
+SSID: Pedagogico
+Senha: 7033455170334551
+
+SSID: Visitantes
+Senha: uei15543307
+----------------------------------------
+
+15543315 - UEI PANAPANA
+
+SSID: Administrativo
+Senha: 1554331515543315
+
+SSID: Pedagogico
+Senha: 5133455151334551
+
+SSID: Visitantes
+Senha: uei15543315
+----------------------------------------
+
+15543323 - UEI CASA DA AMIZADE
+
+SSID: Administrativo
+Senha: 1554332315543323
+
+SSID: Pedagogico
+Senha: 3233455132334551
+
+SSID: Visitantes
+Senha: uei15543323
+----------------------------------------
+
+15543358 - UEI BACURI
+
+SSID: Administrativo
+Senha: 1554335815543358
+
+SSID: Pedagogico
+Senha: 8533455185334551
+
+SSID: Visitantes
+Senha: uei15543358
+----------------------------------------
+
+15543374 - UEI SANTO AGOSTINHO
+
+SSID: Administrativo
+Senha: 1554337415543374
+
+SSID: Pedagogico
+Senha: 4733455147334551
+
+SSID: Visitantes
+Senha: uei15543374
+----------------------------------------
+
+15543412 - UEI SACRAMENTA
+
+SSID: Administrativo
+Senha: 1554341215543412
+
+SSID: Pedagogico
+Senha: 2143455121434551
+
+SSID: Visitantes
+Senha: uei15543412
+----------------------------------------
+
+15547302 - UEI COHAB 3
+
+SSID: Administrativo
+Senha: 1554730215547302
+
+SSID: Pedagogico
+Senha: 2037455120374551
+
+SSID: Visitantes
+Senha: uei15547302
+----------------------------------------
+
+15558355 - EMEI JESUS MARIA E JOSE
+
+SSID: Administrativo
+Senha: 1555835515558355
+
+SSID: Pedagogico
+Senha: 5538555155385551
+
+SSID: Visitantes
+Senha: emei15558355
+----------------------------------------
+
+15577767 - UEI WILSON BAHIA DE SOUZA
+
+SSID: Administrativo
+Senha: 1557776715577767
+
+SSID: Pedagogico
+Senha: 7677755176777551
+
+SSID: Visitantes
+Senha: uei15577767
+----------------------------------------
+
+15152316 - UEI ROSEMARY JORGE
+
+SSID: Administrativo
+Senha: 1515231615152316
+
+SSID: Pedagogico
+Senha: 6132515161325151
+
+SSID: Visitantes
+Senha: uei15152316
+----------------------------------------
+
+15167488 - EMEI JARDIM NOVA VIDA
+
+SSID: Administrativo
+Senha: 1516748815167488
+
+SSID: Pedagogico
+Senha: 8847615188476151
+
+SSID: Visitantes
+Senha: emei15167488
+----------------------------------------
+
+15167542 - EMEIF DIREITO DE SER CRIANCA
+
+SSID: Administrativo
+Senha: 1516754215167542
+
+SSID: Pedagogico
+Senha: 2457615124576151
+
+SSID: Visitantes
+Senha: emeif15167542
+----------------------------------------
+
+15170861 - EMEF MARIA LUCIA OLIVEIRA MONTEIRO
+
+SSID: Administrativo
+Senha: 1517086115170861
+
+SSID: Pedagogico
+Senha: 1680715116807151
+
+SSID: Visitantes
+Senha: emef15170861
+----------------------------------------
+
+15175588 - EMEI PROF LUIZ CARLOS ACACIO BARBOSA
+
+SSID: Administrativo
+Senha: 1517558815175588
+
+SSID: Pedagogico
+Senha: 8855715188557151
+
+SSID: Visitantes
+Senha: emei15175588
+----------------------------------------
+
+15543218 - UEI TERRA FIRME
+
+SSID: Administrativo
+Senha: 1554321815543218
+
+SSID: Pedagogico
+Senha: 8123455181234551
+
+SSID: Visitantes
+Senha: uei15543218
+----------------------------------------
+
+15543404 - UEI ROTARY
+
+SSID: Administrativo
+Senha: 1554340415543404
+
+SSID: Pedagogico
+Senha: 4043455140434551
+
+SSID: Visitantes
+Senha: uei15543404
+----------------------------------------
+
+15140600 - EMEF THEODOR BADOTTI
+
+SSID: Administrativo
+Senha: 1514060015140600
+
+SSID: Pedagogico
+Senha: 0060415100604151
+
+SSID: Visitantes
+Senha: emef15140600
+----------------------------------------
+
+15152260 - UEI MARACAJA
+
+SSID: Administrativo
+Senha: 1515226015152260
+
+SSID: Pedagogico
+Senha: 0622515106225151
+
+SSID: Visitantes
+Senha: uei15152260
+----------------------------------------
+
+15167356 - EMEI CANTO DO UIRAPURU
+
+SSID: Administrativo
+Senha: 1516735615167356
+
+SSID: Pedagogico
+Senha: 6537615165376151
+
+SSID: Visitantes
+Senha: emei15167356
+----------------------------------------
+
+15167640 - UEI ENCANTO DO SABER
+
+SSID: Administrativo
+Senha: 1516764015167640
+
+SSID: Pedagogico
+Senha: 0467615104676151
+
+SSID: Visitantes
+Senha: uei15167640
+----------------------------------------
+
+15167690 - EMEI NOSSO LAR
+
+SSID: Administrativo
+Senha: 1516769015167690
+
+SSID: Pedagogico
+Senha: 0967615109676151
+
+SSID: Visitantes
+Senha: emei15167690
+----------------------------------------
+
+15168476 - EMEIF CASTANHEIRAS
+
+SSID: Administrativo
+Senha: 1516847615168476
+
+SSID: Pedagogico
+Senha: 6748615167486151
+
+SSID: Visitantes
+Senha: emeif15168476
+----------------------------------------
+
+15170934 - EMEI PROF ROSENIL CORDEIRO DA SILVA
+
+SSID: Administrativo
+Senha: 1517093415170934
+
+SSID: Pedagogico
+Senha: 4390715143907151
+
+SSID: Visitantes
+Senha: emei15170934
+----------------------------------------
+
+15547299 - EMEI PROFA LUCIA SOARES CASTRO
+
+SSID: Administrativo
+Senha: 1554729915547299
+
+SSID: Pedagogico
+Senha: 9927455199274551
+
+SSID: Visitantes
+Senha: emei15547299
+----------------------------------------
+
+15589021 - UEI PROVIDENCIA
+
+SSID: Administrativo
+Senha: 1558902115589021
+
+SSID: Pedagogico
+Senha: 1209855112098551
+
+SSID: Visitantes
+Senha: uei15589021
+----------------------------------------
+
+15159434 - EMEIF DE EDUC DO CAMPO MARIA MADALENA TRAVASSOS
+
+SSID: Administrativo
+Senha: 1515943415159434
+
+SSID: Pedagogico
+Senha: 4349515143495151
+
+SSID: Visitantes
+Senha: emeif15159434
+----------------------------------------
+
+15168468 - EMEIF PAULO ALMEIDA BRASIL
+
+SSID: Administrativo
+Senha: 1516846815168468
+
+SSID: Pedagogico
+Senha: 8648615186486151
+
+SSID: Visitantes
+Senha: emeif15168468
+----------------------------------------
+
+15219038 - ESCOLA CASA DA PESCA
+
+SSID: Administrativo
+Senha: 1521903815219038
+
+SSID: Pedagogico
+Senha: 8309125183091251
+
+SSID: Visitantes
+Senha: escola15219038
+----------------------------------------
+
+15223205 - EMEI PROFA LAIS FONTOURA ADERNE
+
+SSID: Administrativo
+Senha: 1522320515223205
+
+SSID: Pedagogico
+Senha: 5023225150232251
+
+SSID: Visitantes
+Senha: emei15223205
+----------------------------------------
+
+15224040 - EMEI PROFA RITA NERY
+
+SSID: Administrativo
+Senha: 1522404015224040
+
+SSID: Pedagogico
+Senha: 0404225104042251
+
+SSID: Visitantes
+Senha: emei15224040
+----------------------------------------
+
+15543242 - UEI ITAITEUA
+
+SSID: Administrativo
+Senha: 1554324215543242
+
+SSID: Pedagogico
+Senha: 2423455124234551
+
+SSID: Visitantes
+Senha: uei15543242
+----------------------------------------
+
+15543382 - EMEI VENUZINA MARINHO DE SOUZA
+
+SSID: Administrativo
+Senha: 1554338215543382
+
+SSID: Pedagogico
+Senha: 2833455128334551
+
+SSID: Visitantes
+Senha: emei15543382
+----------------------------------------
+
+15558312 - EMEI ERE
+
+SSID: Administrativo
+Senha: 1555831215558312
+
+SSID: Pedagogico
+Senha: 2138555121385551
+
+SSID: Visitantes
+Senha: emei15558312
+----------------------------------------
+
+15569616 - EMEI JAIME DA COSTA TEIXEIRA
+
+SSID: Administrativo
+Senha: 1556961615569616
+
+SSID: Pedagogico
+Senha: 6169655161696551
+
+SSID: Visitantes
+Senha: emei15569616
+----------------------------------------
+
+15040690 - EMEIF AMANCIA PANTOJA
+
+SSID: Administrativo
+Senha: 1504069015040690
+
+SSID: Pedagogico
+Senha: 0960405109604051
+
+SSID: Visitantes
+Senha: emeif15040690
+----------------------------------------
+
+15040909 - EMEIF ERNESTINA RODRIGUES
+
+SSID: Administrativo
+Senha: 1504090915040909
+
+SSID: Pedagogico
+Senha: 9090405190904051
+
+SSID: Visitantes
+Senha: emeif15040909
+----------------------------------------
+
+15041123 - EMEF COMANDANTE KLAUTAU
+
+SSID: Administrativo
+Senha: 1504112315041123
+
+SSID: Pedagogico
+Senha: 3211405132114051
+
+SSID: Visitantes
+Senha: emef15041123
+----------------------------------------
+
+15043037 - EMEF AVERTANO ROCHA
+
+SSID: Administrativo
+Senha: 1504303715043037
+
+SSID: Pedagogico
+Senha: 7303405173034051
+
+SSID: Visitantes
+Senha: emef15043037
+----------------------------------------
+
+15043053 - EMEF MONSENHOR JOSE MARIA AZEVEDO
+
+SSID: Administrativo
+Senha: 1504305315043053
+
+SSID: Pedagogico
+Senha: 3503405135034051
+
+SSID: Visitantes
+Senha: emef15043053
+----------------------------------------
+
+15166821 - EMEIF NOVA ALIANCA
+
+SSID: Administrativo
+Senha: 1516682115166821
+
+SSID: Pedagogico
+Senha: 1286615112866151
+
+SSID: Visitantes
+Senha: emeif15166821
+----------------------------------------
+
+15167348 - EMEI REVOAR DAS ANDORINHAS
+
+SSID: Administrativo
+Senha: 1516734815167348
+
+SSID: Pedagogico
+Senha: 8437615184376151
+
+SSID: Visitantes
+Senha: emei15167348
+----------------------------------------
+
+15519430 - EMEIF OGILVANISE MOREIRA DE MOURA
+
+SSID: Administrativo
+Senha: 1551943015519430
+
+SSID: Pedagogico
+Senha: 0349155103491551
+
+SSID: Visitantes
+Senha: emeif15519430
+----------------------------------------
+
+15040640 - EMEF AUGUSTO MEIRA FILHO
+
+SSID: Administrativo
+Senha: 1504064015040640
+
+SSID: Pedagogico
+Senha: 0460405104604051
+
+SSID: Visitantes
+Senha: emef15040640
+----------------------------------------
+
+15040720 - EMEIF PROF MIGUEL PERNAMBUCO FILHO
+
+SSID: Administrativo
+Senha: 1504072015040720
+
+SSID: Pedagogico
+Senha: 0270405102704051
+
+SSID: Visitantes
+Senha: emeif15040720
+----------------------------------------
+
+15040933 - EMEF JOSINO VIANA
+
+SSID: Administrativo
+Senha: 1504093315040933
+
+SSID: Pedagogico
+Senha: 3390405133904051
+
+SSID: Visitantes
+Senha: emef15040933
+----------------------------------------
+
+15040976 - EMEIF SILVIO NASCIMENTO
+
+SSID: Administrativo
+Senha: 1504097615040976
+
+SSID: Pedagogico
+Senha: 6790405167904051
+
+SSID: Visitantes
+Senha: emeif15040976
+----------------------------------------
+
+15043347 - EMEF ANNA BARREAU MENINEA
+
+SSID: Administrativo
+Senha: 1504334715043347
+
+SSID: Pedagogico
+Senha: 7433405174334051
+
+SSID: Visitantes
+Senha: emef15043347
+----------------------------------------
+
+15161544 - EMEIF DUAS IRMAS BIANCA E ADRIELY
+
+SSID: Administrativo
+Senha: 1516154415161544
+
+SSID: Pedagogico
+Senha: 4451615144516151
+
+SSID: Visitantes
+Senha: emeif15161544
+----------------------------------------
+
+15166376 - EMEIF AYRTON SENNA
+
+SSID: Administrativo
+Senha: 1516637615166376
+
+SSID: Pedagogico
+Senha: 6736615167366151
+
+SSID: Visitantes
+Senha: emeif15166376
+----------------------------------------
+
+15166830 - EMEIF SABINO BARRETO
+
+SSID: Administrativo
+Senha: 1516683015166830
+
+SSID: Pedagogico
+Senha: 0386615103866151
+
+SSID: Visitantes
+Senha: emeif15166830
+----------------------------------------
+
+15173801 - EMEI PROF LUZMARINA DE MELO MUNIZ
+
+SSID: Administrativo
+Senha: 1517380115173801
+
+SSID: Pedagogico
+Senha: 1083715110837151
+
+SSID: Visitantes
+Senha: emei15173801
+----------------------------------------
+
+15173836 - EMEI PROFA CIRIA DE NAZARE TULOSA DOS SANTOS
+
+SSID: Administrativo
+Senha: 1517383615173836
+
+SSID: Pedagogico
+Senha: 6383715163837151
+
+SSID: Visitantes
+Senha: emei15173836
+----------------------------------------
+
+15558363 - EMEF SILVIO LEANDRO
+
+SSID: Administrativo
+Senha: 1555836315558363
+
+SSID: Pedagogico
+Senha: 3638555136385551
+
+SSID: Visitantes
+Senha: emef15558363
+----------------------------------------
+
+15569632 - EMEIF CORDOLINA FONTELLES DE LIMA
+
+SSID: Administrativo
+Senha: 1556963215569632
+
+SSID: Pedagogico
+Senha: 2369655123696551
+
+SSID: Visitantes
+Senha: emeif15569632
+----------------------------------------
+
+15040682 - EMEIF AMALIA PAUMGARTTEN
+
+SSID: Administrativo
+Senha: 1504068215040682
+
+SSID: Pedagogico
+Senha: 2860405128604051
+
+SSID: Visitantes
+Senha: emeif15040682
+----------------------------------------
+
+15040852 - EMEIF ALMERINDO TRINDADE
+
+SSID: Administrativo
+Senha: 1504085215040852
+
+SSID: Pedagogico
+Senha: 2580405125804051
+
+SSID: Visitantes
+Senha: emeif15040852
+----------------------------------------
+
+15040887 - EMEF BENVINDA DE FRANCA MESSIAS
+
+SSID: Administrativo
+Senha: 1504088715040887
+
+SSID: Pedagogico
+Senha: 7880405178804051
+
+SSID: Visitantes
+Senha: emef15040887
+----------------------------------------
+
+15040917 - EMEF JOAO NELSON RIBEIRO
+
+SSID: Administrativo
+Senha: 1504091715040917
+
+SSID: Pedagogico
+Senha: 7190405171904051
+
+SSID: Visitantes
+Senha: emef15040917
+----------------------------------------
+
+15040941 - EMEF MARIA LUIZA PINTO AMARAL
+
+SSID: Administrativo
+Senha: 1504094115040941
+
+SSID: Pedagogico
+Senha: 1490405114904051
+
+SSID: Visitantes
+Senha: emef15040941
+----------------------------------------
+
+15043002 - EMEF ALFREDO CHAVES
+
+SSID: Administrativo
+Senha: 1504300215043002
+
+SSID: Pedagogico
+Senha: 2003405120034051
+
+SSID: Visitantes
+Senha: emef15043002
+----------------------------------------
+
+15043088 - EMEF WALTER LEITE CAMINHA
+
+SSID: Administrativo
+Senha: 1504308815043088
+
+SSID: Pedagogico
+Senha: 8803405188034051
+
+SSID: Visitantes
+Senha: emef15043088
+----------------------------------------
+
+15043274 - EMEF ABEL MARTINS
+
+SSID: Administrativo
+Senha: 1504327415043274
+
+SSID: Pedagogico
+Senha: 4723405147234051
+
+SSID: Visitantes
+Senha: emef15043274
+----------------------------------------
+
+15043355 - EMEF MAROJA NETO
+
+SSID: Administrativo
+Senha: 1504335515043355
+
+SSID: Pedagogico
+Senha: 5533405155334051
+
+SSID: Visitantes
+Senha: emef15043355
+----------------------------------------
+
+15043371 - EMEF LAURO CHAVES
+
+SSID: Administrativo
+Senha: 1504337115043371
+
+SSID: Pedagogico
+Senha: 1733405117334051
+
+SSID: Visitantes
+Senha: emef15043371
+----------------------------------------
+
+15173828 - EMEF PROF VANDA CELIA FERREIRA DE SOUZA
+
+SSID: Administrativo
+Senha: 1517382815173828
+
+SSID: Pedagogico
+Senha: 8283715182837151
+
+SSID: Visitantes
+Senha: emef15173828
+----------------------------------------
+
+15237001 - EMEIF PROFA ALDA EUTROPIO DE SOUZA
+
+SSID: Administrativo
+Senha: 1523700115237001
+
+SSID: Pedagogico
+Senha: 1007325110073251
+
+SSID: Visitantes
+Senha: emeif15237001
+----------------------------------------
+
+15558290 - EMEF PAULO FREIRE
+
+SSID: Administrativo
+Senha: 1555829015558290
+
+SSID: Pedagogico
+Senha: 0928555109285551
+
+SSID: Visitantes
+Senha: emef15558290
+----------------------------------------
+
+15040844 - EMEIF PALMIRA GABRIEL
+
+SSID: Administrativo
+Senha: 1504084415040844
+
+SSID: Pedagogico
+Senha: 4480405144804051
+
+SSID: Visitantes
+Senha: emeif15040844
+----------------------------------------
+
+15040879 - EMEIF ANTONIO CARVALHO BRASIL
+
+SSID: Administrativo
+Senha: 1504087915040879
+
+SSID: Pedagogico
+Senha: 9780405197804051
+
+SSID: Visitantes
+Senha: emeif15040879
+----------------------------------------
+
+15040950 - EMEF PADRE LEANDRO PINHEIRO
+
+SSID: Administrativo
+Senha: 1504095015040950
+
+SSID: Pedagogico
+Senha: 0590405105904051
+
+SSID: Visitantes
+Senha: emef15040950
+----------------------------------------
+
+15040984 - EMEF SOLERNO MOREIRA
+
+SSID: Administrativo
+Senha: 1504098415040984
+
+SSID: Pedagogico
+Senha: 4890405148904051
+
+SSID: Visitantes
+Senha: emef15040984
+----------------------------------------
+
+15040992 - EMEF REPUBLICA DE PORTUGAL
+
+SSID: Administrativo
+Senha: 1504099215040992
+
+SSID: Pedagogico
+Senha: 2990405129904051
+
+SSID: Visitantes
+Senha: emef15040992
+----------------------------------------
+
+15043401 - EMEF DONATILA SANTANA LOPES
+
+SSID: Administrativo
+Senha: 1504340115043401
+
+SSID: Pedagogico
+Senha: 1043405110434051
+
+SSID: Visitantes
+Senha: emef15043401
+----------------------------------------
+
+15043428 - EMEIF REMIGIO FERNANDEZ
+
+SSID: Administrativo
+Senha: 1504342815043428
+
+SSID: Pedagogico
+Senha: 8243405182434051
+
+SSID: Visitantes
+Senha: emeif15043428
+----------------------------------------
+
+15173810 - EMEIF PROFA MARIA DE BELEM C LESSA
+
+SSID: Administrativo
+Senha: 1517381015173810
+
+SSID: Pedagogico
+Senha: 0183715101837151
+
+SSID: Visitantes
+Senha: emeif15173810
+----------------------------------------
+
+15558282 - EMEIF EDSON LUIS
+
+SSID: Administrativo
+Senha: 1555828215558282
+
+SSID: Pedagogico
+Senha: 2828555128285551
+
+SSID: Visitantes
+Senha: emeif15558282
+----------------------------------------
+
+15563464 - EMEIF JOSE ALVES CUNHA
+
+SSID: Administrativo
+Senha: 1556346415563464
+
+SSID: Pedagogico
+Senha: 4643655146436551
+
+SSID: Visitantes
+Senha: emeif15563464
+----------------------------------------
+
+15563472 - EMEF TEREZINHA SOUZA
+
+SSID: Administrativo
+Senha: 1556347215563472
+
+SSID: Pedagogico
+Senha: 2743655127436551
+
+SSID: Visitantes
+Senha: emef15563472
+----------------------------------------
+
+15573826 - EMEF OLGA BENARIO
+
+SSID: Administrativo
+Senha: 1557382615573826
+
+SSID: Pedagogico
+Senha: 6283755162837551
+
+SSID: Visitantes
+Senha: emef15573826
+----------------------------------------
+
+15040704 - EMEIF MARIA AMORAS DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 1504070415040704
+
+SSID: Pedagogico
+Senha: 4070405140704051
+
+SSID: Visitantes
+Senha: emeif15040704
+----------------------------------------
+
+15040836 - EMEF NESTOR NONATO LIMA
+
+SSID: Administrativo
+Senha: 1504083615040836
+
+SSID: Pedagogico
+Senha: 6380405163804051
+
+SSID: Visitantes
+Senha: emef15040836
+----------------------------------------
+
+15040860 - EMEIF ALZIRA PERNAMBUCO
+
+SSID: Administrativo
+Senha: 1504086015040860
+
+SSID: Pedagogico
+Senha: 0680405106804051
+
+SSID: Visitantes
+Senha: emeif15040860
+----------------------------------------
+
+15040968 - EMEF RUY DA SILVEIRA BRITTO
+
+SSID: Administrativo
+Senha: 1504096815040968
+
+SSID: Pedagogico
+Senha: 8690405186904051
+
+SSID: Visitantes
+Senha: emef15040968
+----------------------------------------
+
+15042995 - EMEF MARIA MADALENA RAAD
+
+SSID: Administrativo
+Senha: 1504299515042995
+
+SSID: Pedagogico
+Senha: 5992405159924051
+
+SSID: Visitantes
+Senha: emef15042995
+----------------------------------------
+
+15043592 - EMEF PROF IDA OLIVEIRA
+
+SSID: Administrativo
+Senha: 1504359215043592
+
+SSID: Pedagogico
+Senha: 2953405129534051
+
+SSID: Visitantes
+Senha: emef15043592
+----------------------------------------
+
+15548066 - EMEIF CIRO PIMENTA
+
+SSID: Administrativo
+Senha: 1554806615548066
+
+SSID: Pedagogico
+Senha: 6608455166084551
+
+SSID: Visitantes
+Senha: emeif15548066
+----------------------------------------
+
+15558304 - EMEIF FLORESTAN FERNANDES
+
+SSID: Administrativo
+Senha: 1555830415558304
+
+SSID: Pedagogico
+Senha: 4038555140385551
+
+SSID: Visitantes
+Senha: emeif15558304
+----------------------------------------
+
+15547272 - UEI PRATINHA
+
+SSID: Administrativo
+Senha: 1554727215547272
+
+SSID: Pedagogico
+Senha: 2727455127274551
+
+SSID: Visitantes
+Senha: uei15547272
+----------------------------------------
+
+15039269 - EMEIF INES MAROJA
+
+SSID: Administrativo
+Senha: 1503926915039269
+
+SSID: Pedagogico
+Senha: 9629305196293051
+
+SSID: Visitantes
+Senha: emeif15039269
+----------------------------------------
+
+15040780 - EMEIF ROTARY
+
+SSID: Administrativo
+Senha: 1504078015040780
+
+SSID: Pedagogico
+Senha: 0870405108704051
+
+SSID: Visitantes
+Senha: emeif15040780
+----------------------------------------
+
+15548058 - EMEI PROFA MARIA AUXILIADORA MARTINS GONCALVES
+
+SSID: Administrativo
+Senha: 1554805815548058
+
+SSID: Pedagogico
+Senha: 8508455185084551
+
+SSID: Visitantes
+Senha: emei15548058
+----------------------------------------
+
+15040801 - EMEF FRANCISCO DA SILVA NUNES
+
+SSID: Administrativo
+Senha: 1504080115040801
+
+SSID: Pedagogico
+Senha: 1080405110804051
+
+SSID: Visitantes
+Senha: emef15040801
+----------------------------------------
+
+15043029 - EMEF MARIA HELOISA DE CASTRO
+
+SSID: Administrativo
+Senha: 1504302915043029
+
+SSID: Pedagogico
+Senha: 9203405192034051
+
+SSID: Visitantes
+Senha: emef15043029
+----------------------------------------
+
+15159450 - EMEIF PROF PEDRO DEMO
+
+SSID: Administrativo
+Senha: 1515945015159450
+
+SSID: Pedagogico
+Senha: 0549515105495151
+
+SSID: Visitantes
+Senha: emeif15159450
+----------------------------------------
+
+15161560 - EMEF PARQUE BOLONHA
+
+SSID: Administrativo
+Senha: 1516156015161560
+
+SSID: Pedagogico
+Senha: 0651615106516151
+
+SSID: Visitantes
+Senha: emef15161560
+----------------------------------------
+
+15169979 - EMEIF SATELITE
+
+SSID: Administrativo
+Senha: 1516997915169979
+
+SSID: Pedagogico
+Senha: 9799615197996151
+
+SSID: Visitantes
+Senha: emeif15169979
+----------------------------------------
+
+15558320 - UEI GUAMA
+
+SSID: Administrativo
+Senha: 1555832015558320
+
+SSID: Pedagogico
+Senha: 0238555102385551
+
+SSID: Visitantes
+Senha: uei15558320
+----------------------------------------
+
+15223000 - EMEIF ALANA DE SOUZA BARBOZA
+
+SSID: Administrativo
+Senha: 1522300015223000
+
+SSID: Pedagogico
+Senha: 0003225100032251
+
+SSID: Visitantes
+Senha: emeif15223000
+----------------------------------------
+
+15040798 - EMEF MANUELA FREITAS
+
+SSID: Administrativo
+Senha: 1504079815040798
+
+SSID: Pedagogico
+Senha: 8970405189704051
+
+SSID: Visitantes
+Senha: emef15040798
+----------------------------------------
+
+15142264 - EMEIF PALMIRA LINS DE CARVALHO
+
+SSID: Administrativo
+Senha: 1514226415142264
+
+SSID: Pedagogico
+Senha: 4622415146224151
+
+SSID: Visitantes
+Senha: emeif15142264
+----------------------------------------
+
+15535827 - EMEIF DEP JOAO CARLOS BATISTA
+
+SSID: Administrativo
+Senha: 1553582715535827
+
+SSID: Pedagogico
+Senha: 7285355172853551
+
+SSID: Visitantes
+Senha: emeif15535827
+----------------------------------------
+
+15569624 - EMEIF PROF HELDER FIALHO DIAS
+
+SSID: Administrativo
+Senha: 1556962415569624
+
+SSID: Pedagogico
+Senha: 4269655142696551
+
+SSID: Visitantes
+Senha: emeif15569624
+----------------------------------------
+
+15040674 - EMEF MARIA STELLINA VALMONT
+
+SSID: Administrativo
+Senha: 1504067415040674
+
+SSID: Pedagogico
+Senha: 4760405147604051
+
+SSID: Visitantes
+Senha: emef15040674
+----------------------------------------
+
+15043061 - LICEU ESCOLA MESTRE RAIMUNDO CARDOSO
+
+SSID: Administrativo
+Senha: 1504306115043061
+
+SSID: Pedagogico
+Senha: 1603405116034051
+
+SSID: Visitantes
+Senha: liceu15043061
+----------------------------------------
+
+15155170 - EMEF PARQUE AMAZONIA
+
+SSID: Administrativo
+Senha: 1515517015155170
+
+SSID: Pedagogico
+Senha: 0715515107155151
+
+SSID: Visitantes
+Senha: emef15155170
+----------------------------------------
+
+15043070 - EMEF GABRIEL LAGE DA SILVA
+
+SSID: Administrativo
+Senha: 1504307015043070
+
+SSID: Pedagogico
+Senha: 0703405107034051
+
+SSID: Visitantes
+Senha: emef15043070
+----------------------------------------
+
+15140759 - ESCOLA BOSQUE PROF EIDORFE MOREIRA
+
+SSID: Administrativo
+Senha: 1514075915140759
+
+SSID: Pedagogico
+Senha: 9570415195704151
+
+SSID: Visitantes
+Senha: escola15140759
+----------------------------------------
+
+15167402 - EMEI MOSQUEIRO
+
+SSID: Administrativo
+Senha: 1516740215167402
+
+SSID: Pedagogico
+Senha: 2047615120476151
+
+SSID: Visitantes
+Senha: emei15167402
+----------------------------------------
+
+15040712 - EMEF HONORATO FILGUEIRAS
+
+SSID: Administrativo
+Senha: 1504071215040712
+
+SSID: Pedagogico
+Senha: 2170405121704051
+
+SSID: Visitantes
+Senha: emef15040712
+----------------------------------------
+
+15071863 - EMEI F PROFESSORA MARIA PIMENTA DO ESPIRITO SANTO
+
+SSID: Administrativo
+Senha: 1507186315071863
+
+SSID: Pedagogico
+Senha: 3681705136817051
+
+SSID: Visitantes
+Senha: emei15071863
+----------------------------------------
+
+15070395 - EMEI F PROF ELIZIA MALVINA MUNIZ
+
+SSID: Administrativo
+Senha: 1507039515070395
+
+SSID: Pedagogico
+Senha: 5930705159307051
+
+SSID: Visitantes
+Senha: emei15070395
+----------------------------------------
+
+15068498 - EMEI F NOSSA SENHORA DE NAZARE
+
+SSID: Administrativo
+Senha: 1506849815068498
+
+SSID: Pedagogico
+Senha: 8948605189486051
+
+SSID: Visitantes
+Senha: emei15068498
+----------------------------------------
+
+15070263 - EMEI F PROFESSOR BENEDITO FURTADO
+
+SSID: Administrativo
+Senha: 1507026315070263
+
+SSID: Pedagogico
+Senha: 3620705136207051
+
+SSID: Visitantes
+Senha: emei15070263
+----------------------------------------
+
+15070433 - EMEI F PROFESSORA MARIA EDUARDA GOUDINHO
+
+SSID: Administrativo
+Senha: 1507043315070433
+
+SSID: Pedagogico
+Senha: 3340705133407051
+
+SSID: Visitantes
+Senha: emei15070433
+----------------------------------------
+
+15580881 - COMPLEXO INFANTIL DOM JOSE ELIAS CHAVES
+
+SSID: Administrativo
+Senha: 1558088115580881
+
+SSID: Pedagogico
+Senha: 1880855118808551
+
+SSID: Visitantes
+Senha: complexo15580881
+----------------------------------------
+
+15068358 - EMEI F PROFESSORA FRANCISCA ARNAUD DE PINA
+
+SSID: Administrativo
+Senha: 1506835815068358
+
+SSID: Pedagogico
+Senha: 8538605185386051
+
+SSID: Visitantes
+Senha: emei15068358
+----------------------------------------
+
+15068382 - EMEF GENERAL OSORIO
+
+SSID: Administrativo
+Senha: 1506838215068382
+
+SSID: Pedagogico
+Senha: 2838605128386051
+
+SSID: Visitantes
+Senha: emef15068382
+----------------------------------------
+
+15068420 - EMEF SANTA SANTOS
+
+SSID: Administrativo
+Senha: 1506842015068420
+
+SSID: Pedagogico
+Senha: 0248605102486051
+
+SSID: Visitantes
+Senha: emef15068420
+----------------------------------------
+
+15069397 - EMEI F PROFESSORA MARIA VALDA BRAGA VALENTE
+
+SSID: Administrativo
+Senha: 1506939715069397
+
+SSID: Pedagogico
+Senha: 7939605179396051
+
+SSID: Visitantes
+Senha: emei15069397
+----------------------------------------
+
+15070387 - EMEF PROFESSORA DALILA LEAO
+
+SSID: Administrativo
+Senha: 1507038715070387
+
+SSID: Pedagogico
+Senha: 7830705178307051
+
+SSID: Visitantes
+Senha: emef15070387
+----------------------------------------
+
+15072622 - EMEI F SAO PEDRO
+
+SSID: Administrativo
+Senha: 1507262215072622
+
+SSID: Pedagogico
+Senha: 2262705122627051
+
+SSID: Visitantes
+Senha: emei15072622
+----------------------------------------
+
+15068404 - EMEI F PROFESSORA OSMARINA ANDRADE DOS SANTOS
+
+SSID: Administrativo
+Senha: 1506840415068404
+
+SSID: Pedagogico
+Senha: 4048605140486051
+
+SSID: Visitantes
+Senha: emei15068404
+----------------------------------------
+
+15144178 - EMEF SANTA MARIA
+
+SSID: Administrativo
+Senha: 1514417815144178
+
+SSID: Pedagogico
+Senha: 8714415187144151
+
+SSID: Visitantes
+Senha: emef15144178
+----------------------------------------
+
+15520595 - EMEF PROFESSORA MARIA NADIR FILGUEIRA VALENTE
+
+SSID: Administrativo
+Senha: 1552059515520595
+
+SSID: Pedagogico
+Senha: 5950255159502551
+
+SSID: Visitantes
+Senha: emef15520595
+----------------------------------------
+
+15520617 - EMEI F PROFESSORA NOEMIA DA SILVA MARTINS
+
+SSID: Administrativo
+Senha: 1552061715520617
+
+SSID: Pedagogico
+Senha: 7160255171602551
+
+SSID: Visitantes
+Senha: emei15520617
+----------------------------------------
+
+15547574 - EMEI F SANTA TEREZINHA
+
+SSID: Administrativo
+Senha: 1554757415547574
+
+SSID: Pedagogico
+Senha: 4757455147574551
+
+SSID: Visitantes
+Senha: emei15547574
+----------------------------------------
+
+15068340 - EMEF RAIMUNDA DA SILVA BARROS
+
+SSID: Administrativo
+Senha: 1506834015068340
+
+SSID: Pedagogico
+Senha: 0438605104386051
+
+SSID: Visitantes
+Senha: emef15068340
+----------------------------------------
+
+15069320 - EMEI F PROF RAIMUNDO DA COSTA CALDAS
+
+SSID: Administrativo
+Senha: 1506932015069320
+
+SSID: Pedagogico
+Senha: 0239605102396051
+
+SSID: Visitantes
+Senha: emei15069320
+----------------------------------------
+
+15161226 - EMEI PROFESSORA MARIA REGINA ASSUNCAO
+
+SSID: Administrativo
+Senha: 1516122615161226
+
+SSID: Pedagogico
+Senha: 6221615162216151
+
+SSID: Visitantes
+Senha: emei15161226
+----------------------------------------
+
+15562158 - EMEF PROFESSORA DINORA TAVARES GONCALVES
+
+SSID: Administrativo
+Senha: 1556215815562158
+
+SSID: Pedagogico
+Senha: 8512655185126551
+
+SSID: Visitantes
+Senha: emef15562158
+----------------------------------------
+
+15068293 - EMEF CORONEL RAIMUNDO LEAO
+
+SSID: Administrativo
+Senha: 1506829315068293
+
+SSID: Pedagogico
+Senha: 3928605139286051
+
+SSID: Visitantes
+Senha: emef15068293
+----------------------------------------
+
+15070549 - EMEF SAO JOAO BATISTA
+
+SSID: Administrativo
+Senha: 1507054915070549
+
+SSID: Pedagogico
+Senha: 9450705194507051
+
+SSID: Visitantes
+Senha: emef15070549
+----------------------------------------
+
+29022266 - ESCOLA MUNICIPAL DR ADOLPHO VIANNA
+
+SSID: Administrativo
+Senha: 2902226629022266
+
+SSID: Pedagogico
+Senha: 6622209266222092
+
+SSID: Visitantes
+Senha: escola29022266
+----------------------------------------
+
+29022290 - ESCOLA DELMIRO DANTAS CAMPOS
+
+SSID: Administrativo
+Senha: 2902229029022290
+
+SSID: Pedagogico
+Senha: 0922209209222092
+
+SSID: Visitantes
+Senha: escola29022290
+----------------------------------------
+
+29023076 - ESCOLA CICERO VERISSIMO
+
+SSID: Administrativo
+Senha: 2902307629023076
+
+SSID: Pedagogico
+Senha: 6703209267032092
+
+SSID: Visitantes
+Senha: escola29023076
+----------------------------------------
+
+29405122 - ESCOLA MUN HILDA TORRES DOS SANTOS
+
+SSID: Administrativo
+Senha: 2940512229405122
+
+SSID: Pedagogico
+Senha: 2215049222150492
+
+SSID: Visitantes
+Senha: escola29405122
+----------------------------------------
+
+29424941 - ESCOLA PROFA GENILDA VIANA DE CASTRO DANTAS CAMPOS
+
+SSID: Administrativo
+Senha: 2942494129424941
+
+SSID: Pedagogico
+Senha: 1494249214942492
+
+SSID: Visitantes
+Senha: escola29424941
+----------------------------------------
+
+29765625 - CRECHE JUAN RICHARD SANTOS SILVA
+
+SSID: Administrativo
+Senha: 2976562529765625
+
+SSID: Pedagogico
+Senha: 5265679252656792
+
+SSID: Visitantes
+Senha: creche29765625
+----------------------------------------
+
+29350379 - ESCOLA SANTA ANA
+
+SSID: Administrativo
+Senha: 2935037929350379
+
+SSID: Pedagogico
+Senha: 9730539297305392
+
+SSID: Visitantes
+Senha: escola29350379
+----------------------------------------
+
+29023220 - ESCOLA MUNICIPAL JOSE DA SILVA - ZE DA MANDIOCA
+
+SSID: Administrativo
+Senha: 2902322029023220
+
+SSID: Pedagogico
+Senha: 0223209202232092
+
+SSID: Visitantes
+Senha: escola29023220
+----------------------------------------
+
+29415268 - CEMEI CRIANCA FELIZ
+
+SSID: Administrativo
+Senha: 2941526829415268
+
+SSID: Pedagogico
+Senha: 8625149286251492
+
+SSID: Visitantes
+Senha: cemei29415268
+----------------------------------------
+
+29019958 - CENTRO EDUCACAO INFANTIL ODETE VIANA DE CASTRO
+
+SSID: Administrativo
+Senha: 2901995829019958
+
+SSID: Pedagogico
+Senha: 8599109285991092
+
+SSID: Visitantes
+Senha: centro29019958
+----------------------------------------
+
+29021677 - ESCOLA MUNICIPAL PROFESSOR ACHILLES BENEVIDES DE CASTRO
+
+SSID: Administrativo
+Senha: 2902167729021677
+
+SSID: Pedagogico
+Senha: 7761209277612092
+
+SSID: Visitantes
+Senha: escola29021677
+----------------------------------------
+
+29349672 - ESCOLA MUN EULALIA DOS PASSOS CASTRO
+
+SSID: Administrativo
+Senha: 2934967229349672
+
+SSID: Pedagogico
+Senha: 2769439227694392
+
+SSID: Visitantes
+Senha: escola29349672
+----------------------------------------
+
+29405157 - CENTRO DE EDUCACAO INFANTIL TIA COTINHA
+
+SSID: Administrativo
+Senha: 2940515729405157
+
+SSID: Pedagogico
+Senha: 7515049275150492
+
+SSID: Visitantes
+Senha: centro29405157
+----------------------------------------
+
+29405750 - CENTRO DE EDUCACAO INFANTIL TIA ZIZI
+
+SSID: Administrativo
+Senha: 2940575029405750
+
+SSID: Pedagogico
+Senha: 0575049205750492
+
+SSID: Visitantes
+Senha: centro29405750
+----------------------------------------
+
+29408644 - ESCOLA MUNICIPAL PROFESSORA AURENE BEZERRA ANGELIN
+
+SSID: Administrativo
+Senha: 2940864429408644
+
+SSID: Pedagogico
+Senha: 4468049244680492
+
+SSID: Visitantes
+Senha: escola29408644
+----------------------------------------
+
+29475112 - ESCOLA MUNICIPAL IRENE CAMPOS DOS SANTOS
+
+SSID: Administrativo
+Senha: 2947511229475112
+
+SSID: Pedagogico
+Senha: 2115749221157492
+
+SSID: Visitantes
+Senha: escola29475112
+----------------------------------------
+
+29019940 - CENTRO DE EDUCACAO INFANTIL PINGO DE GENTE
+
+SSID: Administrativo
+Senha: 2901994029019940
+
+SSID: Pedagogico
+Senha: 0499109204991092
+
+SSID: Visitantes
+Senha: centro29019940
+----------------------------------------
+
+29021707 - ESCOLA MUNICIPAL PROFESSORA JULIA BORGES
+
+SSID: Administrativo
+Senha: 2902170729021707
+
+SSID: Pedagogico
+Senha: 7071209270712092
+
+SSID: Visitantes
+Senha: escola29021707
+----------------------------------------
+
+29023050 - ESCOLA DR JOSE ARAUJO
+
+SSID: Administrativo
+Senha: 2902305029023050
+
+SSID: Pedagogico
+Senha: 0503209205032092
+
+SSID: Visitantes
+Senha: escola29023050
+----------------------------------------
+
+29429390 - ESCOLA MUNICIPAL PROFª IRENE SANTOS VIANA
+
+SSID: Administrativo
+Senha: 2942939029429390
+
+SSID: Pedagogico
+Senha: 0939249209392492
+
+SSID: Visitantes
+Senha: escola29429390
+----------------------------------------
+
+29023157 - ESCOLA MATILDE DIAS DA SILVA
+
+SSID: Administrativo
+Senha: 2902315729023157
+
+SSID: Pedagogico
+Senha: 7513209275132092
+
+SSID: Visitantes
+Senha: escola29023157
+----------------------------------------
+
+29349389 - ESC MUN PROF SOLON ALVES XAVIER DE SOUZA
+
+SSID: Administrativo
+Senha: 2934938929349389
+
+SSID: Pedagogico
+Senha: 9839439298394392
+
+SSID: Visitantes
+Senha: esc29349389
+----------------------------------------
+
+29020174 - ESCOLA MUNICIPAL PROFESSORA MARGARETH RODRIGUES
+
+SSID: Administrativo
+Senha: 2902017429020174
+
+SSID: Pedagogico
+Senha: 4710209247102092
+
+SSID: Visitantes
+Senha: escola29020174
+----------------------------------------
+
+29023246 - ESCOLA MUNIIPAL SENHORA SANTANA
+
+SSID: Administrativo
+Senha: 2902324629023246
+
+SSID: Pedagogico
+Senha: 6423209264232092
+
+SSID: Visitantes
+Senha: escola29023246
+----------------------------------------
+
+29415535 - ESCOLA MUNICIPAL JOIAS DE CRISTO
+
+SSID: Administrativo
+Senha: 2941553529415535
+
+SSID: Pedagogico
+Senha: 5355149253551492
+
+SSID: Visitantes
+Senha: escola29415535
+----------------------------------------
+
+29379237 - ESCOLA MUN ALANO VIANA DE ARAUJO
+
+SSID: Administrativo
+Senha: 2937923729379237
+
+SSID: Pedagogico
+Senha: 7329739273297392
+
+SSID: Visitantes
+Senha: escola29379237
+----------------------------------------
+
+21118663 - EM EZON MOREIRA FERRAZ
+
+SSID: Administrativo
+Senha: 2111866321118663
+
+SSID: Pedagogico
+Senha: 3668111236681112
+
+SSID: Visitantes
+Senha: em21118663
+----------------------------------------
+
+21118680 - EM PROFESSORA MARLY ARAUJO
+
+SSID: Administrativo
+Senha: 2111868021118680
+
+SSID: Pedagogico
+Senha: 0868111208681112
+
+SSID: Visitantes
+Senha: em21118680
+----------------------------------------
+
+21118698 - EM FREI ALBERTO BERETA-ALTO BRASIL
+
+SSID: Administrativo
+Senha: 2111869821118698
+
+SSID: Pedagogico
+Senha: 8968111289681112
+
+SSID: Visitantes
+Senha: em21118698
+----------------------------------------
+
+21118787 - EM JOSE RODRIGUES DA COSTA
+
+SSID: Administrativo
+Senha: 2111878721118787
+
+SSID: Pedagogico
+Senha: 7878111278781112
+
+SSID: Visitantes
+Senha: em21118787
+----------------------------------------
+
+21118809 - EM PAULO FERRAZ DE SOUZA
+
+SSID: Administrativo
+Senha: 2111880921118809
+
+SSID: Pedagogico
+Senha: 9088111290881112
+
+SSID: Visitantes
+Senha: em21118809
+----------------------------------------
+
+21118817 - UMI PROFESSOR HILTON NUNES
+
+SSID: Administrativo
+Senha: 2111881721118817
+
+SSID: Pedagogico
+Senha: 7188111271881112
+
+SSID: Visitantes
+Senha: umi21118817
+----------------------------------------
+
+21118850 - PRE ESCOLA BALAO MAGICO
+
+SSID: Administrativo
+Senha: 2111885021118850
+
+SSID: Pedagogico
+Senha: 0588111205881112
+
+SSID: Visitantes
+Senha: pre21118850
+----------------------------------------
+
+21118876 - PRE ESCOLA MAEZINHA DO CEU
+
+SSID: Administrativo
+Senha: 2111887621118876
+
+SSID: Pedagogico
+Senha: 6788111267881112
+
+SSID: Visitantes
+Senha: pre21118876
+----------------------------------------
+
+21118884 - PRE ESCOLA MENINO JESUS
+
+SSID: Administrativo
+Senha: 2111888421118884
+
+SSID: Pedagogico
+Senha: 4888111248881112
+
+SSID: Visitantes
+Senha: pre21118884
+----------------------------------------
+
+21118892 - PRE ESCOLA NOSSA SENHORA DE FATIMA
+
+SSID: Administrativo
+Senha: 2111889221118892
+
+SSID: Pedagogico
+Senha: 2988111229881112
+
+SSID: Visitantes
+Senha: pre21118892
+----------------------------------------
+
+21119929 - ESCOLA MUNICIPAL FREI BENJAMIM DE BORNO
+
+SSID: Administrativo
+Senha: 2111992921119929
+
+SSID: Pedagogico
+Senha: 9299111292991112
+
+SSID: Visitantes
+Senha: escola21119929
+----------------------------------------
+
+21120145 - EM GIANNA BERETTA MOLLA
+
+SSID: Administrativo
+Senha: 2112014521120145
+
+SSID: Pedagogico
+Senha: 5410211254102112
+
+SSID: Visitantes
+Senha: em21120145
+----------------------------------------
+
+21121338 - EM SAO FRANCISCO DE ASSIS
+
+SSID: Administrativo
+Senha: 2112133821121338
+
+SSID: Pedagogico
+Senha: 8331211283312112
+
+SSID: Visitantes
+Senha: em21121338
+----------------------------------------
+
+21122024 - EM PASTOR JOSE PIRES
+
+SSID: Administrativo
+Senha: 2112202421122024
+
+SSID: Pedagogico
+Senha: 4202211242022112
+
+SSID: Visitantes
+Senha: em21122024
+----------------------------------------
+
+21122164 - EM PEDRO NEIVA DE SANTANA
+
+SSID: Administrativo
+Senha: 2112216421122164
+
+SSID: Pedagogico
+Senha: 4612211246122112
+
+SSID: Visitantes
+Senha: em21122164
+----------------------------------------
+
+21206236 - EM FERREIRA LIMA
+
+SSID: Administrativo
+Senha: 2120623621206236
+
+SSID: Pedagogico
+Senha: 6326021263260212
+
+SSID: Visitantes
+Senha: em21206236
+----------------------------------------
+
+21206287 - EM NOVA ALIANCA
+
+SSID: Administrativo
+Senha: 2120628721206287
+
+SSID: Pedagogico
+Senha: 7826021278260212
+
+SSID: Visitantes
+Senha: em21206287
+----------------------------------------
+
+21206295 - EM SIRINO RODRIGUES - POV REMANSO
+
+SSID: Administrativo
+Senha: 2120629521206295
+
+SSID: Pedagogico
+Senha: 5926021259260212
+
+SSID: Visitantes
+Senha: em21206295
+----------------------------------------
+
+21206945 - COLEGIO MILITAR 2 DE JULHO UNIDADE XXIX
+
+SSID: Administrativo
+Senha: 2120694521206945
+
+SSID: Pedagogico
+Senha: 5496021254960212
+
+SSID: Visitantes
+Senha: colegio21206945
+----------------------------------------
+
+21207313 - EM GETULIO VARGAS - POVOADO GATO PRETO
+
+SSID: Administrativo
+Senha: 2120731321207313
+
+SSID: Pedagogico
+Senha: 3137021231370212
+
+SSID: Visitantes
+Senha: em21207313
+----------------------------------------
+
+21223998 - EM MECENAS FALCAO
+
+SSID: Administrativo
+Senha: 2122399821223998
+
+SSID: Pedagogico
+Senha: 8993221289932212
+
+SSID: Visitantes
+Senha: em21223998
+----------------------------------------
+
+21237409 - PRE ESCOLA MAE DLU - POV ALTO BRASIL
+
+SSID: Administrativo
+Senha: 2123740921237409
+
+SSID: Pedagogico
+Senha: 9047321290473212
+
+SSID: Visitantes
+Senha: pre21237409
+----------------------------------------
+
+21247617 - PRE ESCOLA JOAQUIM MIGUEL
+
+SSID: Administrativo
+Senha: 2124761721247617
+
+SSID: Pedagogico
+Senha: 7167421271674212
+
+SSID: Visitantes
+Senha: pre21247617
+----------------------------------------
+
+21265470 - EM PROF OSVALDO BARROS
+
+SSID: Administrativo
+Senha: 2126547021265470
+
+SSID: Pedagogico
+Senha: 0745621207456212
+
+SSID: Visitantes
+Senha: em21265470
+----------------------------------------
+
+21270287 - PRE - ESCOLA FLOR DE SAO FRANCISCO
+
+SSID: Administrativo
+Senha: 2127028721270287
+
+SSID: Pedagogico
+Senha: 7820721278207212
+
+SSID: Visitantes
+Senha: pre21270287
+----------------------------------------
+
+21273286 - EM EDUCAR PARA CRESCER
+
+SSID: Administrativo
+Senha: 2127328621273286
+
+SSID: Pedagogico
+Senha: 6823721268237212
+
+SSID: Visitantes
+Senha: em21273286
+----------------------------------------
+
+21273294 - EM BOM SAMARITANO
+
+SSID: Administrativo
+Senha: 2127329421273294
+
+SSID: Pedagogico
+Senha: 4923721249237212
+
+SSID: Visitantes
+Senha: em21273294
+----------------------------------------
+
+21273308 - EM ALCINDO FELIPE DA SILVA
+
+SSID: Administrativo
+Senha: 2127330821273308
+
+SSID: Pedagogico
+Senha: 8033721280337212
+
+SSID: Visitantes
+Senha: em21273308
+----------------------------------------
+
+21273430 - EM PORTAL DO SABER
+
+SSID: Administrativo
+Senha: 2127343021273430
+
+SSID: Pedagogico
+Senha: 0343721203437212
+
+SSID: Visitantes
+Senha: em21273430
+----------------------------------------
+
+21276730 - EM PROFESSORA MARIA NILCE SOUSA
+
+SSID: Administrativo
+Senha: 2127673021276730
+
+SSID: Pedagogico
+Senha: 0376721203767212
+
+SSID: Visitantes
+Senha: em21276730
+----------------------------------------
+
+21276749 - CRECHE E PRE ESCOLA TIA MARIA FEITOSA
+
+SSID: Administrativo
+Senha: 2127674921276749
+
+SSID: Pedagogico
+Senha: 9476721294767212
+
+SSID: Visitantes
+Senha: creche21276749
+----------------------------------------
+
+21276757 - UMI SANTO ANTONIO
+
+SSID: Administrativo
+Senha: 2127675721276757
+
+SSID: Pedagogico
+Senha: 7576721275767212
+
+SSID: Visitantes
+Senha: umi21276757
+----------------------------------------
+
+21276781 - EM PROFESSOR FRANCISCO DIAS DUTRA
+
+SSID: Administrativo
+Senha: 2127678121276781
+
+SSID: Pedagogico
+Senha: 1876721218767212
+
+SSID: Visitantes
+Senha: em21276781
+----------------------------------------
+
+21276790 - EM GERACAO DO SABER
+
+SSID: Administrativo
+Senha: 2127679021276790
+
+SSID: Pedagogico
+Senha: 0976721209767212
+
+SSID: Visitantes
+Senha: em21276790
+----------------------------------------
+
+21277060 - EM PROFª CELI CUNHA DO CARMO
+
+SSID: Administrativo
+Senha: 2127706021277060
+
+SSID: Pedagogico
+Senha: 0607721206077212
+
+SSID: Visitantes
+Senha: em21277060
+----------------------------------------
+
+21277079 - PRE ESCOLA MUNICIPAL PROFª AURILA BARROS
+
+SSID: Administrativo
+Senha: 2127707921277079
+
+SSID: Pedagogico
+Senha: 9707721297077212
+
+SSID: Visitantes
+Senha: pre21277079
+----------------------------------------
+
+21277087 - EM RAIMUNDO NONATO BOGEA RIBEIRO
+
+SSID: Administrativo
+Senha: 2127708721277087
+
+SSID: Pedagogico
+Senha: 7807721278077212
+
+SSID: Visitantes
+Senha: em21277087
+----------------------------------------
+
+21277117 - EM PROFESSORA MARIA ELIZA CUNHA LIMA
+
+SSID: Administrativo
+Senha: 2127711721277117
+
+SSID: Pedagogico
+Senha: 7117721271177212
+
+SSID: Visitantes
+Senha: em21277117
+----------------------------------------
+
+21283559 - CEMEI TIA ZUZU
+
+SSID: Administrativo
+Senha: 2128355921283559
+
+SSID: Pedagogico
+Senha: 9553821295538212
+
+SSID: Visitantes
+Senha: cemei21283559
+----------------------------------------
+
+21284644 - EM ANTONIO PINHEIRO DE CARVALHO
+
+SSID: Administrativo
+Senha: 2128464421284644
+
+SSID: Pedagogico
+Senha: 4464821244648212
+
+SSID: Visitantes
+Senha: em21284644
+----------------------------------------
+
+21289336 - CEMEI LEAO DA SILVA FIGUEREDO
+
+SSID: Administrativo
+Senha: 2128933621289336
+
+SSID: Pedagogico
+Senha: 6339821263398212
+
+SSID: Visitantes
+Senha: cemei21289336
+----------------------------------------
+
+21349037 - PRE ESCOLA TIA LENILCE
+
+SSID: Administrativo
+Senha: 2134903721349037
+
+SSID: Pedagogico
+Senha: 7309431273094312
+
+SSID: Visitantes
+Senha: pre21349037
+----------------------------------------
+
+21353603 - PRE ESCOLA TIA LUCIMAR - POV ALTO DO COCO
+
+SSID: Administrativo
+Senha: 2135360321353603
+
+SSID: Pedagogico
+Senha: 3063531230635312
+
+SSID: Visitantes
+Senha: pre21353603
+----------------------------------------
+
+15168972 - CRECHE MUNICIPAL RAIMUNDO BATISTA SANTIAGO JUNIOR
+
+SSID: Administrativo
+Senha: 1516897215168972
+
+SSID: Pedagogico
+Senha: 2798615127986151
+
+SSID: Visitantes
+Senha: creche15168972
+----------------------------------------
+
+15575659 - EMEI PROF IRENE BRELAZ
+
+SSID: Administrativo
+Senha: 1557565915575659
+
+SSID: Pedagogico
+Senha: 9565755195657551
+
+SSID: Visitantes
+Senha: emei15575659
+----------------------------------------
+
+15102386 - EMEI F PROF MARIA EMILIA
+
+SSID: Administrativo
+Senha: 1510238615102386
+
+SSID: Pedagogico
+Senha: 6832015168320151
+
+SSID: Visitantes
+Senha: emei15102386
+----------------------------------------
+
+15581446 - EMEF CARMEM VALENTE DA SILVA
+
+SSID: Administrativo
+Senha: 1558144615581446
+
+SSID: Pedagogico
+Senha: 6441855164418551
+
+SSID: Visitantes
+Senha: emef15581446
+----------------------------------------
+
+25104950 - CMEI MARGARIDA MARIA ALVES
+
+SSID: Administrativo
+Senha: 2510495025104950
+
+SSID: Pedagogico
+Senha: 0594015205940152
+
+SSID: Visitantes
+Senha: cmei25104950
+----------------------------------------
+
+25104993 - CMEI NOSSA SENHORA DE FATIMA
+
+SSID: Administrativo
+Senha: 2510499325104993
+
+SSID: Pedagogico
+Senha: 3994015239940152
+
+SSID: Visitantes
+Senha: cmei25104993
+----------------------------------------
+
+25109170 - CMEI VIOLETA FORMIGA
+
+SSID: Administrativo
+Senha: 2510917025109170
+
+SSID: Pedagogico
+Senha: 0719015207190152
+
+SSID: Visitantes
+Senha: cmei25109170
+----------------------------------------
+
+25093258 - CMEI FRANCISCO PORTO
+
+SSID: Administrativo
+Senha: 2509325825093258
+
+SSID: Pedagogico
+Senha: 8523905285239052
+
+SSID: Visitantes
+Senha: cmei25093258
+----------------------------------------
+
+25093282 - CMEI MARGOT TRINDADE
+
+SSID: Administrativo
+Senha: 2509328225093282
+
+SSID: Pedagogico
+Senha: 2823905228239052
+
+SSID: Visitantes
+Senha: cmei25093282
+----------------------------------------
+
+25093355 - CMEI RODRIGO MORENO COSTA
+
+SSID: Administrativo
+Senha: 2509335525093355
+
+SSID: Pedagogico
+Senha: 5533905255339052
+
+SSID: Visitantes
+Senha: cmei25093355
+----------------------------------------
+
+25105078 - CMEI MENINO JESUS
+
+SSID: Administrativo
+Senha: 2510507825105078
+
+SSID: Pedagogico
+Senha: 8705015287050152
+
+SSID: Visitantes
+Senha: cmei25105078
+----------------------------------------
+
+25108697 - CMEI FREI AFONSO
+
+SSID: Administrativo
+Senha: 2510869725108697
+
+SSID: Pedagogico
+Senha: 7968015279680152
+
+SSID: Visitantes
+Senha: cmei25108697
+----------------------------------------
+
+25108700 - CMEI YALA PETIT DE ARAUJO FERREIRA
+
+SSID: Administrativo
+Senha: 2510870025108700
+
+SSID: Pedagogico
+Senha: 0078015200780152
+
+SSID: Visitantes
+Senha: cmei25108700
+----------------------------------------
+
+25109081 - CMEI BENJAMIM GOMES MARANHAO
+
+SSID: Administrativo
+Senha: 2510908125109081
+
+SSID: Pedagogico
+Senha: 1809015218090152
+
+SSID: Visitantes
+Senha: cmei25109081
+----------------------------------------
+
+25109103 - CMEI KARINA ZAGEL DE MENDONCA
+
+SSID: Administrativo
+Senha: 2510910325109103
+
+SSID: Pedagogico
+Senha: 3019015230190152
+
+SSID: Visitantes
+Senha: cmei25109103
+----------------------------------------
+
+25109138 - CMEI ROBERTA RODRIGUES TAVARES
+
+SSID: Administrativo
+Senha: 2510913825109138
+
+SSID: Pedagogico
+Senha: 8319015283190152
+
+SSID: Visitantes
+Senha: cmei25109138
+----------------------------------------
+
+25109146 - CMEI MARIA DE LOURDES TOSCANO BRANDAO
+
+SSID: Administrativo
+Senha: 2510914625109146
+
+SSID: Pedagogico
+Senha: 6419015264190152
+
+SSID: Visitantes
+Senha: cmei25109146
+----------------------------------------
+
+25109162 - CMEI JULIAN NUNES DE FIGUEIREDO
+
+SSID: Administrativo
+Senha: 2510916225109162
+
+SSID: Pedagogico
+Senha: 2619015226190152
+
+SSID: Visitantes
+Senha: cmei25109162
+----------------------------------------
+
+25109197 - CMEI NOSSA SENHORA DA BOA ESPERANCA
+
+SSID: Administrativo
+Senha: 2510919725109197
+
+SSID: Pedagogico
+Senha: 7919015279190152
+
+SSID: Visitantes
+Senha: cmei25109197
+----------------------------------------
+
+25109200 - CMEI LINDEMBERG VIEIRA DA CUNHA JUNIOR
+
+SSID: Administrativo
+Senha: 2510920025109200
+
+SSID: Pedagogico
+Senha: 0029015200290152
+
+SSID: Visitantes
+Senha: cmei25109200
+----------------------------------------
+
+25109219 - CMEI BERGALICE VASCONCELOS
+
+SSID: Administrativo
+Senha: 2510921925109219
+
+SSID: Pedagogico
+Senha: 9129015291290152
+
+SSID: Visitantes
+Senha: cmei25109219
+----------------------------------------
+
+25109227 - CMEI CRIANCA FELIZ
+
+SSID: Administrativo
+Senha: 2510922725109227
+
+SSID: Pedagogico
+Senha: 7229015272290152
+
+SSID: Visitantes
+Senha: cmei25109227
+----------------------------------------
+
+25109928 - CMEI ASSIS TAVARES
+
+SSID: Administrativo
+Senha: 2510992825109928
+
+SSID: Pedagogico
+Senha: 8299015282990152
+
+SSID: Visitantes
+Senha: cmei25109928
+----------------------------------------
+
+25110403 - CMEI MARICELI PIRES CARNEIRO
+
+SSID: Administrativo
+Senha: 2511040325110403
+
+SSID: Pedagogico
+Senha: 3040115230401152
+
+SSID: Visitantes
+Senha: cmei25110403
+----------------------------------------
+
+25119400 - CMEI FLORIANO AUGUSTO DA SILVA
+
+SSID: Administrativo
+Senha: 2511940025119400
+
+SSID: Pedagogico
+Senha: 0049115200491152
+
+SSID: Visitantes
+Senha: cmei25119400
+----------------------------------------
+
+25122460 - CMEI ROSA ANDRADE DE LIMA
+
+SSID: Administrativo
+Senha: 2512246025122460
+
+SSID: Pedagogico
+Senha: 0642215206422152
+
+SSID: Visitantes
+Senha: cmei25122460
+----------------------------------------
+
+25123807 - CMEI VICENTE CHAVES ARAUJO
+
+SSID: Administrativo
+Senha: 2512380725123807
+
+SSID: Pedagogico
+Senha: 7083215270832152
+
+SSID: Visitantes
+Senha: cmei25123807
+----------------------------------------
+
+25139410 - CMEI MARIA DE NAZARE
+
+SSID: Administrativo
+Senha: 2513941025139410
+
+SSID: Pedagogico
+Senha: 0149315201493152
+
+SSID: Visitantes
+Senha: cmei25139410
+----------------------------------------
+
+25210807 - CMEI ALEXANDRE RAMALHO ALVES FILHO
+
+SSID: Administrativo
+Senha: 2521080725210807
+
+SSID: Pedagogico
+Senha: 7080125270801252
+
+SSID: Visitantes
+Senha: cmei25210807
+----------------------------------------
+
+25263927 - CMEI RITA GADELHA DE SA
+
+SSID: Administrativo
+Senha: 2526392725263927
+
+SSID: Pedagogico
+Senha: 7293625272936252
+
+SSID: Visitantes
+Senha: cmei25263927
+----------------------------------------
+
+25093193 - CMEI DIOTILIA GUEDES PEREIRA
+
+SSID: Administrativo
+Senha: 2509319325093193
+
+SSID: Pedagogico
+Senha: 3913905239139052
+
+SSID: Visitantes
+Senha: cmei25093193
+----------------------------------------
+
+25093207 - CMEI ANTONIO VARANDAS DE CARVALHO
+
+SSID: Administrativo
+Senha: 2509320725093207
+
+SSID: Pedagogico
+Senha: 7023905270239052
+
+SSID: Visitantes
+Senha: cmei25093207
+----------------------------------------
+
+25093215 - CMEI ADALGISA VIEIRA
+
+SSID: Administrativo
+Senha: 2509321525093215
+
+SSID: Pedagogico
+Senha: 5123905251239052
+
+SSID: Visitantes
+Senha: cmei25093215
+----------------------------------------
+
+25093240 - CMEI CUSTODIA NOBREGA
+
+SSID: Administrativo
+Senha: 2509324025093240
+
+SSID: Pedagogico
+Senha: 0423905204239052
+
+SSID: Visitantes
+Senha: cmei25093240
+----------------------------------------
+
+25093274 - CMEI JULIA RAMOS
+
+SSID: Administrativo
+Senha: 2509327425093274
+
+SSID: Pedagogico
+Senha: 4723905247239052
+
+SSID: Visitantes
+Senha: cmei25093274
+----------------------------------------
+
+25093339 - CMEI MARIA JOSE DE MIRANDA BURITY
+
+SSID: Administrativo
+Senha: 2509333925093339
+
+SSID: Pedagogico
+Senha: 9333905293339052
+
+SSID: Visitantes
+Senha: cmei25093339
+----------------------------------------
+
+25094424 - CMEI DOM CARLOS COELHO
+
+SSID: Administrativo
+Senha: 2509442425094424
+
+SSID: Pedagogico
+Senha: 4244905242449052
+
+SSID: Visitantes
+Senha: cmei25094424
+----------------------------------------
+
+25095811 - EM DR JOSE NOVAIS
+
+SSID: Administrativo
+Senha: 2509581125095811
+
+SSID: Pedagogico
+Senha: 1185905211859052
+
+SSID: Visitantes
+Senha: em25095811
+----------------------------------------
+
+25108379 - CMEI CREUSA PIRES
+
+SSID: Administrativo
+Senha: 2510837925108379
+
+SSID: Pedagogico
+Senha: 9738015297380152
+
+SSID: Visitantes
+Senha: cmei25108379
+----------------------------------------
+
+25108689 - CMEI MARIA DE FATIMA AMORIM NAVARRO
+
+SSID: Administrativo
+Senha: 2510868925108689
+
+SSID: Pedagogico
+Senha: 9868015298680152
+
+SSID: Visitantes
+Senha: cmei25108689
+----------------------------------------
+
+25109111 - CMEI MARIA RISOMAR DANTAS
+
+SSID: Administrativo
+Senha: 2510911125109111
+
+SSID: Pedagogico
+Senha: 1119015211190152
+
+SSID: Visitantes
+Senha: cmei25109111
+----------------------------------------
+
+25109189 - CMEI GLAUCE BURITY
+
+SSID: Administrativo
+Senha: 2510918925109189
+
+SSID: Pedagogico
+Senha: 9819015298190152
+
+SSID: Visitantes
+Senha: cmei25109189
+----------------------------------------
+
+25119389 - CMEI STELINA NUNES DE MAGALHAES
+
+SSID: Administrativo
+Senha: 2511938925119389
+
+SSID: Pedagogico
+Senha: 9839115298391152
+
+SSID: Visitantes
+Senha: cmei25119389
+----------------------------------------
+
+25119397 - CMEI MAYARA LIMA DA SILVA15043428 
+
+SSID: Administrativo
+Senha: 2511939725119397
+
+SSID: Pedagogico
+Senha: 7939115279391152
+
+SSID: Visitantes
+Senha: cmei25119397
+----------------------------------------
+
+25119419 - CMEI NOEMIA TRINDADE
+
+SSID: Administrativo
+Senha: 2511941925119419
+
+SSID: Pedagogico
+Senha: 9149115291491152
+
+SSID: Visitantes
+Senha: cmei25119419
+----------------------------------------
+
+25119559 - CMEI MARIA RUTH DE SOUZA
+
+SSID: Administrativo
+Senha: 2511955925119559
+
+SSID: Pedagogico
+Senha: 9559115295591152
+
+SSID: Visitantes
+Senha: cmei25119559
+----------------------------------------
+
+25123025 - CMEI DOM MARCELO
+
+SSID: Administrativo
+Senha: 2512302525123025
+
+SSID: Pedagogico
+Senha: 5203215252032152
+
+SSID: Visitantes
+Senha: cmei25123025
+----------------------------------------
+
+25123483 - CMEI MARIA DE LOURDES GOMES
+
+SSID: Administrativo
+Senha: 2512348325123483
+
+SSID: Pedagogico
+Senha: 3843215238432152
+
+SSID: Visitantes
+Senha: cmei25123483
+----------------------------------------
+
+25125583 - CMEI MANOEL SOARES RODRIGUES
+
+SSID: Administrativo
+Senha: 2512558325125583
+
+SSID: Pedagogico
+Senha: 3855215238552152
+
+SSID: Visitantes
+Senha: cmei25125583
+----------------------------------------
+
+25127799 - CMEI EDILEUZA MARIA DE SOUZA
+
+SSID: Administrativo
+Senha: 2512779925127799
+
+SSID: Pedagogico
+Senha: 9977215299772152
+
+SSID: Visitantes
+Senha: cmei25127799
+----------------------------------------
+
+25127810 - CMEI REBECA CRISTINA ALVES SIMOES
+
+SSID: Administrativo
+Senha: 2512781025127810
+
+SSID: Pedagogico
+Senha: 0187215201872152
+
+SSID: Visitantes
+Senha: cmei25127810
+----------------------------------------
+
+25128256 - CMEI FABIANA OLIVEIRA LUCENA
+
+SSID: Administrativo
+Senha: 2512825625128256
+
+SSID: Pedagogico
+Senha: 6528215265282152
+
+SSID: Visitantes
+Senha: cmei25128256
+----------------------------------------
+
+25129066 - CMEI GERUSA OLINDA DE SOUZA
+
+SSID: Administrativo
+Senha: 2512906625129066
+
+SSID: Pedagogico
+Senha: 6609215266092152
+
+SSID: Visitantes
+Senha: cmei25129066
+----------------------------------------
+
+25129627 - CMEI TEREZINHA BATISTA OLIVEIRA DE LIMA
+
+SSID: Administrativo
+Senha: 2512962725129627
+
+SSID: Pedagogico
+Senha: 7269215272692152
+
+SSID: Visitantes
+Senha: cmei25129627
+----------------------------------------
+
+25149202 - CMEI PROFESSORA MARINETE PAIVA FERNANDES DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 2514920225149202
+
+SSID: Pedagogico
+Senha: 2029415220294152
+
+SSID: Visitantes
+Senha: cmei25149202
+----------------------------------------
+
+25149407 - CMEI PROFESSOR JOSE DE CARVALHO DA COSTA FILHO
+
+SSID: Administrativo
+Senha: 2514940725149407
+
+SSID: Pedagogico
+Senha: 7049415270494152
+
+SSID: Visitantes
+Senha: cmei25149407
+----------------------------------------
+
+25149601 - CMEI LUZIA DA TAIPA
+
+SSID: Administrativo
+Senha: 2514960125149601
+
+SSID: Pedagogico
+Senha: 1069415210694152
+
+SSID: Visitantes
+Senha: cmei25149601
+----------------------------------------
+
+25269925 - CMEI JORNALISTA ODUVALDO OLIVEIRA BATISTA
+
+SSID: Administrativo
+Senha: 2526992525269925
+
+SSID: Pedagogico
+Senha: 5299625252996252
+
+SSID: Visitantes
+Senha: cmei25269925
+----------------------------------------
+
+25093231 - CMEI CALULA LEITE
+
+SSID: Administrativo
+Senha: 2509323125093231
+
+SSID: Pedagogico
+Senha: 1323905213239052
+
+SSID: Visitantes
+Senha: cmei25093231
+----------------------------------------
+
+25093312 - CMEI GLORIA CUNHA LIMA
+
+SSID: Administrativo
+Senha: 2509331225093312
+
+SSID: Pedagogico
+Senha: 2133905221339052
+
+SSID: Visitantes
+Senha: cmei25093312
+----------------------------------------
+
+25093363 - CMEI VERA LUCIA SANTANA NEIVA
+
+SSID: Administrativo
+Senha: 2509336325093363
+
+SSID: Pedagogico
+Senha: 3633905236339052
+
+SSID: Visitantes
+Senha: cmei25093363
+----------------------------------------
+
+25095935 - EMEI ROTARY FRANCISCO EDWAR DE AGUIAR
+
+SSID: Administrativo
+Senha: 2509593525095935
+
+SSID: Pedagogico
+Senha: 5395905253959052
+
+SSID: Visitantes
+Senha: emei25095935
+----------------------------------------
+
+25096265 - EM NAPOLEAO LAUREANO
+
+SSID: Administrativo
+Senha: 2509626525096265
+
+SSID: Pedagogico
+Senha: 5626905256269052
+
+SSID: Visitantes
+Senha: em25096265
+----------------------------------------
+
+25096346 - EM PROFESSOR ANIBAL MOURA
+
+SSID: Administrativo
+Senha: 2509634625096346
+
+SSID: Pedagogico
+Senha: 6436905264369052
+
+SSID: Visitantes
+Senha: em25096346
+----------------------------------------
+
+25096451 - EM PROFESSORA ANALICE GONCALVES CARVALHO
+
+SSID: Administrativo
+Senha: 2509645125096451
+
+SSID: Pedagogico
+Senha: 1546905215469052
+
+SSID: Visitantes
+Senha: em25096451
+----------------------------------------
+
+25096630 - CMEI SANTA EMILIA DE RODAT
+
+SSID: Administrativo
+Senha: 2509663025096630
+
+SSID: Pedagogico
+Senha: 0366905203669052
+
+SSID: Visitantes
+Senha: cmei25096630
+----------------------------------------
+
+25104268 - CMEI RENATO LUCENA NOBREGA
+
+SSID: Administrativo
+Senha: 2510426825104268
+
+SSID: Pedagogico
+Senha: 8624015286240152
+
+SSID: Visitantes
+Senha: cmei25104268
+----------------------------------------
+
+25105310 - CMEI JOSIARA TELINO DE LACERDA
+
+SSID: Administrativo
+Senha: 2510531025105310
+
+SSID: Pedagogico
+Senha: 0135015201350152
+
+SSID: Visitantes
+Senha: cmei25105310
+----------------------------------------
+
+25109073 - CMEI NENZINHA CUNHA LIMA
+
+SSID: Administrativo
+Senha: 2510907325109073
+
+SSID: Pedagogico
+Senha: 3709015237090152
+
+SSID: Visitantes
+Senha: cmei25109073
+----------------------------------------
+
+25109154 - CMEI MARIA DA LUZ MELO CUNHA
+
+SSID: Administrativo
+Senha: 2510915425109154
+
+SSID: Pedagogico
+Senha: 4519015245190152
+
+SSID: Visitantes
+Senha: cmei25109154
+----------------------------------------
+
+25111477 - CMEI SAO FRANCISCO
+
+SSID: Administrativo
+Senha: 2511147725111477
+
+SSID: Pedagogico
+Senha: 7741115277411152
+
+SSID: Visitantes
+Senha: cmei25111477
+----------------------------------------
+
+25113658 - CMEI DELEGADA MARIA TEREZA DE SOUSA LEITE
+
+SSID: Administrativo
+Senha: 2511365825113658
+
+SSID: Pedagogico
+Senha: 8563115285631152
+
+SSID: Visitantes
+Senha: cmei25113658
+----------------------------------------
+
+25125249 - CMEI UBIRAJARA PINTO RODRIGUES
+
+SSID: Administrativo
+Senha: 2512524925125249
+
+SSID: Pedagogico
+Senha: 9425215294252152
+
+SSID: Visitantes
+Senha: cmei25125249
+----------------------------------------
+
+25125567 - CMEI AUTA RIBEIRO PEIXOTO
+
+SSID: Administrativo
+Senha: 2512556725125567
+
+SSID: Pedagogico
+Senha: 7655215276552152
+
+SSID: Visitantes
+Senha: cmei25125567
+----------------------------------------
+
+25125575 - CMEI SANTA BARBARA
+
+SSID: Administrativo
+Senha: 2512557525125575
+
+SSID: Pedagogico
+Senha: 5755215257552152
+
+SSID: Visitantes
+Senha: cmei25125575
+----------------------------------------
+
+25125826 - CMEI SANTA CLARA
+
+SSID: Administrativo
+Senha: 2512582625125826
+
+SSID: Pedagogico
+Senha: 6285215262852152
+
+SSID: Visitantes
+Senha: cmei25125826
+----------------------------------------
+
+25127772 - CMEI SUELLEN OLIVEIRA DA SILVA
+
+SSID: Administrativo
+Senha: 2512777225127772
+
+SSID: Pedagogico
+Senha: 2777215227772152
+
+SSID: Visitantes
+Senha: cmei25127772
+----------------------------------------
+
+25127780 - CMEI OLGA MARIA LEITE DE FIGUEIREDO
+
+SSID: Administrativo
+Senha: 2512778025127780
+
+SSID: Pedagogico
+Senha: 0877215208772152
+
+SSID: Visitantes
+Senha: cmei25127780
+----------------------------------------
+
+25131001 - CMEI NOSSA SENHORA DA PENHA
+
+SSID: Administrativo
+Senha: 2513100125131001
+
+SSID: Pedagogico
+Senha: 1001315210013152
+
+SSID: Visitantes
+Senha: cmei25131001
+----------------------------------------
+
+25149210 - CMEI PROFESSORA ANTONIETA ARANHA DE MACEDO
+
+SSID: Administrativo
+Senha: 2514921025149210
+
+SSID: Pedagogico
+Senha: 0129415201294152
+
+SSID: Visitantes
+Senha: cmei25149210
+----------------------------------------
+
+25149415 - CMEI MAESTRO PEDRO SANTOS
+
+SSID: Administrativo
+Senha: 2514941525149415
+
+SSID: Pedagogico
+Senha: 5149415251494152
+
+SSID: Visitantes
+Senha: cmei25149415
+----------------------------------------
+
+25270923 - CMEI MARIA DA PENHA MACEDO DE MELO
+
+SSID: Administrativo
+Senha: 2527092325270923
+
+SSID: Pedagogico
+Senha: 3290725232907252
+
+SSID: Visitantes
+Senha: cmei25270923
+----------------------------------------
+
+25093266 - CMEI JOAO TOTA
+
+SSID: Administrativo
+Senha: 2509326625093266
+
+SSID: Pedagogico
+Senha: 6623905266239052
+
+SSID: Visitantes
+Senha: cmei25093266
+----------------------------------------
+
+25093347 - CMEI ROBERTO VIEIRA BATISTA
+
+SSID: Administrativo
+Senha: 2509334725093347
+
+SSID: Pedagogico
+Senha: 7433905274339052
+
+SSID: Visitantes
+Senha: cmei25093347
+----------------------------------------
+
+25095773 - EMEI ANA NERY
+
+SSID: Administrativo
+Senha: 2509577325095773
+
+SSID: Pedagogico
+Senha: 3775905237759052
+
+SSID: Visitantes
+Senha: emei25095773
+----------------------------------------
+
+25096125 - EM LIONS TAMBAU
+
+SSID: Administrativo
+Senha: 2509612525096125
+
+SSID: Pedagogico
+Senha: 5216905252169052
+
+SSID: Visitantes
+Senha: em25096125
+----------------------------------------
+
+25096648 - EM FRANCISCA MOURA
+
+SSID: Administrativo
+Senha: 2509664825096648
+
+SSID: Pedagogico
+Senha: 8466905284669052
+
+SSID: Visitantes
+Senha: em25096648
+----------------------------------------
+
+25113666 - CMEI ANGELA MARIA MEIRA DE CARVALHO
+
+SSID: Administrativo
+Senha: 2511366625113666
+
+SSID: Pedagogico
+Senha: 6663115266631152
+
+SSID: Visitantes
+Senha: cmei25113666
+----------------------------------------
+
+25122991 - CMEI DAURA SANTIAGO
+
+SSID: Administrativo
+Senha: 2512299125122991
+
+SSID: Pedagogico
+Senha: 1992215219922152
+
+SSID: Visitantes
+Senha: cmei25122991
+----------------------------------------
+
+25129058 - CMEI MARIA EMILIA COELHO DA SILVA CORREIA
+
+SSID: Administrativo
+Senha: 2512905825129058
+
+SSID: Pedagogico
+Senha: 8509215285092152
+
+SSID: Visitantes
+Senha: cmei25129058
+----------------------------------------
+
+25129635 - CMEI PROFESSORA MARIA DAS GRACAS DA SILVA QUEIROZ
+
+SSID: Administrativo
+Senha: 2512963525129635
+
+SSID: Pedagogico
+Senha: 5369215253692152
+
+SSID: Visitantes
+Senha: cmei25129635
+----------------------------------------
+
+25095943 - EM FREI AFONSO
+
+SSID: Administrativo
+Senha: 2509594325095943
+
+SSID: Pedagogico
+Senha: 3495905234959052
+
+SSID: Visitantes
+Senha: em25095943
+----------------------------------------
+
+25095994 - EM FRUTUOSO BARBOSA
+
+SSID: Administrativo
+Senha: 2509599425095994
+
+SSID: Pedagogico
+Senha: 4995905249959052
+
+SSID: Visitantes
+Senha: em25095994
+----------------------------------------
+
+25096222 - EM MONSENHOR JOAO COUTINHO
+
+SSID: Administrativo
+Senha: 2509622225096222
+
+SSID: Pedagogico
+Senha: 2226905222269052
+
+SSID: Visitantes
+Senha: em25096222
+----------------------------------------
+
+25096249 - EM MONTEIRO LOBATO
+
+SSID: Administrativo
+Senha: 2509624925096249
+
+SSID: Pedagogico
+Senha: 9426905294269052
+
+SSID: Visitantes
+Senha: em25096249
+----------------------------------------
+
+25096524 - EM SANTA ANGELA
+
+SSID: Administrativo
+Senha: 2509652425096524
+
+SSID: Pedagogico
+Senha: 4256905242569052
+
+SSID: Visitantes
+Senha: em25096524
+----------------------------------------
+
+25127829 - CMEI TEREZA CRISTINA COSTA DE ALBUQUERQUE
+
+SSID: Administrativo
+Senha: 2512782925127829
+
+SSID: Pedagogico
+Senha: 9287215292872152
+
+SSID: Visitantes
+Senha: cmei25127829
+----------------------------------------
+
+25128264 - CMEI ARLETE DE ALMEIDA NUNES
+
+SSID: Administrativo
+Senha: 2512826425128264
+
+SSID: Pedagogico
+Senha: 4628215246282152
+
+SSID: Visitantes
+Senha: cmei25128264
+----------------------------------------
+
+25093380 - EM PRESIDENTE JOAO PESSOA
+
+SSID: Administrativo
+Senha: 2509338025093380
+
+SSID: Pedagogico
+Senha: 0833905208339052
+
+SSID: Visitantes
+Senha: em25093380
+----------------------------------------
+
+25095544 - EM CARLOS NEVES DA FRANCA
+
+SSID: Administrativo
+Senha: 2509554425095544
+
+SSID: Pedagogico
+Senha: 4455905244559052
+
+SSID: Visitantes
+Senha: em25095544
+----------------------------------------
+
+25095633 - EMEI CONEGO JOAO DE DEUS
+
+SSID: Administrativo
+Senha: 2509563325095633
+
+SSID: Pedagogico
+Senha: 3365905233659052
+
+SSID: Visitantes
+Senha: emei25095633
+----------------------------------------
+
+25095650 - EM CONEGO MATHIAS FREIRE
+
+SSID: Administrativo
+Senha: 2509565025095650
+
+SSID: Pedagogico
+Senha: 0565905205659052
+
+SSID: Visitantes
+Senha: em25095650
+----------------------------------------
+
+25095765 - EMAI ARNALDO DE BARROS MOREIRA
+
+SSID: Administrativo
+Senha: 2509576525095765
+
+SSID: Pedagogico
+Senha: 5675905256759052
+
+SSID: Visitantes
+Senha: emai25095765
+----------------------------------------
+
+25095790 - EMEI DR JOAO SANTA CRUZ DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 2509579025095790
+
+SSID: Pedagogico
+Senha: 0975905209759052
+
+SSID: Visitantes
+Senha: emei25095790
+----------------------------------------
+
+25095820 - EM DUARTE DA SILVEIRA
+
+SSID: Administrativo
+Senha: 2509582025095820
+
+SSID: Pedagogico
+Senha: 0285905202859052
+
+SSID: Visitantes
+Senha: em25095820
+----------------------------------------
+
+25095870 - EM EUCLIDES DA CUNHA
+
+SSID: Administrativo
+Senha: 2509587025095870
+
+SSID: Pedagogico
+Senha: 0785905207859052
+
+SSID: Visitantes
+Senha: em25095870
+----------------------------------------
+
+25095978 - EM FREI ALBINO
+
+SSID: Administrativo
+Senha: 2509597825095978
+
+SSID: Pedagogico
+Senha: 8795905287959052
+
+SSID: Visitantes
+Senha: em25095978
+----------------------------------------
+
+25096036 - EM GENERAL RODRIGO OTAVIO
+
+SSID: Administrativo
+Senha: 2509603625096036
+
+SSID: Pedagogico
+Senha: 6306905263069052
+
+SSID: Visitantes
+Senha: em25096036
+----------------------------------------
+
+25096133 - EM LUIZA LIMA LOBO
+
+SSID: Administrativo
+Senha: 2509613325096133
+
+SSID: Pedagogico
+Senha: 3316905233169052
+
+SSID: Visitantes
+Senha: em25096133
+----------------------------------------
+
+25096150 - EM MAJOR JOSE DE BARROS MOREIRA
+
+SSID: Administrativo
+Senha: 2509615025096150
+
+SSID: Pedagogico
+Senha: 0516905205169052
+
+SSID: Visitantes
+Senha: em25096150
+----------------------------------------
+
+25096290 - EM OLIVIO RIBEIRO CAMPOS
+
+SSID: Administrativo
+Senha: 2509629025096290
+
+SSID: Pedagogico
+Senha: 0926905209269052
+
+SSID: Visitantes
+Senha: em25096290
+----------------------------------------
+
+25096621 - EMEI PROFESSOR JOAO MEDEIROS
+
+SSID: Administrativo
+Senha: 2509662125096621
+
+SSID: Pedagogico
+Senha: 1266905212669052
+
+SSID: Visitantes
+Senha: emei25096621
+----------------------------------------
+
+25110330 - CMEI EL SHADDAY
+
+SSID: Administrativo
+Senha: 2511033025110330
+
+SSID: Pedagogico
+Senha: 0330115203301152
+
+SSID: Visitantes
+Senha: cmei25110330
+----------------------------------------
+
+25113194 - EM JOSE PEREGRINO DE CARVALHO
+
+SSID: Administrativo
+Senha: 2511319425113194
+
+SSID: Pedagogico
+Senha: 4913115249131152
+
+SSID: Visitantes
+Senha: em25113194
+----------------------------------------
+
+25114859 - EM ZUMBI DOS PALMARES
+
+SSID: Administrativo
+Senha: 2511485925114859
+
+SSID: Pedagogico
+Senha: 9584115295841152
+
+SSID: Visitantes
+Senha: em25114859
+----------------------------------------
+
+25114999 - EM PEDRA DO REINO
+
+SSID: Administrativo
+Senha: 2511499925114999
+
+SSID: Pedagogico
+Senha: 9994115299941152
+
+SSID: Visitantes
+Senha: em25114999
+----------------------------------------
+
+25119427 - CMEI JOAO LEITE GAMBARRA NETO
+
+SSID: Administrativo
+Senha: 2511942725119427
+
+SSID: Pedagogico
+Senha: 7249115272491152
+
+SSID: Visitantes
+Senha: cmei25119427
+----------------------------------------
+
+25123491 - EM PADRE PEDRO SERRAO
+
+SSID: Administrativo
+Senha: 2512349125123491
+
+SSID: Pedagogico
+Senha: 1943215219432152
+
+SSID: Visitantes
+Senha: em25123491
+----------------------------------------
+
+25129600 - CMEI ARTUR ANTONIO BELARMINO FERREIRA
+
+SSID: Administrativo
+Senha: 2512960025129600
+
+SSID: Pedagogico
+Senha: 0069215200692152
+
+SSID: Visitantes
+Senha: cmei25129600
+----------------------------------------
+
+25095390 - EM AMERICO FALCAO
+
+SSID: Administrativo
+Senha: 2509539025095390
+
+SSID: Pedagogico
+Senha: 0935905209359052
+
+SSID: Visitantes
+Senha: em25095390
+----------------------------------------
+
+25095480 - EM APOLONIO SALES DE MIRANDA
+
+SSID: Administrativo
+Senha: 2509548025095480
+
+SSID: Pedagogico
+Senha: 0845905208459052
+
+SSID: Visitantes
+Senha: em25095480
+----------------------------------------
+
+25095560 - EM CASTRO ALVES
+
+SSID: Administrativo
+Senha: 2509556025095560
+
+SSID: Pedagogico
+Senha: 0655905206559052
+
+SSID: Visitantes
+Senha: em25095560
+----------------------------------------
+
+25095668 - EM DAMASIO BARBOSA DA FRANCA
+
+SSID: Administrativo
+Senha: 2509566825095668
+
+SSID: Pedagogico
+Senha: 8665905286659052
+
+SSID: Visitantes
+Senha: em25095668
+----------------------------------------
+
+25095692 - EM PROFESSOR ANISIO TEIXEIRA
+
+SSID: Administrativo
+Senha: 2509569225095692
+
+SSID: Pedagogico
+Senha: 2965905229659052
+
+SSID: Visitantes
+Senha: em25095692
+----------------------------------------
+
+25096001 - EM GENERAL ANGELO FRANCISCO NOTARE
+
+SSID: Administrativo
+Senha: 2509600125096001
+
+SSID: Pedagogico
+Senha: 1006905210069052
+
+SSID: Visitantes
+Senha: em25096001
+----------------------------------------
+
+25096079 - EM JOSE EUGENIO LINS DE ALBUQUERQUE
+
+SSID: Administrativo
+Senha: 2509607925096079
+
+SSID: Pedagogico
+Senha: 9706905297069052
+
+SSID: Visitantes
+Senha: em25096079
+----------------------------------------
+
+25096109 - EM LEONIDAS SANTIAGO
+
+SSID: Administrativo
+Senha: 2509610925096109
+
+SSID: Pedagogico
+Senha: 9016905290169052
+
+SSID: Visitantes
+Senha: em25096109
+----------------------------------------
+
+25096338 - EM AGOSTINHO FONSECA NETO
+
+SSID: Administrativo
+Senha: 2509633825096338
+
+SSID: Pedagogico
+Senha: 8336905283369052
+
+SSID: Visitantes
+Senha: em25096338
+----------------------------------------
+
+25096389 - EM PROFESSOR LUIZ MENDES PONTES
+
+SSID: Administrativo
+Senha: 2509638925096389
+
+SSID: Pedagogico
+Senha: 9836905298369052
+
+SSID: Visitantes
+Senha: em25096389
+----------------------------------------
+
+25096486 - EM SANTOS DUMONT
+
+SSID: Administrativo
+Senha: 2509648625096486
+
+SSID: Pedagogico
+Senha: 6846905268469052
+
+SSID: Visitantes
+Senha: em25096486
+----------------------------------------
+
+25096516 - EM SERAFICO DA NOBREGA
+
+SSID: Administrativo
+Senha: 2509651625096516
+
+SSID: Pedagogico
+Senha: 6156905261569052
+
+SSID: Visitantes
+Senha: em25096516
+----------------------------------------
+
+25096575 - EM VIRGINIUS DA GAMA E MELO
+
+SSID: Administrativo
+Senha: 2509657525096575
+
+SSID: Pedagogico
+Senha: 5756905257569052
+
+SSID: Visitantes
+Senha: em25096575
+----------------------------------------
+
+25096656 - EMEI PADRE BARTOLOMEU DE GUSMAO
+
+SSID: Administrativo
+Senha: 2509665625096656
+
+SSID: Pedagogico
+Senha: 6566905265669052
+
+SSID: Visitantes
+Senha: emei25096656
+----------------------------------------
+
+25096664 - EM PADRE LEONEL DA FRANCA
+
+SSID: Administrativo
+Senha: 2509666425096664
+
+SSID: Pedagogico
+Senha: 4666905246669052
+
+SSID: Visitantes
+Senha: em25096664
+----------------------------------------
+
+25096680 - EMEI UBIRAJARA TARGINO BOTTO
+
+SSID: Administrativo
+Senha: 2509668025096680
+
+SSID: Pedagogico
+Senha: 0866905208669052
+
+SSID: Visitantes
+Senha: emei25096680
+----------------------------------------
+
+25113186 - EMAI PROFESSOR PAULO FREIRE
+
+SSID: Administrativo
+Senha: 2511318625113186
+
+SSID: Pedagogico
+Senha: 6813115268131152
+
+SSID: Visitantes
+Senha: emai25113186
+----------------------------------------
+
+25127713 - CMEI MARIA DO SOCORRO RODRIGUES
+
+SSID: Administrativo
+Senha: 2512771325127713
+
+SSID: Pedagogico
+Senha: 3177215231772152
+
+SSID: Visitantes
+Senha: cmei25127713
+----------------------------------------
+
+25128272 - CMEI MARCIA SUENIA MADRUGA ALVES DA SILVA
+
+SSID: Administrativo
+Senha: 2512827225128272
+
+SSID: Pedagogico
+Senha: 2728215227282152
+
+SSID: Visitantes
+Senha: cmei25128272
+----------------------------------------
+
+25129619 - CMEI MARIA AUXILIADORA AMARAL DI LORENZO
+
+SSID: Administrativo
+Senha: 2512961925129619
+
+SSID: Pedagogico
+Senha: 9169215291692152
+
+SSID: Visitantes
+Senha: cmei25129619
+----------------------------------------
+
+25130455 - EMEI BILINGUE DOM JOSE MARIA PIRES
+
+SSID: Administrativo
+Senha: 2513045525130455
+
+SSID: Pedagogico
+Senha: 5540315255403152
+
+SSID: Visitantes
+Senha: emei25130455
+----------------------------------------
+
+25095374 - EM ALMIRANTE BARROSO
+
+SSID: Administrativo
+Senha: 2509537425095374
+
+SSID: Pedagogico
+Senha: 4735905247359052
+
+SSID: Visitantes
+Senha: em25095374
+----------------------------------------
+
+25095447 - EM ANITA TRIGUEIRO DO VALLE
+
+SSID: Administrativo
+Senha: 2509544725095447
+
+SSID: Pedagogico
+Senha: 7445905274459052
+
+SSID: Visitantes
+Senha: em25095447
+----------------------------------------
+
+25095501 - EMAI AUGUSTO DOS ANJOS
+
+SSID: Administrativo
+Senha: 2509550125095501
+
+SSID: Pedagogico
+Senha: 1055905210559052
+
+SSID: Visitantes
+Senha: emai25095501
+----------------------------------------
+
+25095528 - EM CANTALICE LEITE MAGALHAES
+
+SSID: Administrativo
+Senha: 2509552825095528
+
+SSID: Pedagogico
+Senha: 8255905282559052
+
+SSID: Visitantes
+Senha: em25095528
+----------------------------------------
+
+25095609 - EM COMENDADOR CICERO LEITE
+
+SSID: Administrativo
+Senha: 2509560925095609
+
+SSID: Pedagogico
+Senha: 9065905290659052
+
+SSID: Visitantes
+Senha: em25095609
+----------------------------------------
+
+25095676 - EM EDUCADOR FRANCISCO PEREIRA DA NOBREGA
+
+SSID: Administrativo
+Senha: 2509567625095676
+
+SSID: Pedagogico
+Senha: 6765905267659052
+
+SSID: Visitantes
+Senha: em25095676
+----------------------------------------
+
+25095749 - EM ZULMIRA DE NOVAIS
+
+SSID: Administrativo
+Senha: 2509574925095749
+
+SSID: Pedagogico
+Senha: 9475905294759052
+
+SSID: Visitantes
+Senha: em25095749
+----------------------------------------
+
+25096400 - EMAI PROFESSOR OSCAR DE CASTRO
+
+SSID: Administrativo
+Senha: 2509640025096400
+
+SSID: Pedagogico
+Senha: 0046905200469052
+
+SSID: Visitantes
+Senha: emai25096400
+----------------------------------------
+
+25096559 - EM THARCILLA BARBOSA DA FRANCA
+
+SSID: Administrativo
+Senha: 2509655925096559
+
+SSID: Pedagogico
+Senha: 9556905295569052
+
+SSID: Visitantes
+Senha: em25096559
+----------------------------------------
+
+25097733 - EM DOM ADAUTO
+
+SSID: Administrativo
+Senha: 2509773325097733
+
+SSID: Pedagogico
+Senha: 3377905233779052
+
+SSID: Visitantes
+Senha: em25097733
+----------------------------------------
+
+25114867 - EM ARUANDA
+
+SSID: Administrativo
+Senha: 2511486725114867
+
+SSID: Pedagogico
+Senha: 7684115276841152
+
+SSID: Visitantes
+Senha: em25114867
+----------------------------------------
+
+25092588 - EMEI JOAO XXIII
+
+SSID: Administrativo
+Senha: 2509258825092588
+
+SSID: Pedagogico
+Senha: 8852905288529052
+
+SSID: Visitantes
+Senha: emei25092588
+----------------------------------------
+
+25095366 - EM MOEMA TINOCO CUNHA LIMA
+
+SSID: Administrativo
+Senha: 2509536625095366
+
+SSID: Pedagogico
+Senha: 6635905266359052
+
+SSID: Visitantes
+Senha: em25095366
+----------------------------------------
+
+25095595 - EM ANTONIO SANTOS COELHO NETO
+
+SSID: Administrativo
+Senha: 2509559525095595
+
+SSID: Pedagogico
+Senha: 5955905259559052
+
+SSID: Visitantes
+Senha: em25095595
+----------------------------------------
+
+25095854 - EMAI DUQUE DE CAXIAS
+
+SSID: Administrativo
+Senha: 2509585425095854
+
+SSID: Pedagogico
+Senha: 4585905245859052
+
+SSID: Visitantes
+Senha: emai25095854
+----------------------------------------
+
+25095900 - EM FENELON CAMARA
+
+SSID: Administrativo
+Senha: 2509590025095900
+
+SSID: Pedagogico
+Senha: 0095905200959052
+
+SSID: Visitantes
+Senha: em25095900
+----------------------------------------
+
+25096206 - EM MINISTRO JOSE AMERICO DE ALMEIDA
+
+SSID: Administrativo
+Senha: 2509620625096206
+
+SSID: Pedagogico
+Senha: 6026905260269052
+
+SSID: Visitantes
+Senha: em25096206
+----------------------------------------
+
+25096354 - EM PROFESSOR HUGO MOURA
+
+SSID: Administrativo
+Senha: 2509635425096354
+
+SSID: Pedagogico
+Senha: 4536905245369052
+
+SSID: Visitantes
+Senha: em25096354
+----------------------------------------
+
+25096427 - EMAI ESCRITOR LUIZ AUGUSTO CRISPIM
+
+SSID: Administrativo
+Senha: 2509642725096427
+
+SSID: Pedagogico
+Senha: 7246905272469052
+
+SSID: Visitantes
+Senha: emai25096427
+----------------------------------------
+
+25096494 - EM SEN RUY CARNEIRO
+
+SSID: Administrativo
+Senha: 2509649425096494
+
+SSID: Pedagogico
+Senha: 4946905249469052
+
+SSID: Visitantes
+Senha: em25096494
+----------------------------------------
+
+25096613 - EM VIOLETA FORMIGA
+
+SSID: Administrativo
+Senha: 2509661325096613
+
+SSID: Pedagogico
+Senha: 3166905231669052
+
+SSID: Visitantes
+Senha: em25096613
+----------------------------------------
+
+25096672 - EMAI ECONOMISTA CELSO MONTEIRO FURTADO
+
+SSID: Administrativo
+Senha: 2509667225096672
+
+SSID: Pedagogico
+Senha: 2766905227669052
+
+SSID: Visitantes
+Senha: emai25096672
+----------------------------------------
+
+25113178 - EM DARCY RIBEIRO
+
+SSID: Administrativo
+Senha: 2511317825113178
+
+SSID: Pedagogico
+Senha: 8713115287131152
+
+SSID: Visitantes
+Senha: em25113178
+----------------------------------------
+
+25125257 - EMAI RADEGUNDIS FEITOSA NUNES
+
+SSID: Administrativo
+Senha: 2512525725125257
+
+SSID: Pedagogico
+Senha: 7525215275252152
+
+SSID: Visitantes
+Senha: emai25125257
+----------------------------------------
+
+25129252 - EM PROFESSORA LUCIA GIOVANNA DUARTE DE MELO
+
+SSID: Administrativo
+Senha: 2512925225129252
+
+SSID: Pedagogico
+Senha: 2529215225292152
+
+SSID: Visitantes
+Senha: em25129252
+----------------------------------------
+
+25132881 - EM ANTONIA LUCIA NAVARRO BRAGA
+
+SSID: Administrativo
+Senha: 2513288125132881
+
+SSID: Pedagogico
+Senha: 1882315218823152
+
+SSID: Visitantes
+Senha: em25132881
+----------------------------------------
+
+25092570 - EM PROFESSOR DURMEVAL TRIGUEIRO MENDES
+
+SSID: Administrativo
+Senha: 2509257025092570
+
+SSID: Pedagogico
+Senha: 0752905207529052
+
+SSID: Visitantes
+Senha: em25092570
+----------------------------------------
+
+25095684 - EM DAVID TRINDADE
+
+SSID: Administrativo
+Senha: 2509568425095684
+
+SSID: Pedagogico
+Senha: 4865905248659052
+
+SSID: Visitantes
+Senha: em25095684
+----------------------------------------
+
+25096176 - EM PROFESSOR JOAO GADELHA DE OLIVEIRA FILHO
+
+SSID: Administrativo
+Senha: 2509617625096176
+
+SSID: Pedagogico
+Senha: 6716905267169052
+
+SSID: Visitantes
+Senha: em25096176
+----------------------------------------
+
+25096362 - EMAI GOVERNADOR LEONEL BRIZOLA
+
+SSID: Administrativo
+Senha: 2509636225096362
+
+SSID: Pedagogico
+Senha: 2636905226369052
+
+SSID: Visitantes
+Senha: emai25096362
+----------------------------------------
+
+25096419 - EM PROFESSOR LYNALDO CAVALCANTI DE ALBUQUERQUE
+
+SSID: Administrativo
+Senha: 2509641925096419
+
+SSID: Pedagogico
+Senha: 9146905291469052
+
+SSID: Visitantes
+Senha: em25096419
+----------------------------------------
+
+25114840 - EM INDIO PIRAGIBE
+
+SSID: Administrativo
+Senha: 2511484025114840
+
+SSID: Pedagogico
+Senha: 0484115204841152
+
+SSID: Visitantes
+Senha: em25114840
+----------------------------------------
+
+25125230 - EMEI ESCOLA CIVICO MILITAR CHICO XAVIER
+
+SSID: Administrativo
+Senha: 2512523025125230
+
+SSID: Pedagogico
+Senha: 0325215203252152
+
+SSID: Visitantes
+Senha: emei25125230
+----------------------------------------
+
+25129260 - EM DEPUTADO FERNANDO PAULO CARRILHO MILANEZ
+
+SSID: Administrativo
+Senha: 2512926025129260
+
+SSID: Pedagogico
+Senha: 0629215206292152
+
+SSID: Visitantes
+Senha: em25129260
+----------------------------------------
+
+25130579 - EM DEPUTADO EDME TAVARES DE ALBUQUERQUE
+
+SSID: Administrativo
+Senha: 2513057925130579
+
+SSID: Pedagogico
+Senha: 9750315297503152
+
+SSID: Visitantes
+Senha: em25130579
+----------------------------------------
+
+25131010 - EM DEPUTADO JOACIL DE BRITO PEREIRA
+
+SSID: Administrativo
+Senha: 2513101025131010
+
+SSID: Pedagogico
+Senha: 0101315201013152
+
+SSID: Visitantes
+Senha: em25131010
+----------------------------------------
+
+25258940 - EM PROFESSOR AFONSO PEREIRA DA SILVA
+
+SSID: Administrativo
+Senha: 2525894025258940
+
+SSID: Pedagogico
+Senha: 0498525204985252
+
+SSID: Visitantes
+Senha: em25258940
+----------------------------------------
+
+25095455 - EM ANTENOR NAVARRO
+
+SSID: Administrativo
+Senha: 2509545525095455
+
+SSID: Pedagogico
+Senha: 5545905255459052
+
+SSID: Visitantes
+Senha: em25095455
+----------------------------------------
+
+25105612 - EM NAZINHA BARBOSA
+
+SSID: Administrativo
+Senha: 2510561225105612
+
+SSID: Pedagogico
+Senha: 2165015221650152
+
+SSID: Visitantes
+Senha: em25105612
+----------------------------------------
+
+25114875 - EM DOM HELDER CAMARA
+
+SSID: Administrativo
+Senha: 2511487525114875
+
+SSID: Pedagogico
+Senha: 5784115257841152
+
+SSID: Visitantes
+Senha: em25114875
+----------------------------------------
+
+25095463 - EM QUILOMBOLA PROFESSORA ANTONIA DO SOCORRO SILVA MACHADO
+
+SSID: Administrativo
+Senha: 2509546325095463
+
+SSID: Pedagogico
+Senha: 3645905236459052
+
+SSID: Visitantes
+Senha: em25095463
+----------------------------------------
+
+25096052 - EM JOAO MONTEIRO DA FRANCA
+
+SSID: Administrativo
+Senha: 2509605225096052
+
+SSID: Pedagogico
+Senha: 2506905225069052
+
+SSID: Visitantes
+Senha: em25096052
+----------------------------------------
+
+25114980 - EM LUIZ VAZ DE CAMOES
+
+SSID: Administrativo
+Senha: 2511498025114980
+
+SSID: Pedagogico
+Senha: 0894115208941152
+
+SSID: Visitantes
+Senha: em25114980
+----------------------------------------
+
+25096435 - EM PROFESSORA ANA CRISTINA ROLIM MACHADO
+
+SSID: Administrativo
+Senha: 2509643525096435
+
+SSID: Pedagogico
+Senha: 5346905253469052
+
+SSID: Visitantes
+Senha: em25096435
+----------------------------------------
+
+25120484 - EM DOM MARCELO PINTO CARVALHEIRA
+
+SSID: Administrativo
+Senha: 2512048425120484
+
+SSID: Pedagogico
+Senha: 4840215248402152
+
+SSID: Visitantes
+Senha: em25120484
+----------------------------------------
+
+25139401 - EM PROFESSORA ANAYDE BEIRIZ
+
+SSID: Administrativo
+Senha: 2513940125139401
+
+SSID: Pedagogico
+Senha: 1049315210493152
+
+SSID: Visitantes
+Senha: em25139401
+----------------------------------------
+
+25149806 - EM JORNALISTA RAIMUNDO NONATO BATISTA
+
+SSID: Administrativo
+Senha: 2514980625149806
+
+SSID: Pedagogico
+Senha: 6089415260894152
+
+SSID: Visitantes
+Senha: em25149806
+----------------------------------------
+
+15169120 - EMEI JOAO E MARIA
+
+SSID: Administrativo
+Senha: 1516912015169120
+
+SSID: Pedagogico
+Senha: 0219615102196151
+
+SSID: Visitantes
+Senha: emei15169120
+----------------------------------------
+
+15213005 - EMEI F JOAO SILVA MASCARENHAS
+
+SSID: Administrativo
+Senha: 1521300515213005
+
+SSID: Pedagogico
+Senha: 5003125150031251
+
+SSID: Visitantes
+Senha: emei15213005
+----------------------------------------
+
+15547973 - EMEI CRISTA PAZ
+
+SSID: Administrativo
+Senha: 1554797315547973
+
+SSID: Pedagogico
+Senha: 3797455137974551
+
+SSID: Visitantes
+Senha: emei15547973
+----------------------------------------
+
+15561607 - EMEI BOM PASTOR
+
+SSID: Administrativo
+Senha: 1556160715561607
+
+SSID: Pedagogico
+Senha: 7061655170616551
+
+SSID: Visitantes
+Senha: emei15561607
+----------------------------------------
+
+15561615 - EMEI ALEGRIA
+
+SSID: Administrativo
+Senha: 1556161515561615
+
+SSID: Pedagogico
+Senha: 5161655151616551
+
+SSID: Visitantes
+Senha: emei15561615
+----------------------------------------
+
+15000346 - ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL GETULIO VARGAS
+
+SSID: Administrativo
+Senha: 1500034615000346
+
+SSID: Pedagogico
+Senha: 6430005164300051
+
+SSID: Visitantes
+Senha: escola15000346
+----------------------------------------
+
+15000605 - EMEI DISNEYLANDIA
+
+SSID: Administrativo
+Senha: 1500060515000605
+
+SSID: Pedagogico
+Senha: 5060005150600051
+
+SSID: Visitantes
+Senha: emei15000605
+----------------------------------------
+
+15105008 - EMEF AMAURI DA SILVA MORAES
+
+SSID: Administrativo
+Senha: 1510500815105008
+
+SSID: Pedagogico
+Senha: 8005015180050151
+
+SSID: Visitantes
+Senha: emef15105008
+----------------------------------------
+
+15520439 - EMEF VER RAIMUNDO DE SOUSA COELHO
+
+SSID: Administrativo
+Senha: 1552043915520439
+
+SSID: Pedagogico
+Senha: 9340255193402551
+
+SSID: Visitantes
+Senha: emef15520439
+----------------------------------------
+
+15000389 - EMEIF MARIO PEREIRA FILHO
+
+SSID: Administrativo
+Senha: 1500038915000389
+
+SSID: Pedagogico
+Senha: 9830005198300051
+
+SSID: Visitantes
+Senha: emeif15000389
+----------------------------------------
+
+15000702 - EMEF PROF MARIA DA SILVA PEREIRA
+
+SSID: Administrativo
+Senha: 1500070215000702
+
+SSID: Pedagogico
+Senha: 2070005120700051
+
+SSID: Visitantes
+Senha: emef15000702
+----------------------------------------
+
+15000800 - EMEF PROF MARIA DA SAUDE PINHEIRO CUNHA
+
+SSID: Administrativo
+Senha: 1500080015000800
+
+SSID: Pedagogico
+Senha: 0080005100800051
+
+SSID: Visitantes
+Senha: emef15000800
+----------------------------------------
+
+15104044 - EMEF MARIA LUCIA NASCIMENTO DA SILVA
+
+SSID: Administrativo
+Senha: 1510404415104044
+
+SSID: Pedagogico
+Senha: 4404015144040151
+
+SSID: Visitantes
+Senha: emef15104044
+----------------------------------------
+
+15159752 - EMEF ANTONIO MOREIRA ROCHA
+
+SSID: Administrativo
+Senha: 1515975215159752
+
+SSID: Pedagogico
+Senha: 2579515125795151
+
+SSID: Visitantes
+Senha: emef15159752
+----------------------------------------
+
+15547965 - EMEF BATISTA DILMA ROOSLI
+
+SSID: Administrativo
+Senha: 1554796515547965
+
+SSID: Pedagogico
+Senha: 5697455156974551
+
+SSID: Visitantes
+Senha: emef15547965
+----------------------------------------
+
+15164683 - EMEI SEMENTINHA DO SABER
+
+SSID: Administrativo
+Senha: 1516468315164683
+
+SSID: Pedagogico
+Senha: 3864615138646151
+
+SSID: Visitantes
+Senha: emei15164683
+----------------------------------------
+
+15577074 - EMEI F ROSA DE SAROM
+
+SSID: Administrativo
+Senha: 1557707415577074
+
+SSID: Pedagogico
+Senha: 4707755147077551
+
+SSID: Visitantes
+Senha: emei15577074
+----------------------------------------
+
+15104060 - EMEF ELZA ALBUQUERQUE DE LIMA
+
+SSID: Administrativo
+Senha: 1510406015104060
+
+SSID: Pedagogico
+Senha: 0604015106040151
+
+SSID: Visitantes
+Senha: emef15104060
+----------------------------------------
+
+15001423 - EMEF ZELINDA DE SOUZA GUIMARAES
+
+SSID: Administrativo
+Senha: 1500142315001423
+
+SSID: Pedagogico
+Senha: 3241005132410051
+
+SSID: Visitantes
+Senha: emef15001423
+----------------------------------------
+
+16005775 - PRE ESC TIA RAIMUNDA PUREZA
+
+SSID: Administrativo
+Senha: 1600577516005775
+
+SSID: Pedagogico
+Senha: 5775006157750061
+
+SSID: Visitantes
+Senha: pre16005775
+----------------------------------------
+
+16005538 - ESC MUL DOMINGOS VALENTE BARRETO
+
+SSID: Administrativo
+Senha: 1600553816005538
+
+SSID: Pedagogico
+Senha: 8355006183550061
+
+SSID: Visitantes
+Senha: esc16005538
+----------------------------------------
+
+15007383 - EMEF DE AIRI
+
+SSID: Administrativo
+Senha: 1500738315007383
+
+SSID: Pedagogico
+Senha: 3837005138370051
+
+SSID: Visitantes
+Senha: emef15007383
+----------------------------------------
+
+15009084 - EMEF CABECEIRA DO JACARECAPA
+
+SSID: Administrativo
+Senha: 1500908415009084
+
+SSID: Pedagogico
+Senha: 4809005148090051
+
+SSID: Visitantes
+Senha: emef15009084
+----------------------------------------
+
+15518426 - CMEI DEUS PROVERA
+
+SSID: Administrativo
+Senha: 1551842615518426
+
+SSID: Pedagogico
+Senha: 6248155162481551
+
+SSID: Visitantes
+Senha: cmei15518426
+----------------------------------------
+
+15572048 - CMEI SONHO ENCANTADO
+
+SSID: Administrativo
+Senha: 1557204815572048
+
+SSID: Pedagogico
+Senha: 8402755184027551
+
+SSID: Visitantes
+Senha: cmei15572048
+----------------------------------------
+
+15009327 - CMEI VOVO CHIQUINHA
+
+SSID: Administrativo
+Senha: 1500932715009327
+
+SSID: Pedagogico
+Senha: 7239005172390051
+
+SSID: Visitantes
+Senha: cmei15009327
+----------------------------------------
+
+15009343 - CMEI MUNICIPAL ABELINHA
+
+SSID: Administrativo
+Senha: 1500934315009343
+
+SSID: Pedagogico
+Senha: 3439005134390051
+
+SSID: Visitantes
+Senha: cmei15009343
+----------------------------------------
+
+15219097 - EMEI E F ANTONIO CHAVES JARDINA
+
+SSID: Administrativo
+Senha: 1521909715219097
+
+SSID: Pedagogico
+Senha: 7909125179091251
+
+SSID: Visitantes
+Senha: emei15219097
+----------------------------------------
+
+15572030 - CMEI CINDERELA
+
+SSID: Administrativo
+Senha: 1557203015572030
+
+SSID: Pedagogico
+Senha: 0302755103027551
+
+SSID: Visitantes
+Senha: cmei15572030
+----------------------------------------
+
+15581241 - CMEI TIA ANASTACIA
+
+SSID: Administrativo
+Senha: 1558124115581241
+
+SSID: Pedagogico
+Senha: 1421855114218551
+
+SSID: Visitantes
+Senha: cmei15581241
+----------------------------------------
+
+15007782 - EMEI F AGUA BRANCA DO PAULINO
+
+SSID: Administrativo
+Senha: 1500778215007782
+
+SSID: Pedagogico
+Senha: 2877005128770051
+
+SSID: Visitantes
+Senha: emei15007782
+----------------------------------------
+
+15008398 - EMEF CICERO JOSE DA ROCHA
+
+SSID: Administrativo
+Senha: 1500839815008398
+
+SSID: Pedagogico
+Senha: 8938005189380051
+
+SSID: Visitantes
+Senha: emef15008398
+----------------------------------------
+
+15143023 - EMEI E F JOSE HOLANDA DA COSTA
+
+SSID: Administrativo
+Senha: 1514302315143023
+
+SSID: Pedagogico
+Senha: 3203415132034151
+
+SSID: Visitantes
+Senha: emei15143023
+----------------------------------------
+
+15164748 - EMEI F PROF IERECE MIRANDA DE MELO MOREIRA
+
+SSID: Administrativo
+Senha: 1516474815164748
+
+SSID: Pedagogico
+Senha: 8474615184746151
+
+SSID: Visitantes
+Senha: emei15164748
+----------------------------------------
+
+15172945 - EMEF PROFA JUDITH SIMOES DA COSTA
+
+SSID: Administrativo
+Senha: 1517294515172945
+
+SSID: Pedagogico
+Senha: 5492715154927151
+
+SSID: Visitantes
+Senha: emef15172945
+----------------------------------------
+
+15517969 - EMEF CENTRO GRANDE
+
+SSID: Administrativo
+Senha: 1551796915517969
+
+SSID: Pedagogico
+Senha: 9697155196971551
+
+SSID: Visitantes
+Senha: emef15517969
+----------------------------------------
+
+15518434 - CMEI TIA FATIMA
+
+SSID: Administrativo
+Senha: 1551843415518434
+
+SSID: Pedagogico
+Senha: 4348155143481551
+
+SSID: Visitantes
+Senha: cmei15518434
+----------------------------------------
+
+15007332 - EMEI E F PROF ORLANDO COSTA
+
+SSID: Administrativo
+Senha: 1500733215007332
+
+SSID: Pedagogico
+Senha: 2337005123370051
+
+SSID: Visitantes
+Senha: emei15007332
+----------------------------------------
+
+15008614 - EMEF ORLANDO TELES DA COSTA
+
+SSID: Administrativo
+Senha: 1500861415008614
+
+SSID: Pedagogico
+Senha: 4168005141680051
+
+SSID: Visitantes
+Senha: emef15008614
+----------------------------------------
+
+15007294 - EMEI F DR GAMA MALCHER
+
+SSID: Administrativo
+Senha: 1500729415007294
+
+SSID: Pedagogico
+Senha: 4927005149270051
+
+SSID: Visitantes
+Senha: emei15007294
+----------------------------------------
+
+15007677 - EMEI F PROFA MARIA DE LOURDES SOUZA TORRES
+
+SSID: Administrativo
+Senha: 1500767715007677
+
+SSID: Pedagogico
+Senha: 7767005177670051
+
+SSID: Visitantes
+Senha: emei15007677
+----------------------------------------
+
+15007979 - EMEF MURUMURU
+
+SSID: Administrativo
+Senha: 1500797915007979
+
+SSID: Pedagogico
+Senha: 9797005197970051
+
+SSID: Visitantes
+Senha: emef15007979
+----------------------------------------
+
+15008983 - EMEF SAO DIOGO
+
+SSID: Administrativo
+Senha: 1500898315008983
+
+SSID: Pedagogico
+Senha: 3898005138980051
+
+SSID: Visitantes
+Senha: emef15008983
+----------------------------------------
+
+15153843 - EMEI E F PROF MARIA ERANDIR NOGUEIRA
+
+SSID: Administrativo
+Senha: 1515384315153843
+
+SSID: Pedagogico
+Senha: 3483515134835151
+
+SSID: Visitantes
+Senha: emei15153843
+----------------------------------------
+
+15007359 - EMEF STA CRUZ
+
+SSID: Administrativo
+Senha: 1500735915007359
+
+SSID: Pedagogico
+Senha: 9537005195370051
+
+SSID: Visitantes
+Senha: emef15007359
+----------------------------------------
+
+15008100 - EMEF PARICO
+
+SSID: Administrativo
+Senha: 1500810015008100
+
+SSID: Pedagogico
+Senha: 0018005100180051
+
+SSID: Visitantes
+Senha: emef15008100
+----------------------------------------
+
+15008126 - EMEF PREF ANTONIO PEREIRA DE ARAUJO
+
+SSID: Administrativo
+Senha: 1500812615008126
+
+SSID: Pedagogico
+Senha: 6218005162180051
+
+SSID: Visitantes
+Senha: emef15008126
+----------------------------------------
+
+15008215 - EMEF VAI QUEM QUER
+
+SSID: Administrativo
+Senha: 1500821515008215
+
+SSID: Pedagogico
+Senha: 5128005151280051
+
+SSID: Visitantes
+Senha: emef15008215
+----------------------------------------
+
+15008452 - EMEI F DR JOAO TERTULIANO DE ALMEIDA LINS
+
+SSID: Administrativo
+Senha: 1500845215008452
+
+SSID: Pedagogico
+Senha: 2548005125480051
+
+SSID: Visitantes
+Senha: emei15008452
+----------------------------------------
+
+15008487 - EMEI E F EXPEDITO CORREA MOREIRA
+
+SSID: Administrativo
+Senha: 1500848715008487
+
+SSID: Pedagogico
+Senha: 7848005178480051
+
+SSID: Visitantes
+Senha: emei15008487
+----------------------------------------
+
+15166023 - CMEI PROFESSOR JOAO PEDRO LIMA DA SILVA
+
+SSID: Administrativo
+Senha: 1516602315166023
+
+SSID: Pedagogico
+Senha: 3206615132066151
+
+SSID: Visitantes
+Senha: cmei15166023
+----------------------------------------
+
+15007367 - EMEF AFRANIO A DE ALMEIDA LINS
+
+SSID: Administrativo
+Senha: 1500736715007367
+
+SSID: Pedagogico
+Senha: 7637005176370051
+
+SSID: Visitantes
+Senha: emef15007367
+----------------------------------------
+
+15007251 - EMEI E F PROF ROSALIA SIMOES BARBOSA
+
+SSID: Administrativo
+Senha: 1500725115007251
+
+SSID: Pedagogico
+Senha: 1527005115270051
+
+SSID: Visitantes
+Senha: emei15007251
+----------------------------------------
+
+15008282 - EMEF ANTONIO JOAQUIM MOREIRA
+
+SSID: Administrativo
+Senha: 1500828215008282
+
+SSID: Pedagogico
+Senha: 2828005128280051
+
+SSID: Visitantes
+Senha: emef15008282
+----------------------------------------
+
+15007871 - EMEF DR DATIS LIMA DE OLIVA
+
+SSID: Administrativo
+Senha: 1500787115007871
+
+SSID: Pedagogico
+Senha: 1787005117870051
+
+SSID: Visitantes
+Senha: emef15007871
+----------------------------------------
+
+15577392 - EEIEF PASTOR GILBERTO MARQUES DE SOUZA
+
+SSID: Administrativo
+Senha: 1557739215577392
+
+SSID: Pedagogico
+Senha: 2937755129377551
+
+SSID: Visitantes
+Senha: eeief15577392
+----------------------------------------
+
+15562735 - EMEF PREF CARIM MELEM
+
+SSID: Administrativo
+Senha: 1556273515562735
+
+SSID: Pedagogico
+Senha: 5372655153726551
+
+SSID: Visitantes
+Senha: emef15562735
+----------------------------------------
+
+15553370 - EMEI CRIANCA ESPERANCA
+
+SSID: Administrativo
+Senha: 1555337015553370
+
+SSID: Pedagogico
+Senha: 0733555107335551
+
+SSID: Visitantes
+Senha: emei15553370
+----------------------------------------
+
+15529045 - EMEI BOA ESPERANCA
+
+SSID: Administrativo
+Senha: 1552904515529045
+
+SSID: Pedagogico
+Senha: 5409255154092551
+
+SSID: Visitantes
+Senha: emei15529045
+----------------------------------------
+
+15579298 - EMEI PLACIDA FARIAS DE BRITO
+
+SSID: Administrativo
+Senha: 1557929815579298
+
+SSID: Pedagogico
+Senha: 8929755189297551
+
+SSID: Visitantes
+Senha: emei15579298
+----------------------------------------
+
+15579360 - EMEI FLORINDA GUERREIRO MILEO
+
+SSID: Administrativo
+Senha: 1557936015579360
+
+SSID: Pedagogico
+Senha: 0639755106397551
+
+SSID: Visitantes
+Senha: emei15579360
+----------------------------------------
+
+15003922 - EMEF ANA MARIA MILEO VIANA
+
+SSID: Administrativo
+Senha: 1500392215003922
+
+SSID: Pedagogico
+Senha: 2293005122930051
+
+SSID: Visitantes
+Senha: emef15003922
+----------------------------------------
+
+15004449 - EMEF SENADOR ALOYSIO DA COSTA CHAVES
+
+SSID: Administrativo
+Senha: 1500444915004449
+
+SSID: Pedagogico
+Senha: 9444005194440051
+
+SSID: Visitantes
+Senha: emef15004449
+----------------------------------------
+
+15004724 - EMEF RAIMUNDO MUNIZ DE FIGUEIREDO
+
+SSID: Administrativo
+Senha: 1500472415004724
+
+SSID: Pedagogico
+Senha: 4274005142740051
+
+SSID: Visitantes
+Senha: emef15004724
+----------------------------------------
+
+15579387 - EMEI MARIA PERPETUA ANDRADE RIBEIRO
+
+SSID: Administrativo
+Senha: 1557938715579387
+
+SSID: Pedagogico
+Senha: 7839755178397551
+
+SSID: Visitantes
+Senha: emei15579387
+----------------------------------------
+
+15002829 - EMEF PROFª MARIA QUEIROZ DE SOUZA
+
+SSID: Administrativo
+Senha: 1500282915002829
+
+SSID: Pedagogico
+Senha: 9282005192820051
+
+SSID: Visitantes
+Senha: emef15002829
+----------------------------------------
+
+15002870 - EMEF HELVECIO GUERREIRO
+
+SSID: Administrativo
+Senha: 1500287015002870
+
+SSID: Pedagogico
+Senha: 0782005107820051
+
+SSID: Visitantes
+Senha: emef15002870
+----------------------------------------
+
+15003442 - EMEF NOVA ESPERANCA
+
+SSID: Administrativo
+Senha: 1500344215003442
+
+SSID: Pedagogico
+Senha: 2443005124430051
+
+SSID: Visitantes
+Senha: emef15003442
+----------------------------------------
+
+15003663 - EMEI PROFª AMELIA FERRARI
+
+SSID: Administrativo
+Senha: 1500366315003663
+
+SSID: Pedagogico
+Senha: 3663005136630051
+
+SSID: Visitantes
+Senha: emei15003663
+----------------------------------------
+
+15166473 - EMEI PROFª AFONSINA ELINDA ARAGAO DE SOUZA
+
+SSID: Administrativo
+Senha: 1516647315166473
+
+SSID: Pedagogico
+Senha: 3746615137466151
+
+SSID: Visitantes
+Senha: emei15166473
+----------------------------------------
+
+15002888 - EMEF PROFESSOR ASSUNCAO
+
+SSID: Administrativo
+Senha: 1500288815002888
+
+SSID: Pedagogico
+Senha: 8882005188820051
+
+SSID: Visitantes
+Senha: emef15002888
+----------------------------------------
+
+15165230 - EMEF DEPUTADO GABRIEL GUERREIRO
+
+SSID: Administrativo
+Senha: 1516523015165230
+
+SSID: Pedagogico
+Senha: 0325615103256151
+
+SSID: Visitantes
+Senha: emef15165230
+----------------------------------------
+
+15002896 - EMEF SENADOR LAMEIRA BITTENCOURT
+
+SSID: Administrativo
+Senha: 1500289615002896
+
+SSID: Pedagogico
+Senha: 6982005169820051
+
+SSID: Visitantes
+Senha: emef15002896
+----------------------------------------
+
+15002900 - EMEF SANTA MARIA GORETTI
+
+SSID: Administrativo
+Senha: 1500290015002900
+
+SSID: Pedagogico
+Senha: 0092005100920051
+
+SSID: Visitantes
+Senha: emef15002900
+----------------------------------------
+
+15002950 - EMEIEF LAURA WANDERLEY DINIZ
+
+SSID: Administrativo
+Senha: 1500295015002950
+
+SSID: Pedagogico
+Senha: 0592005105920051
+
+SSID: Visitantes
+Senha: emeief15002950
+----------------------------------------
+
+15577040 - EMEF PROFª JOANA BANDEIRA MONTEIRO
+
+SSID: Administrativo
+Senha: 1557704015577040
+
+SSID: Pedagogico
+Senha: 0407755104077551
+
+SSID: Visitantes
+Senha: emef15577040
+----------------------------------------
+
+15559980 - EMEF PROFª ADELIA FIGUEIRA
+
+SSID: Administrativo
+Senha: 1555998015559980
+
+SSID: Pedagogico
+Senha: 0899555108995551
+
+SSID: Visitantes
+Senha: emef15559980
+----------------------------------------
+
+15579310 - EMEF MARIA POMPEIA IUDICE DA SILVA
+
+SSID: Administrativo
+Senha: 1557931015579310
+
+SSID: Pedagogico
+Senha: 0139755101397551
+
+SSID: Visitantes
+Senha: emef15579310
+----------------------------------------
+
+15542254 - EMEF PROFª IRACEMA GIVONI
+
+SSID: Administrativo
+Senha: 1554225415542254
+
+SSID: Pedagogico
+Senha: 4522455145224551
+
+SSID: Visitantes
+Senha: emef15542254
+----------------------------------------
+
+15553361 - EMEI SANTA ROSA
+
+SSID: Administrativo
+Senha: 1555336115553361
+
+SSID: Pedagogico
+Senha: 1633555116335551
+
+SSID: Visitantes
+Senha: emei15553361
+----------------------------------------
+
+15010066 - EMEI MOACIR NUNES CERQUEIRA
+
+SSID: Administrativo
+Senha: 1501006615010066
+
+SSID: Pedagogico
+Senha: 6600105166001051
+
+SSID: Visitantes
+Senha: emei15010066
+----------------------------------------
+
+15589056 - EMEI RUTH BAIA DA ROCHA
+
+SSID: Administrativo
+Senha: 1558905615589056
+
+SSID: Pedagogico
+Senha: 6509855165098551
+
+SSID: Visitantes
+Senha: emei15589056
+----------------------------------------
+
+15152839 - EMEI SAO TOME
+
+SSID: Administrativo
+Senha: 1515283915152839
+
+SSID: Pedagogico
+Senha: 9382515193825151
+
+SSID: Visitantes
+Senha: emei15152839
+----------------------------------------
+
+15009785 - EMEF DIOGO DE MORAIS BRAGA
+
+SSID: Administrativo
+Senha: 1500978515009785
+
+SSID: Pedagogico
+Senha: 5879005158790051
+
+SSID: Visitantes
+Senha: emef15009785
+----------------------------------------
+
+15010694 - EMEF SANTA ROSA
+
+SSID: Administrativo
+Senha: 1501069415010694
+
+SSID: Pedagogico
+Senha: 4960105149601051
+
+SSID: Visitantes
+Senha: emef15010694
+----------------------------------------
+
+15009580 - EMEI F SENADOR JARBAS GONCALVES PASSARINHO
+
+SSID: Administrativo
+Senha: 1500958015009580
+
+SSID: Pedagogico
+Senha: 0859005108590051
+
+SSID: Visitantes
+Senha: emei15009580
+----------------------------------------
+
+15010740 - EMEI F VISTA ALEGRE
+
+SSID: Administrativo
+Senha: 1501074015010740
+
+SSID: Pedagogico
+Senha: 0470105104701051
+
+SSID: Visitantes
+Senha: emei15010740
+----------------------------------------
+
+15096742 - EMEF JOSE ALFREDO SILVA HAGE SEDE
+
+SSID: Administrativo
+Senha: 1509674215096742
+
+SSID: Pedagogico
+Senha: 2476905124769051
+
+SSID: Visitantes
+Senha: emef15096742
+----------------------------------------
+
+15009483 - EMEF NOSSA SENHORA DE NAZARE I
+
+SSID: Administrativo
+Senha: 1500948315009483
+
+SSID: Pedagogico
+Senha: 3849005138490051
+
+SSID: Visitantes
+Senha: emef15009483
+----------------------------------------
+
+15152782 - EMEF JOAQUIM PEREIRA MENDES
+
+SSID: Administrativo
+Senha: 1515278215152782
+
+SSID: Pedagogico
+Senha: 2872515128725151
+
+SSID: Visitantes
+Senha: emef15152782
+----------------------------------------
+
+15010155 - EMEF NOSSA SENHORA DE NAZARE II
+
+SSID: Administrativo
+Senha: 1501015515010155
+
+SSID: Pedagogico
+Senha: 5510105155101051
+
+SSID: Visitantes
+Senha: emef15010155
+----------------------------------------
+
+15572129 - EMEF PRETEXTATO DA COSTA ALVARENGA
+
+SSID: Administrativo
+Senha: 1557212915572129
+
+SSID: Pedagogico
+Senha: 9212755192127551
+
+SSID: Visitantes
+Senha: emef15572129
+----------------------------------------
+
+21078602 - COLEGIO DEHON ENSINO FUNDAMENTAL
+
+SSID: Administrativo
+Senha: 2107860221078602
+
+SSID: Pedagogico
+Senha: 2068701220687012
+
+SSID: Visitantes
+Senha: colegio21078602
+----------------------------------------
+
+21078661 - CRECHE CIRANDA CIRANDINHA
+
+SSID: Administrativo
+Senha: 2107866121078661
+
+SSID: Pedagogico
+Senha: 1668701216687012
+
+SSID: Visitantes
+Senha: creche21078661
+----------------------------------------
+
+21078688 - JARDIM DE INFANCIA JESUS DE NAZARE
+
+SSID: Administrativo
+Senha: 2107868821078688
+
+SSID: Pedagogico
+Senha: 8868701288687012
+
+SSID: Visitantes
+Senha: jardim21078688
+----------------------------------------
+
+21080038 - UE PEDRO CALMON
+
+SSID: Administrativo
+Senha: 2108003821080038
+
+SSID: Pedagogico
+Senha: 8300801283008012
+
+SSID: Visitantes
+Senha: ue21080038
+----------------------------------------
+
+21080569 - UNIDADE ESCOLAR JOSE FERREIRA LEITE
+
+SSID: Administrativo
+Senha: 2108056921080569
+
+SSID: Pedagogico
+Senha: 9650801296508012
+
+SSID: Visitantes
+Senha: unidade21080569
+----------------------------------------
+
+21081050 - JI CHAPEUZINHO VERMELHO
+
+SSID: Administrativo
+Senha: 2108105021081050
+
+SSID: Pedagogico
+Senha: 0501801205018012
+
+SSID: Visitantes
+Senha: ji21081050
+----------------------------------------
+
+21081204 - UNIDADE ESCOLAR PADRE JOAO MOHANA
+
+SSID: Administrativo
+Senha: 2108120421081204
+
+SSID: Pedagogico
+Senha: 4021801240218012
+
+SSID: Visitantes
+Senha: unidade21081204
+----------------------------------------
+
+21081450 - UE GONCALVES DIAS
+
+SSID: Administrativo
+Senha: 2108145021081450
+
+SSID: Pedagogico
+Senha: 0541801205418012
+
+SSID: Visitantes
+Senha: ue21081450
+----------------------------------------
+
+21081484 - UI ACADEMICO JOSE SARNEY
+
+SSID: Administrativo
+Senha: 2108148421081484
+
+SSID: Pedagogico
+Senha: 4841801248418012
+
+SSID: Visitantes
+Senha: ui21081484
+----------------------------------------
+
+21081506 - UI COELHO NETO
+
+SSID: Administrativo
+Senha: 2108150621081506
+
+SSID: Pedagogico
+Senha: 6051801260518012
+
+SSID: Visitantes
+Senha: ui21081506
+----------------------------------------
+
+21081565 - UI ALUIZIO DE AZEVEDO
+
+SSID: Administrativo
+Senha: 2108156521081565
+
+SSID: Pedagogico
+Senha: 5651801256518012
+
+SSID: Visitantes
+Senha: ui21081565
+----------------------------------------
+
+21190374 - UE JOAQUIM OSORIO DUQUE ESTRADA
+
+SSID: Administrativo
+Senha: 2119037421190374
+
+SSID: Pedagogico
+Senha: 4730911247309112
+
+SSID: Visitantes
+Senha: ue21190374
+----------------------------------------
+
+21216959 - UE ASSIS MARRECA
+
+SSID: Administrativo
+Senha: 2121695921216959
+
+SSID: Pedagogico
+Senha: 9596121295961212
+
+SSID: Visitantes
+Senha: ue21216959
+----------------------------------------
+
+21219052 - UI ABDON BRAIDE
+
+SSID: Administrativo
+Senha: 2121905221219052
+
+SSID: Pedagogico
+Senha: 2509121225091212
+
+SSID: Visitantes
+Senha: ui21219052
+----------------------------------------
+
+21219060 - UNIDADE INTEGRADA FRANCISCO DE ASSIS SUDARIO DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 2121906021219060
+
+SSID: Pedagogico
+Senha: 0609121206091212
+
+SSID: Visitantes
+Senha: unidade21219060
+----------------------------------------
+
+21231001 - UNIDADE INTEGRADA DEURIS DE DEUS MORENO DIAS CARNEIRO
+
+SSID: Administrativo
+Senha: 2123100121231001
+
+SSID: Pedagogico
+Senha: 1001321210013212
+
+SSID: Visitantes
+Senha: unidade21231001
+----------------------------------------
+
+21240841 - UI FELIX LOPES DE SOUSA
+
+SSID: Administrativo
+Senha: 2124084121240841
+
+SSID: Pedagogico
+Senha: 1480421214804212
+
+SSID: Visitantes
+Senha: ui21240841
+----------------------------------------
+
+21255334 - UE ELESBAO CAMPELO SILVA
+
+SSID: Administrativo
+Senha: 2125533421255334
+
+SSID: Pedagogico
+Senha: 4335521243355212
+
+SSID: Visitantes
+Senha: ue21255334
+----------------------------------------
+
+21281939 - GRUPO ESCOLAR MUN FRANCISQUINHO PERNAMBUCANO
+
+SSID: Administrativo
+Senha: 2128193921281939
+
+SSID: Pedagogico
+Senha: 9391821293918212
+
+SSID: Visitantes
+Senha: grupo21281939
+----------------------------------------
+
+21282013 - UE PROF SILVANIA MARIA ALMEIDA SILVA
+
+SSID: Administrativo
+Senha: 2128201321282013
+
+SSID: Pedagogico
+Senha: 3102821231028212
+
+SSID: Visitantes
+Senha: ue21282013
+----------------------------------------
+
+21282510 - UE MARIA DA CONCEICAO SOARES SILVA
+
+SSID: Administrativo
+Senha: 2128251021282510
+
+SSID: Pedagogico
+Senha: 0152821201528212
+
+SSID: Visitantes
+Senha: ue21282510
+----------------------------------------
+
+21282528 - UNIDADE ESCOLAR AURELIANO CHAVES
+
+SSID: Administrativo
+Senha: 2128252821282528
+
+SSID: Pedagogico
+Senha: 8252821282528212
+
+SSID: Visitantes
+Senha: unidade21282528
+----------------------------------------
+
+21284601 - JARDIM DE INFANCIA ARCO-IRIS
+
+SSID: Administrativo
+Senha: 2128460121284601
+
+SSID: Pedagogico
+Senha: 1064821210648212
+
+SSID: Visitantes
+Senha: jardim21284601
+----------------------------------------
+
+21288151 - CENTRO EDUCACIONAL INFANTIL CHAPEUZINHO VERMELHO
+
+SSID: Administrativo
+Senha: 2128815121288151
+
+SSID: Pedagogico
+Senha: 1518821215188212
+
+SSID: Visitantes
+Senha: centro21288151
+----------------------------------------
+
+21288178 - UNIDADE ESCOLAR PROFESSOR MARINALDO MENEZES TEIXEIRA
+
+SSID: Administrativo
+Senha: 2128817821288178
+
+SSID: Pedagogico
+Senha: 8718821287188212
+
+SSID: Visitantes
+Senha: unidade21288178
+----------------------------------------
+
+21288194 - CENTRO DE EDUCACAO INFANTIL PAPA JOAO PAULO II
+
+SSID: Administrativo
+Senha: 2128819421288194
+
+SSID: Pedagogico
+Senha: 4918821249188212
+
+SSID: Visitantes
+Senha: centro21288194
+----------------------------------------
+
+21079102 - UE ECA DE QUEIROZ
+
+SSID: Administrativo
+Senha: 2107910221079102
+
+SSID: Pedagogico
+Senha: 2019701220197012
+
+SSID: Visitantes
+Senha: ue21079102
+----------------------------------------
+
+21079781 - UE SANTOS DUMONT
+
+SSID: Administrativo
+Senha: 2107978121079781
+
+SSID: Pedagogico
+Senha: 1879701218797012
+
+SSID: Visitantes
+Senha: ue21079781
+----------------------------------------
+
+21079943 - UNIDADE ESCOLAR JOAO NASCIMENTO
+
+SSID: Administrativo
+Senha: 2107994321079943
+
+SSID: Pedagogico
+Senha: 3499701234997012
+
+SSID: Visitantes
+Senha: unidade21079943
+----------------------------------------
+
+21080135 - UE JOSIAS MARINHO
+
+SSID: Administrativo
+Senha: 2108013521080135
+
+SSID: Pedagogico
+Senha: 5310801253108012
+
+SSID: Visitantes
+Senha: ue21080135
+----------------------------------------
+
+21081140 - UE MANOEL BECKMAN
+
+SSID: Administrativo
+Senha: 2108114021081140
+
+SSID: Pedagogico
+Senha: 0411801204118012
+
+SSID: Visitantes
+Senha: ue21081140
+----------------------------------------
+
+21079552 - UE JOAO DO VALE
+
+SSID: Administrativo
+Senha: 2107955221079552
+
+SSID: Pedagogico
+Senha: 2559701225597012
+
+SSID: Visitantes
+Senha: ue21079552
+----------------------------------------
+
+21079641 - UE PAULO FREIRE
+
+SSID: Administrativo
+Senha: 2107964121079641
+
+SSID: Pedagogico
+Senha: 1469701214697012
+
+SSID: Visitantes
+Senha: ue21079641
+----------------------------------------
+
+21080178 - EM FAZENDA CACIQUE
+
+SSID: Administrativo
+Senha: 2108017821080178
+
+SSID: Pedagogico
+Senha: 8710801287108012
+
+SSID: Visitantes
+Senha: em21080178
+----------------------------------------
+
+21080518 - UE FERREIRA GULART
+
+SSID: Administrativo
+Senha: 2108051821080518
+
+SSID: Pedagogico
+Senha: 8150801281508012
+
+SSID: Visitantes
+Senha: ue21080518
+----------------------------------------
+
+21081182 - UE NINA RODRIGUES
+
+SSID: Administrativo
+Senha: 2108118221081182
+
+SSID: Pedagogico
+Senha: 2811801228118012
+
+SSID: Visitantes
+Senha: ue21081182
+----------------------------------------
+
+21081280 - JI PEQUENOS BRILHANTES
+
+SSID: Administrativo
+Senha: 2108128021081280
+
+SSID: Pedagogico
+Senha: 0821801208218012
+
+SSID: Visitantes
+Senha: ji21081280
+----------------------------------------
+
+21081387 - UE MIGUEL MARINHO
+
+SSID: Administrativo
+Senha: 2108138721081387
+
+SSID: Pedagogico
+Senha: 7831801278318012
+
+SSID: Visitantes
+Senha: ue21081387
+----------------------------------------
+
+21231028 - UE RAIMUNDO SANTANA NERES FILHO
+
+SSID: Administrativo
+Senha: 2123102821231028
+
+SSID: Pedagogico
+Senha: 8201321282013212
+
+SSID: Visitantes
+Senha: ue21231028
+----------------------------------------
+
+21240833 - UE MARIA DUTRA DOS REIS
+
+SSID: Administrativo
+Senha: 2124083321240833
+
+SSID: Pedagogico
+Senha: 3380421233804212
+
+SSID: Visitantes
+Senha: ue21240833
+----------------------------------------
+
+21250251 - UE MARIA JOSE DE MENESES
+
+SSID: Administrativo
+Senha: 2125025121250251
+
+SSID: Pedagogico
+Senha: 1520521215205212
+
+SSID: Visitantes
+Senha: ue21250251
+----------------------------------------
+
+21288160 - CENTRO DE EDUCACAO INFANTIL MARIA HELENA
+
+SSID: Administrativo
+Senha: 2128816021288160
+
+SSID: Pedagogico
+Senha: 0618821206188212
+
+SSID: Visitantes
+Senha: centro21288160
+----------------------------------------
+
+21079625 - UE MUNICIPAL MANOEL VIANA
+
+SSID: Administrativo
+Senha: 2107962521079625
+
+SSID: Pedagogico
+Senha: 5269701252697012
+
+SSID: Visitantes
+Senha: ue21079625
+----------------------------------------
+
+21081301 - UE TRAVASSOS FURTADO
+
+SSID: Administrativo
+Senha: 2108130121081301
+
+SSID: Pedagogico
+Senha: 1031801210318012
+
+SSID: Visitantes
+Senha: ue21081301
+----------------------------------------
+
+21081310 - UE VICTOR RODRIGUES
+
+SSID: Administrativo
+Senha: 2108131021081310
+
+SSID: Pedagogico
+Senha: 0131801201318012
+
+SSID: Visitantes
+Senha: ue21081310
+----------------------------------------
+
+21080046 - UE ALESSANDRO SILVA OLIVEIRA
+
+SSID: Administrativo
+Senha: 2108004621080046
+
+SSID: Pedagogico
+Senha: 6400801264008012
+
+SSID: Visitantes
+Senha: ue21080046
+----------------------------------------
+
+21081239 - UE FRANCISCO DIAS CARNEIRO
+
+SSID: Administrativo
+Senha: 2108123921081239
+
+SSID: Pedagogico
+Senha: 9321801293218012
+
+SSID: Visitantes
+Senha: ue21081239
+----------------------------------------
+
+21235660 - UE JURACY BATISTA COSTA
+
+SSID: Administrativo
+Senha: 2123566021235660
+
+SSID: Pedagogico
+Senha: 0665321206653212
+
+SSID: Visitantes
+Senha: ue21235660
+----------------------------------------
+
+21250294 - PRE ESCOLAR SONHO DE CRIANCA
+
+SSID: Administrativo
+Senha: 2125029421250294
+
+SSID: Pedagogico
+Senha: 4920521249205212
+
+SSID: Visitantes
+Senha: pre21250294
+----------------------------------------
+
+21081611 - UI MARIA DE MOURA LIMA
+
+SSID: Administrativo
+Senha: 2108161121081611
+
+SSID: Pedagogico
+Senha: 1161801211618012
+
+SSID: Visitantes
+Senha: ui21081611
+----------------------------------------
+
+21081107 - UE GRACA ARANHA
+
+SSID: Administrativo
+Senha: 2108110721081107
+
+SSID: Pedagogico
+Senha: 7011801270118012
+
+SSID: Visitantes
+Senha: ue21081107
+----------------------------------------
+
+21081395 - UE FERNANDO GABEIRA
+
+SSID: Administrativo
+Senha: 2108139521081395
+
+SSID: Pedagogico
+Senha: 5931801259318012
+
+SSID: Visitantes
+Senha: ue21081395
+----------------------------------------
+
+21258104 - UNIDADE INTEGRADA RAIMUNDO DOS REIS CAVALCANTE
+
+SSID: Administrativo
+Senha: 2125810421258104
+
+SSID: Pedagogico
+Senha: 4018521240185212
+
+SSID: Visitantes
+Senha: unidade21258104
+----------------------------------------
+
+21081492 - UI BENEDITO LEITE
+
+SSID: Administrativo
+Senha: 2108149221081492
+
+SSID: Pedagogico
+Senha: 2941801229418012
+
+SSID: Visitantes
+Senha: ui21081492
+----------------------------------------
+
+21258147 - UI DRA OLGA BENTO
+
+SSID: Administrativo
+Senha: 2125814721258147
+
+SSID: Pedagogico
+Senha: 7418521274185212
+
+SSID: Visitantes
+Senha: ui21258147
+----------------------------------------
+
+15012450 - EMEF ELIAS PINTO
+
+SSID: Administrativo
+Senha: 1501245015012450
+
+SSID: Pedagogico
+Senha: 0542105105421051
+
+SSID: Visitantes
+Senha: emef15012450
+----------------------------------------
+
+15014851 - EMEF STA BRIGIDA
+
+SSID: Administrativo
+Senha: 1501485115014851
+
+SSID: Pedagogico
+Senha: 1584105115841051
+
+SSID: Visitantes
+Senha: emef15014851
+----------------------------------------
+
+15016471 - EMEF S RAIMUNDO
+
+SSID: Administrativo
+Senha: 1501647115016471
+
+SSID: Pedagogico
+Senha: 1746105117461051
+
+SSID: Visitantes
+Senha: emef15016471
+----------------------------------------
+
+15518582 - EMEF SAO FRANCISCO
+
+SSID: Administrativo
+Senha: 1551858215518582
+
+SSID: Pedagogico
+Senha: 2858155128581551
+
+SSID: Visitantes
+Senha: emef15518582
+----------------------------------------
+
+15589404 - EMEF SAO TOME
+
+SSID: Administrativo
+Senha: 1558940415589404
+
+SSID: Pedagogico
+Senha: 4049855140498551
+
+SSID: Visitantes
+Senha: emef15589404
+----------------------------------------
+
+15166449 - EMEF SAO DOMINGOS
+
+SSID: Administrativo
+Senha: 1516644915166449
+
+SSID: Pedagogico
+Senha: 9446615194466151
+
+SSID: Visitantes
+Senha: emef15166449
+----------------------------------------
+
+15012476 - EMEF ELINALDO BARBOSA
+
+SSID: Administrativo
+Senha: 1501247615012476
+
+SSID: Pedagogico
+Senha: 6742105167421051
+
+SSID: Visitantes
+Senha: emef15012476
+----------------------------------------
+
+15013839 - EMEF STA MARIA
+
+SSID: Administrativo
+Senha: 1501383915013839
+
+SSID: Pedagogico
+Senha: 9383105193831051
+
+SSID: Visitantes
+Senha: emef15013839
+----------------------------------------
+
+15014398 - EMEF S JOSE
+
+SSID: Administrativo
+Senha: 1501439815014398
+
+SSID: Pedagogico
+Senha: 8934105189341051
+
+SSID: Visitantes
+Senha: emef15014398
+----------------------------------------
+
+15014452 - EMEF S MARCOS
+
+SSID: Administrativo
+Senha: 1501445215014452
+
+SSID: Pedagogico
+Senha: 2544105125441051
+
+SSID: Visitantes
+Senha: emef15014452
+----------------------------------------
+
+15175880 - UMEI PROFA MARIA ROSETE CONCEICAO SOUSA
+
+SSID: Administrativo
+Senha: 1517588015175880
+
+SSID: Pedagogico
+Senha: 0885715108857151
+
+SSID: Visitantes
+Senha: umei15175880
+----------------------------------------
+
+15225046 - UMEI SANTA BARBARA
+
+SSID: Administrativo
+Senha: 1522504615225046
+
+SSID: Pedagogico
+Senha: 6405225164052251
+
+SSID: Visitantes
+Senha: umei15225046
+----------------------------------------
+
+15011844 - EMEF ALBERICO MENDES NOVOA
+
+SSID: Administrativo
+Senha: 1501184415011844
+
+SSID: Pedagogico
+Senha: 4481105144811051
+
+SSID: Visitantes
+Senha: emef15011844
+----------------------------------------
+
+15011976 - EMEF BOA FE
+
+SSID: Administrativo
+Senha: 1501197615011976
+
+SSID: Pedagogico
+Senha: 6791105167911051
+
+SSID: Visitantes
+Senha: emef15011976
+----------------------------------------
+
+15012182 - EMEF CRISTO REI
+
+SSID: Administrativo
+Senha: 1501218215012182
+
+SSID: Pedagogico
+Senha: 2812105128121051
+
+SSID: Visitantes
+Senha: emef15012182
+----------------------------------------
+
+15016145 - EMEF GOV ALACID NUNES
+
+SSID: Administrativo
+Senha: 1501614515016145
+
+SSID: Pedagogico
+Senha: 5416105154161051
+
+SSID: Visitantes
+Senha: emef15016145
+----------------------------------------
+
+15016609 - EMEF SANTO ANTONIO
+
+SSID: Administrativo
+Senha: 1501660915016609
+
+SSID: Pedagogico
+Senha: 9066105190661051
+
+SSID: Visitantes
+Senha: emef15016609
+----------------------------------------
+
+15146782 - EMEF BOM JARDIM
+
+SSID: Administrativo
+Senha: 1514678215146782
+
+SSID: Pedagogico
+Senha: 2876415128764151
+
+SSID: Visitantes
+Senha: emef15146782
+----------------------------------------
+
+15550869 - EMEF VILA NOVA
+
+SSID: Administrativo
+Senha: 1555086915550869
+
+SSID: Pedagogico
+Senha: 9680555196805551
+
+SSID: Visitantes
+Senha: emef15550869
+----------------------------------------
+
+15581691 - EMEIEF FREI JUVENAL
+
+SSID: Administrativo
+Senha: 1558169115581691
+
+SSID: Pedagogico
+Senha: 1961855119618551
+
+SSID: Visitantes
+Senha: emeief15581691
+----------------------------------------
+
+15013375 - EMEF NSRA DO PERPETUO SOCORRO
+
+SSID: Administrativo
+Senha: 1501337515013375
+
+SSID: Pedagogico
+Senha: 5733105157331051
+
+SSID: Visitantes
+Senha: emef15013375
+----------------------------------------
+
+15013600 - EMEI E F PROFA MARIA DE JESUS AMORIM
+
+SSID: Administrativo
+Senha: 1501360015013600
+
+SSID: Pedagogico
+Senha: 0063105100631051
+
+SSID: Visitantes
+Senha: emei15013600
+----------------------------------------
+
+15016633 - EMEF TODOS OS SANTOS
+
+SSID: Administrativo
+Senha: 1501663315016633
+
+SSID: Pedagogico
+Senha: 3366105133661051
+
+SSID: Visitantes
+Senha: emef15016633
+----------------------------------------
+
+15097650 - UMEI IRMA ASSIS DE ARAUJO
+
+SSID: Administrativo
+Senha: 1509765015097650
+
+SSID: Pedagogico
+Senha: 0567905105679051
+
+SSID: Visitantes
+Senha: umei15097650
+----------------------------------------
+
+15147991 - EMEF VINTE DE JULHO
+
+SSID: Administrativo
+Senha: 1514799115147991
+
+SSID: Pedagogico
+Senha: 1997415119974151
+
+SSID: Visitantes
+Senha: emef15147991
+----------------------------------------
+
+15158160 - UMEI NOSSA SRA DOPERPETUO SOCORRO
+
+SSID: Administrativo
+Senha: 1515816015158160
+
+SSID: Pedagogico
+Senha: 0618515106185151
+
+SSID: Visitantes
+Senha: umei15158160
+----------------------------------------
+
+15175871 - CEMEI NASARE DO SOCORRO RAMOS RODRIGUES
+
+SSID: Administrativo
+Senha: 1517587115175871
+
+SSID: Pedagogico
+Senha: 1785715117857151
+
+SSID: Visitantes
+Senha: cemei15175871
+----------------------------------------
+
+15561216 - EMEI E F NOVA VITORIA
+
+SSID: Administrativo
+Senha: 1556121615561216
+
+SSID: Pedagogico
+Senha: 6121655161216551
+
+SSID: Visitantes
+Senha: emei15561216
+----------------------------------------
+
+15567133 - UMEI DA ESPERANCA
+
+SSID: Administrativo
+Senha: 1556713315567133
+
+SSID: Pedagogico
+Senha: 3317655133176551
+
+SSID: Visitantes
+Senha: umei15567133
+----------------------------------------
+
+15011801 - EMEF 13 DE MAIO
+
+SSID: Administrativo
+Senha: 1501180115011801
+
+SSID: Pedagogico
+Senha: 1081105110811051
+
+SSID: Visitantes
+Senha: emef15011801
+----------------------------------------
+
+15016161 - EMEF LIRIO DOS VALES
+
+SSID: Administrativo
+Senha: 1501616115016161
+
+SSID: Pedagogico
+Senha: 1616105116161051
+
+SSID: Visitantes
+Senha: emef15016161
+----------------------------------------
+
+15165132 - UMEI VITORIA REGIA
+
+SSID: Administrativo
+Senha: 1516513215165132
+
+SSID: Pedagogico
+Senha: 2315615123156151
+
+SSID: Visitantes
+Senha: umei15165132
+----------------------------------------
+
+15169170 - CEMEI INDIGENA PROFESSORA MARILDA VASCONCELOS SOARES BORARI
+
+SSID: Administrativo
+Senha: 1516917015169170
+
+SSID: Pedagogico
+Senha: 0719615107196151
+
+SSID: Visitantes
+Senha: cemei15169170
+----------------------------------------
+
+15567125 - CEMEI ADEMARO DA SILVA NEVES
+
+SSID: Administrativo
+Senha: 1556712515567125
+
+SSID: Pedagogico
+Senha: 5217655152176551
+
+SSID: Visitantes
+Senha: cemei15567125
+----------------------------------------
+
+15012433 - UMEI - EBENEZER
+
+SSID: Administrativo
+Senha: 1501243315012433
+
+SSID: Pedagogico
+Senha: 3342105133421051
+
+SSID: Visitantes
+Senha: umei15012433
+----------------------------------------
+
+15014711 - EMEF SAO SEBASTIAO
+
+SSID: Administrativo
+Senha: 1501471115014711
+
+SSID: Pedagogico
+Senha: 1174105111741051
+
+SSID: Visitantes
+Senha: emef15014711
+----------------------------------------
+
+15014738 - EMEI E F SAO SEBASTIAO
+
+SSID: Administrativo
+Senha: 1501473815014738
+
+SSID: Pedagogico
+Senha: 8374105183741051
+
+SSID: Visitantes
+Senha: emei15014738
+----------------------------------------
+
+15016218 - EMEF NSRA DE NAZARE
+
+SSID: Administrativo
+Senha: 1501621815016218
+
+SSID: Pedagogico
+Senha: 8126105181261051
+
+SSID: Visitantes
+Senha: emef15016218
+----------------------------------------
+
+15016447 - EMEF S PEDRO
+
+SSID: Administrativo
+Senha: 1501644715016447
+
+SSID: Pedagogico
+Senha: 7446105174461051
+
+SSID: Visitantes
+Senha: emef15016447
+----------------------------------------
+
+15103030 - EMEI E FUNDAMENTAL FRANCISCA DAS CHAGAS NASCIMENTO
+
+SSID: Administrativo
+Senha: 1510303015103030
+
+SSID: Pedagogico
+Senha: 0303015103030151
+
+SSID: Visitantes
+Senha: emei15103030
+----------------------------------------
+
+15162451 - UMEI DO CIPOAL
+
+SSID: Administrativo
+Senha: 1516245115162451
+
+SSID: Pedagogico
+Senha: 1542615115426151
+
+SSID: Visitantes
+Senha: umei15162451
+----------------------------------------
+
+15165116 - CEMEI PROFESSORA MARIA ZORAIDE DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 1516511615165116
+
+SSID: Pedagogico
+Senha: 6115615161156151
+
+SSID: Visitantes
+Senha: cemei15165116
+----------------------------------------
+
+15165140 - UMEI AREA VERDE
+
+SSID: Administrativo
+Senha: 1516514015165140
+
+SSID: Pedagogico
+Senha: 0415615104156151
+
+SSID: Visitantes
+Senha: umei15165140
+----------------------------------------
+
+15165167 - CEMEI ANTONIA CORREA E SOUSA
+
+SSID: Administrativo
+Senha: 1516516715165167
+
+SSID: Pedagogico
+Senha: 7615615176156151
+
+SSID: Visitantes
+Senha: cemei15165167
+----------------------------------------
+
+15165175 - UMEI MATINHA
+
+SSID: Administrativo
+Senha: 1516517515165175
+
+SSID: Pedagogico
+Senha: 5715615157156151
+
+SSID: Visitantes
+Senha: umei15165175
+----------------------------------------
+
+15168050 - CEMEI PROFª MARIA INES DOS SANTOS CAVALCANTE
+
+SSID: Administrativo
+Senha: 1516805015168050
+
+SSID: Pedagogico
+Senha: 0508615105086151
+
+SSID: Visitantes
+Senha: cemei15168050
+----------------------------------------
+
+15171060 - CENTRO MUNICIPAL DE EDUCACAO INFANTIL SAO CRISTOVAO
+
+SSID: Administrativo
+Senha: 1517106015171060
+
+SSID: Pedagogico
+Senha: 0601715106017151
+
+SSID: Visitantes
+Senha: centro15171060
+----------------------------------------
+
+15174590 - CEMEI RAIMUNDA MAIA DA SILVA
+
+SSID: Administrativo
+Senha: 1517459015174590
+
+SSID: Pedagogico
+Senha: 0954715109547151
+
+SSID: Visitantes
+Senha: cemei15174590
+----------------------------------------
+
+15175910 - EMEI F PROFA MARIA EUNICE FERREIRA
+
+SSID: Administrativo
+Senha: 1517591015175910
+
+SSID: Pedagogico
+Senha: 0195715101957151
+
+SSID: Visitantes
+Senha: emei15175910
+----------------------------------------
+
+15570312 - CENTRO MUNICIPAL DE EDUCACAO INFANTIL JOSE PROCOPIO DA SILVA
+
+SSID: Administrativo
+Senha: 1557031215570312
+
+SSID: Pedagogico
+Senha: 2130755121307551
+
+SSID: Visitantes
+Senha: centro15570312
+----------------------------------------
+
+15570339 - UMEI DO URUMARI
+
+SSID: Administrativo
+Senha: 1557033915570339
+
+SSID: Pedagogico
+Senha: 9330755193307551
+
+SSID: Visitantes
+Senha: umei15570339
+----------------------------------------
+
+15570355 - UMEI - OS TRES PASTORINHOS
+
+SSID: Administrativo
+Senha: 1557035515570355
+
+SSID: Pedagogico
+Senha: 5530755155307551
+
+SSID: Visitantes
+Senha: umei15570355
+----------------------------------------
+
+15012310 - EM ED INF ENS FUND DOM ANSELMO PIETRULLA
+
+SSID: Administrativo
+Senha: 1501231015012310
+
+SSID: Pedagogico
+Senha: 0132105101321051
+
+SSID: Visitantes
+Senha: em15012310
+----------------------------------------
+
+15012352 - EMEF D PEDRO I
+
+SSID: Administrativo
+Senha: 1501235215012352
+
+SSID: Pedagogico
+Senha: 2532105125321051
+
+SSID: Visitantes
+Senha: emef15012352
+----------------------------------------
+
+15012611 - EMEF GENERAL RUBEN LUDWIG
+
+SSID: Administrativo
+Senha: 1501261115012611
+
+SSID: Pedagogico
+Senha: 1162105111621051
+
+SSID: Visitantes
+Senha: emef15012611
+----------------------------------------
+
+15016285 - EMEF PROFA RAIMUNDA LIMA NOGUEIRA
+
+SSID: Administrativo
+Senha: 1501628515016285
+
+SSID: Pedagogico
+Senha: 5826105158261051
+
+SSID: Visitantes
+Senha: emef15016285
+----------------------------------------
+
+15016374 - EMEF SAO JORGE
+
+SSID: Administrativo
+Senha: 1501637415016374
+
+SSID: Pedagogico
+Senha: 4736105147361051
+
+SSID: Visitantes
+Senha: emef15016374
+----------------------------------------
+
+15100057 - EMEF DELANO RIKER TELES DE MENEZES
+
+SSID: Administrativo
+Senha: 1510005715100057
+
+SSID: Pedagogico
+Senha: 7500015175000151
+
+SSID: Visitantes
+Senha: emef15100057
+----------------------------------------
+
+15162400 - EMEF MARIA DAS DORES FERREIRA NOBRE
+
+SSID: Administrativo
+Senha: 1516240015162400
+
+SSID: Pedagogico
+Senha: 0042615100426151
+
+SSID: Visitantes
+Senha: emef15162400
+----------------------------------------
+
+15572528 - EMEF SERGIO LUIZ HENN
+
+SSID: Administrativo
+Senha: 1557252815572528
+
+SSID: Pedagogico
+Senha: 8252755182527551
+
+SSID: Visitantes
+Senha: emef15572528
+----------------------------------------
+
+15574628 - EMEIF MAESTRO WILSOM FONSECA
+
+SSID: Administrativo
+Senha: 1557462815574628
+
+SSID: Pedagogico
+Senha: 8264755182647551
+
+SSID: Visitantes
+Senha: emeif15574628
+----------------------------------------
+
+15012115 - EMEF CEL MARIO FERNANDES IMBIRIBA
+
+SSID: Administrativo
+Senha: 1501211515012115
+
+SSID: Pedagogico
+Senha: 5112105151121051
+
+SSID: Visitantes
+Senha: emef15012115
+----------------------------------------
+
+15013510 - EMEF PEROLA DO MAICA
+
+SSID: Administrativo
+Senha: 1501351015013510
+
+SSID: Pedagogico
+Senha: 0153105101531051
+
+SSID: Visitantes
+Senha: emef15013510
+----------------------------------------
+
+15014290 - EMEF S JORGE
+
+SSID: Administrativo
+Senha: 1501429015014290
+
+SSID: Pedagogico
+Senha: 0924105109241051
+
+SSID: Visitantes
+Senha: emef15014290
+----------------------------------------
+
+15014789 - EMEF S SEBASTIAO
+
+SSID: Administrativo
+Senha: 1501478915014789
+
+SSID: Pedagogico
+Senha: 9874105198741051
+
+SSID: Visitantes
+Senha: emef15014789
+----------------------------------------
+
+15015645 - EMEF HELENA DA SILVA MAFRA
+
+SSID: Administrativo
+Senha: 1501564515015645
+
+SSID: Pedagogico
+Senha: 5465105154651051
+
+SSID: Visitantes
+Senha: emef15015645
+----------------------------------------
+
+15104010 - EMEF MARIA DO ROSARIO BARBOSA
+
+SSID: Administrativo
+Senha: 1510401015104010
+
+SSID: Pedagogico
+Senha: 0104015101040151
+
+SSID: Visitantes
+Senha: emef15104010
+----------------------------------------
+
+15148173 - EMEF NSRA DAS GRACAS
+
+SSID: Administrativo
+Senha: 1514817315148173
+
+SSID: Pedagogico
+Senha: 3718415137184151
+
+SSID: Visitantes
+Senha: emef15148173
+----------------------------------------
+
+15162460 - EMEF ANIZIA GALUCIO
+
+SSID: Administrativo
+Senha: 1516246015162460
+
+SSID: Pedagogico
+Senha: 0642615106426151
+
+SSID: Visitantes
+Senha: emef15162460
+----------------------------------------
+
+15171108 - CEMEI PROFª FRANCISCA SALDANHA
+
+SSID: Administrativo
+Senha: 1517110815171108
+
+SSID: Pedagogico
+Senha: 8011715180117151
+
+SSID: Visitantes
+Senha: cemei15171108
+----------------------------------------
+
+15567087 - UMEI UBALDO CORREA
+
+SSID: Administrativo
+Senha: 1556708715567087
+
+SSID: Pedagogico
+Senha: 7807655178076551
+
+SSID: Visitantes
+Senha: umei15567087
+----------------------------------------
+
+15567109 - UMEI DA FLORESTA
+
+SSID: Administrativo
+Senha: 1556710915567109
+
+SSID: Pedagogico
+Senha: 9017655190176551
+
+SSID: Visitantes
+Senha: umei15567109
+----------------------------------------
+
+15567176 - EMEF CICERO MENDES DA SILVA
+
+SSID: Administrativo
+Senha: 1556717615567176
+
+SSID: Pedagogico
+Senha: 6717655167176551
+
+SSID: Visitantes
+Senha: emef15567176
+----------------------------------------
+
+15567613 - UMEI DO AEROPORTO VELHO
+
+SSID: Administrativo
+Senha: 1556761315567613
+
+SSID: Pedagogico
+Senha: 3167655131676551
+
+SSID: Visitantes
+Senha: umei15567613
+----------------------------------------
+
+15570320 - UMEI-INTERVENTORIA
+
+SSID: Administrativo
+Senha: 1557032015570320
+
+SSID: Pedagogico
+Senha: 0230755102307551
+
+SSID: Visitantes
+Senha: umei-interventoria15570320
+----------------------------------------
+
+15014622 - EMEF SAO RAIMUNDO
+
+SSID: Administrativo
+Senha: 1501462215014622
+
+SSID: Pedagogico
+Senha: 2264105122641051
+
+SSID: Visitantes
+Senha: emef15014622
+----------------------------------------
+
+15176304 - CEMEI CLAUDIO ROBERTO DE ALMEIDA OLIVEIRA
+
+SSID: Administrativo
+Senha: 1517630415176304
+
+SSID: Pedagogico
+Senha: 4036715140367151
+
+SSID: Visitantes
+Senha: cemei15176304
+----------------------------------------
+
+15518574 - EMEF PROFA DEUZUITA FREIRE DE MATOS
+
+SSID: Administrativo
+Senha: 1551857415518574
+
+SSID: Pedagogico
+Senha: 4758155147581551
+
+SSID: Visitantes
+Senha: emef15518574
+----------------------------------------
+
+15011909 - EMEF ANTONIO DA SILVA BARBOSA
+
+SSID: Administrativo
+Senha: 1501190915011909
+
+SSID: Pedagogico
+Senha: 9091105190911051
+
+SSID: Visitantes
+Senha: emef15011909
+----------------------------------------
+
+15013065 - EMEF NSRA DE FATIMA
+
+SSID: Administrativo
+Senha: 1501306515013065
+
+SSID: Pedagogico
+Senha: 5603105156031051
+
+SSID: Visitantes
+Senha: emef15013065
+----------------------------------------
+
+15013626 - EMEI E F PROF OLINDO LUIZ DO CARMO NEVES
+
+SSID: Administrativo
+Senha: 1501362615013626
+
+SSID: Pedagogico
+Senha: 6263105162631051
+
+SSID: Visitantes
+Senha: emei15013626
+----------------------------------------
+
+15014231 - EMEF S JOAO
+
+SSID: Administrativo
+Senha: 1501423115014231
+
+SSID: Pedagogico
+Senha: 1324105113241051
+
+SSID: Visitantes
+Senha: emef15014231
+----------------------------------------
+
+15015238 - EMEF UNIAO LIBERTADORA
+
+SSID: Administrativo
+Senha: 1501523815015238
+
+SSID: Pedagogico
+Senha: 8325105183251051
+
+SSID: Visitantes
+Senha: emef15015238
+----------------------------------------
+
+15016510 - EMEF S VICENTE DE PAULO
+
+SSID: Administrativo
+Senha: 1501651015016510
+
+SSID: Pedagogico
+Senha: 0156105101561051
+
+SSID: Visitantes
+Senha: emef15016510
+----------------------------------------
+
+15103072 - CEMEI SANTA CLARA DE ASSIS
+
+SSID: Administrativo
+Senha: 1510307215103072
+
+SSID: Pedagogico
+Senha: 2703015127030151
+
+SSID: Visitantes
+Senha: cemei15103072
+----------------------------------------
+
+15171086 - CEMEI MANUEL RUINALDO DA SILVA CORREA
+
+SSID: Administrativo
+Senha: 1517108615171086
+
+SSID: Pedagogico
+Senha: 6801715168017151
+
+SSID: Visitantes
+Senha: cemei15171086
+----------------------------------------
+
+15567168 - UMEI ROSILDA CAMPOS
+
+SSID: Administrativo
+Senha: 1556716815567168
+
+SSID: Pedagogico
+Senha: 8617655186176551
+
+SSID: Visitantes
+Senha: umei15567168
+----------------------------------------
+
+15567621 - CEMEI PROFESSORA MARIA RAIMUNDA PEREIRA DE SOUSA
+
+SSID: Administrativo
+Senha: 1556762115567621
+
+SSID: Pedagogico
+Senha: 1267655112676551
+
+SSID: Visitantes
+Senha: cemei15567621
+----------------------------------------
+
+15570363 - UMEI UBIRAJARA BENTES DE SOUZA
+
+SSID: Administrativo
+Senha: 1557036315570363
+
+SSID: Pedagogico
+Senha: 3630755136307551
+
+SSID: Visitantes
+Senha: umei15570363
+----------------------------------------
+
+15013650 - EMEF PROFA ROSINEIDE FONSECA VIEIRA
+
+SSID: Administrativo
+Senha: 1501365015013650
+
+SSID: Pedagogico
+Senha: 0563105105631051
+
+SSID: Visitantes
+Senha: emef15013650
+----------------------------------------
+
+15013863 - EMEF SANTANA
+
+SSID: Administrativo
+Senha: 1501386315013863
+
+SSID: Pedagogico
+Senha: 3683105136831051
+
+SSID: Visitantes
+Senha: emef15013863
+----------------------------------------
+
+15014983 - EMEF STA LUZIA
+
+SSID: Administrativo
+Senha: 1501498315014983
+
+SSID: Pedagogico
+Senha: 3894105138941051
+
+SSID: Visitantes
+Senha: emef15014983
+----------------------------------------
+
+15165159 - CEMEI PROFª RUTILENE MELO PEREIRA
+
+SSID: Administrativo
+Senha: 1516515915165159
+
+SSID: Pedagogico
+Senha: 9515615195156151
+
+SSID: Visitantes
+Senha: cemei15165159
+----------------------------------------
+
+15518728 - EMEIEF FREI RAINERIO
+
+SSID: Administrativo
+Senha: 1551872815518728
+
+SSID: Pedagogico
+Senha: 8278155182781551
+
+SSID: Visitantes
+Senha: emeief15518728
+----------------------------------------
+
+15567044 - EMEF RAIMUNDA DE LIRA MAIA
+
+SSID: Administrativo
+Senha: 1556704415567044
+
+SSID: Pedagogico
+Senha: 4407655144076551
+
+SSID: Visitantes
+Senha: emef15567044
+----------------------------------------
+
+15013472 - EMEI E F PE MANUEL ALBUQUERQUE
+
+SSID: Administrativo
+Senha: 1501347215013472
+
+SSID: Pedagogico
+Senha: 2743105127431051
+
+SSID: Visitantes
+Senha: emei15013472
+----------------------------------------
+
+15013642 - EMEF PROFA ROSILDA WANGHON
+
+SSID: Administrativo
+Senha: 1501364215013642
+
+SSID: Pedagogico
+Senha: 2463105124631051
+
+SSID: Visitantes
+Senha: emef15013642
+----------------------------------------
+
+15013685 - EMEI E F PROFA HILDA MOTA
+
+SSID: Administrativo
+Senha: 1501368515013685
+
+SSID: Pedagogico
+Senha: 5863105158631051
+
+SSID: Visitantes
+Senha: emei15013685
+----------------------------------------
+
+15013995 - EMEI E F SAO FELIX
+
+SSID: Administrativo
+Senha: 1501399515013995
+
+SSID: Pedagogico
+Senha: 5993105159931051
+
+SSID: Visitantes
+Senha: emei15013995
+----------------------------------------
+
+15014878 - EMEF SANTA CRUZ
+
+SSID: Administrativo
+Senha: 1501487815014878
+
+SSID: Pedagogico
+Senha: 8784105187841051
+
+SSID: Visitantes
+Senha: emef15014878
+----------------------------------------
+
+15159736 - EMEF T I DO CAMPO IRMA DOROTHY MAE STANG
+
+SSID: Administrativo
+Senha: 1515973615159736
+
+SSID: Pedagogico
+Senha: 6379515163795151
+
+SSID: Visitantes
+Senha: emef15159736
+----------------------------------------
+
+15162443 - EMEF PROFA FRANCISCA ELIETE DA COSTA MUNIZ
+
+SSID: Administrativo
+Senha: 1516244315162443
+
+SSID: Pedagogico
+Senha: 3442615134426151
+
+SSID: Visitantes
+Senha: emef15162443
+----------------------------------------
+
+15165124 - UMEI SANTARENZINHO II
+
+SSID: Administrativo
+Senha: 1516512415165124
+
+SSID: Pedagogico
+Senha: 4215615142156151
+
+SSID: Visitantes
+Senha: umei15165124
+----------------------------------------
+
+15167984 - CEMEI VEREADOR RAIMUNDO BARBOSA PACHECO
+
+SSID: Administrativo
+Senha: 1516798415167984
+
+SSID: Pedagogico
+Senha: 4897615148976151
+
+SSID: Visitantes
+Senha: cemei15167984
+----------------------------------------
+
+15171094 - CEMEI VEREADOR JOSE SIMAO DOS REIS
+
+SSID: Administrativo
+Senha: 1517109415171094
+
+SSID: Pedagogico
+Senha: 4901715149017151
+
+SSID: Visitantes
+Senha: cemei15171094
+----------------------------------------
+
+15567605 - CEMEI PROFESSORA LUZIA REIS
+
+SSID: Administrativo
+Senha: 1556760515567605
+
+SSID: Pedagogico
+Senha: 5067655150676551
+
+SSID: Visitantes
+Senha: cemei15567605
+----------------------------------------
+
+15572676 - EMEF JOAQUIM CAVALCANTE MAIA
+
+SSID: Administrativo
+Senha: 1557267615572676
+
+SSID: Pedagogico
+Senha: 6762755167627551
+
+SSID: Visitantes
+Senha: emef15572676
+----------------------------------------
+
+15574636 - EMEF IRMA LEODGARD GAUSEPOHL
+
+SSID: Administrativo
+Senha: 1557463615574636
+
+SSID: Pedagogico
+Senha: 6364755163647551
+
+SSID: Visitantes
+Senha: emef15574636
+----------------------------------------
+
+15011810 - EMEIEF ADERBAL TAPAJOS CAETANO CORREA
+
+SSID: Administrativo
+Senha: 1501181015011810
+
+SSID: Pedagogico
+Senha: 0181105101811051
+
+SSID: Visitantes
+Senha: emeief15011810
+----------------------------------------
+
+15012298 - EMEF DELFINA DE JESUS AMORIM
+
+SSID: Administrativo
+Senha: 1501229815012298
+
+SSID: Pedagogico
+Senha: 8922105189221051
+
+SSID: Visitantes
+Senha: emef15012298
+----------------------------------------
+
+15012492 - EMEF ESTER FERREIRA
+
+SSID: Administrativo
+Senha: 1501249215012492
+
+SSID: Pedagogico
+Senha: 2942105129421051
+
+SSID: Visitantes
+Senha: emef15012492
+----------------------------------------
+
+15016625 - EMEIEF TIAGO XISTO DE ARAGAO
+
+SSID: Administrativo
+Senha: 1501662515016625
+
+SSID: Pedagogico
+Senha: 5266105152661051
+
+SSID: Visitantes
+Senha: emeief15016625
+----------------------------------------
+
+15146928 - EMEF STA MARIA GORETE
+
+SSID: Administrativo
+Senha: 1514692815146928
+
+SSID: Pedagogico
+Senha: 8296415182964151
+
+SSID: Visitantes
+Senha: emef15146928
+----------------------------------------
+
+15221806 - EMEF CESAR SIMOES RAMALHEIRO
+
+SSID: Administrativo
+Senha: 1522180615221806
+
+SSID: Pedagogico
+Senha: 6081225160812251
+
+SSID: Visitantes
+Senha: emef15221806
+----------------------------------------
+
+15012255 - EMEI F MAGALHAES BARATA
+
+SSID: Administrativo
+Senha: 1501225515012255
+
+SSID: Pedagogico
+Senha: 5522105155221051
+
+SSID: Visitantes
+Senha: emei15012255
+----------------------------------------
+
+15012336 - EMEI E F DOM FLORIANO
+
+SSID: Administrativo
+Senha: 1501233615012336
+
+SSID: Pedagogico
+Senha: 6332105163321051
+
+SSID: Visitantes
+Senha: emei15012336
+----------------------------------------
+
+15012514 - EMEF FERNANDO GUILHON
+
+SSID: Administrativo
+Senha: 1501251415012514
+
+SSID: Pedagogico
+Senha: 4152105141521051
+
+SSID: Visitantes
+Senha: emef15012514
+----------------------------------------
+
+15013588 - EMEI E F PROFª ECILA NOBRE DOS SANTOS
+
+SSID: Administrativo
+Senha: 1501358815013588
+
+SSID: Pedagogico
+Senha: 8853105188531051
+
+SSID: Visitantes
+Senha: emei15013588
+----------------------------------------
+
+15013693 - EMEF PROFA SOFIA IMBIRIBA
+
+SSID: Administrativo
+Senha: 1501369315013693
+
+SSID: Pedagogico
+Senha: 3963105139631051
+
+SSID: Visitantes
+Senha: emef15013693
+----------------------------------------
+
+15013758 - EMEF ROTARY
+
+SSID: Administrativo
+Senha: 1501375815013758
+
+SSID: Pedagogico
+Senha: 8573105185731051
+
+SSID: Visitantes
+Senha: emef15013758
+----------------------------------------
+
+15156745 - EMEF DE TEMPO INTEGRAL FREI FABIANO MERZ
+
+SSID: Administrativo
+Senha: 1515674515156745
+
+SSID: Pedagogico
+Senha: 5476515154765151
+
+SSID: Visitantes
+Senha: emef15156745
+----------------------------------------
+
+15156761 - EMEF PROF ALDO FERREIRA CAMPOS
+
+SSID: Administrativo
+Senha: 1515676115156761
+
+SSID: Pedagogico
+Senha: 1676515116765151
+
+SSID: Visitantes
+Senha: emef15156761
+----------------------------------------
+
+15162362 - EMEF JOAO BIANOR MOTA FREITAS
+
+SSID: Administrativo
+Senha: 1516236215162362
+
+SSID: Pedagogico
+Senha: 2632615126326151
+
+SSID: Visitantes
+Senha: emef15162362
+----------------------------------------
+
+15572560 - EMEF ELOINA COLARES E SILVA
+
+SSID: Administrativo
+Senha: 1557256015572560
+
+SSID: Pedagogico
+Senha: 0652755106527551
+
+SSID: Visitantes
+Senha: emef15572560
+----------------------------------------
+
+15582647 - EMEF DR EVERALDO DE SOUSA MARTINS
+
+SSID: Administrativo
+Senha: 1558264715582647
+
+SSID: Pedagogico
+Senha: 7462855174628551
+
+SSID: Visitantes
+Senha: emef15582647
+----------------------------------------
+
+15012018 - EMEF BOAVENTURA QUEIROZ
+
+SSID: Administrativo
+Senha: 1501201815012018
+
+SSID: Pedagogico
+Senha: 8102105181021051
+
+SSID: Visitantes
+Senha: emef15012018
+----------------------------------------
+
+15013618 - EMEIEF PROFA NAZARE DEMETRIO MUSSI
+
+SSID: Administrativo
+Senha: 1501361815013618
+
+SSID: Pedagogico
+Senha: 8163105181631051
+
+SSID: Visitantes
+Senha: emeief15013618
+----------------------------------------
+
+15160220 - EMEIEF SANSAO BENTO LOURIDO
+
+SSID: Administrativo
+Senha: 1516022015160220
+
+SSID: Pedagogico
+Senha: 0220615102206151
+
+SSID: Visitantes
+Senha: emeief15160220
+----------------------------------------
+
+15162397 - EMEF SANTO ANDRE
+
+SSID: Administrativo
+Senha: 1516239715162397
+
+SSID: Pedagogico
+Senha: 7932615179326151
+
+SSID: Visitantes
+Senha: emef15162397
+----------------------------------------
+
+15012549 - EMEF FRANCISCO PEREIRA CHAVES
+
+SSID: Administrativo
+Senha: 1501254915012549
+
+SSID: Pedagogico
+Senha: 9452105194521051
+
+SSID: Visitantes
+Senha: emef15012549
+----------------------------------------
+
+15012727 - EMEF JOAO BATISTA MILEO
+
+SSID: Administrativo
+Senha: 1501272715012727
+
+SSID: Pedagogico
+Senha: 7272105172721051
+
+SSID: Visitantes
+Senha: emef15012727
+----------------------------------------
+
+15013677 - EMEF PROF EILAH GENTIL
+
+SSID: Administrativo
+Senha: 1501367715013677
+
+SSID: Pedagogico
+Senha: 7763105177631051
+
+SSID: Visitantes
+Senha: emef15013677
+----------------------------------------
+
+15156753 - EMEF MAESTRO WILDE DIAS DA FONSECA
+
+SSID: Administrativo
+Senha: 1515675315156753
+
+SSID: Pedagogico
+Senha: 3576515135765151
+
+SSID: Visitantes
+Senha: emef15156753
+----------------------------------------
+
+15572544 - EMEF FREI GILBERTO WOOD
+
+SSID: Administrativo
+Senha: 1557254415572544
+
+SSID: Pedagogico
+Senha: 4452755144527551
+
+SSID: Visitantes
+Senha: emef15572544
+----------------------------------------
+
+15012670 - EMEIEF HELENA LISBOA DE MATOS
+
+SSID: Administrativo
+Senha: 1501267015012670
+
+SSID: Pedagogico
+Senha: 0762105107621051
+
+SSID: Visitantes
+Senha: emeief15012670
+----------------------------------------
+
+15012883 - EMEF MARIA DE LOURDES ALMEIDA
+
+SSID: Administrativo
+Senha: 1501288315012883
+
+SSID: Pedagogico
+Senha: 3882105138821051
+
+SSID: Visitantes
+Senha: emef15012883
+----------------------------------------
+
+15013430 - EMEIEF PAULO RODRIGUES DOS SANTOS
+
+SSID: Administrativo
+Senha: 1501343015013430
+
+SSID: Pedagogico
+Senha: 0343105103431051
+
+SSID: Visitantes
+Senha: emeief15013430
+----------------------------------------
+
+15204200 - EMEIEF PROFª Mª DA CONCEICAO FIGUEIRA CARDOSO
+
+SSID: Administrativo
+Senha: 1520420015204200
+
+SSID: Pedagogico
+Senha: 0024025100240251
+
+SSID: Visitantes
+Senha: emeief15204200
+----------------------------------------
+
+15518620 - EMEF DEPUTADO UBALDO CORREA
+
+SSID: Administrativo
+Senha: 1551862015518620
+
+SSID: Pedagogico
+Senha: 0268155102681551
+
+SSID: Visitantes
+Senha: emef15518620
+----------------------------------------
+
+15012662 - EMEF HAROLDO VELOSO
+
+SSID: Administrativo
+Senha: 1501266215012662
+
+SSID: Pedagogico
+Senha: 2662105126621051
+
+SSID: Visitantes
+Senha: emef15012662
+----------------------------------------
+
+15012956 - EMEF NSRA DO PERPETUO SOCORRO
+
+SSID: Administrativo
+Senha: 1501295615012956
+
+SSID: Pedagogico
+Senha: 6592105165921051
+
+SSID: Visitantes
+Senha: emef15012956
+----------------------------------------
+
+15162346 - CENTRO MUNICIPAL DE EDUCACAO INFANTIL PAULO FREIRE
+
+SSID: Administrativo
+Senha: 1516234615162346
+
+SSID: Pedagogico
+Senha: 6432615164326151
+
+SSID: Visitantes
+Senha: centro15162346
+----------------------------------------
+
+15162354 - EMEI E F DOM LINO VOMBOMMEL
+
+SSID: Administrativo
+Senha: 1516235415162354
+
+SSID: Pedagogico
+Senha: 4532615145326151
+
+SSID: Visitantes
+Senha: emei15162354
+----------------------------------------
+
+15012417 - EMEF DRA MARIA AMALIA QUEIROZ DE SOUZA
+
+SSID: Administrativo
+Senha: 1501241715012417
+
+SSID: Pedagogico
+Senha: 7142105171421051
+
+SSID: Visitantes
+Senha: emef15012417
+----------------------------------------
+
+15012050 - EMEF BRIGADEIRO EDUARDO GOMES
+
+SSID: Administrativo
+Senha: 1501205015012050
+
+SSID: Pedagogico
+Senha: 0502105105021051
+
+SSID: Visitantes
+Senha: emef15012050
+----------------------------------------
+
+15012522 - EMEI F FLUMINENSE
+
+SSID: Administrativo
+Senha: 1501252215012522
+
+SSID: Pedagogico
+Senha: 2252105122521051
+
+SSID: Visitantes
+Senha: emei15012522
+----------------------------------------
+
+15013553 - EMEF PRINCESA IZABEL
+
+SSID: Administrativo
+Senha: 1501355315013553
+
+SSID: Pedagogico
+Senha: 3553105135531051
+
+SSID: Visitantes
+Senha: emef15013553
+----------------------------------------
+
+15014428 - EMEF S JOSE OPERARIO
+
+SSID: Administrativo
+Senha: 1501442815014428
+
+SSID: Pedagogico
+Senha: 8244105182441051
+
+SSID: Visitantes
+Senha: emef15014428
+----------------------------------------
+
+15015580 - EMEF PROF ANTONIO DE SOUSA PEDROSO
+
+SSID: Administrativo
+Senha: 1501558015015580
+
+SSID: Pedagogico
+Senha: 0855105108551051
+
+SSID: Visitantes
+Senha: emef15015580
+----------------------------------------
+
+15518566 - EMEF S FRANCISCO DE ASSIS
+
+SSID: Administrativo
+Senha: 1551856615518566
+
+SSID: Pedagogico
+Senha: 6658155166581551
+
+SSID: Visitantes
+Senha: emef15518566
+----------------------------------------
+
+15012751 - EMEF JOAO XXIII
+
+SSID: Administrativo
+Senha: 1501275115012751
+
+SSID: Pedagogico
+Senha: 1572105115721051
+
+SSID: Visitantes
+Senha: emef15012751
+----------------------------------------
+
+15162389 - EMEF PADRE JOAO FELIPE BETTENDORF
+
+SSID: Administrativo
+Senha: 1516238915162389
+
+SSID: Pedagogico
+Senha: 9832615198326151
+
+SSID: Visitantes
+Senha: emef15162389
+----------------------------------------
+
+15162370 - EMEF FREI MIGUEL KELLETT
+
+SSID: Administrativo
+Senha: 1516237015162370
+
+SSID: Pedagogico
+Senha: 0732615107326151
+
+SSID: Visitantes
+Senha: emef15162370
+----------------------------------------
+
+15545423 - EMEI E F S JOSE
+
+SSID: Administrativo
+Senha: 1554542315545423
+
+SSID: Pedagogico
+Senha: 3245455132454551
+
+SSID: Visitantes
+Senha: emei15545423
+----------------------------------------
+
+15586561 - EMEI MISSIONARIA LUZ E VIDA
+
+SSID: Administrativo
+Senha: 1558656115586561
+
+SSID: Pedagogico
+Senha: 1656855116568551
+
+SSID: Visitantes
+Senha: emei15586561
+----------------------------------------
+
+15122360 - EMEI F ROUXINOL
+
+SSID: Administrativo
+Senha: 1512236015122360
+
+SSID: Pedagogico
+Senha: 0632215106322151
+
+SSID: Visitantes
+Senha: emei15122360
+----------------------------------------
+
+15573010 - CM LUIZ FERREIRA SANTANA
+
+SSID: Administrativo
+Senha: 1557301015573010
+
+SSID: Pedagogico
+Senha: 0103755101037551
+
+SSID: Visitantes
+Senha: cm15573010
+----------------------------------------
+
+15122050 - EMEI JARDIM DA INFANCIA CELESTE
+
+SSID: Administrativo
+Senha: 1512205015122050
+
+SSID: Pedagogico
+Senha: 0502215105022151
+
+SSID: Visitantes
+Senha: emei15122050
+----------------------------------------
+
+15575071 - EMEI CAMINHO DA PAZ
+
+SSID: Administrativo
+Senha: 1557507115575071
+
+SSID: Pedagogico
+Senha: 1705755117057551
+
+SSID: Visitantes
+Senha: emei15575071
+----------------------------------------
+
+15121631 - EMEF DEUZINA COELHO RIBEIRO
+
+SSID: Administrativo
+Senha: 1512163115121631
+
+SSID: Pedagogico
+Senha: 1361215113612151
+
+SSID: Visitantes
+Senha: emef15121631
+----------------------------------------
+
+15128679 - EMEFI TOCANTINS
+
+SSID: Administrativo
+Senha: 1512867915128679
+
+SSID: Pedagogico
+Senha: 9768215197682151
+
+SSID: Visitantes
+Senha: emefi15128679
+----------------------------------------
+
+15122093 - EMEF JOSE DE ANCHIETA
+
+SSID: Administrativo
+Senha: 1512209315122093
+
+SSID: Pedagogico
+Senha: 3902215139022151
+
+SSID: Visitantes
+Senha: emef15122093
+----------------------------------------
+
+15167623 - UMEI ELEANDRO DOS SANTOS NOGUEIRA
+
+SSID: Administrativo
+Senha: 1516762315167623
+
+SSID: Pedagogico
+Senha: 3267615132676151
+
+SSID: Visitantes
+Senha: umei15167623
+----------------------------------------
+
+15162885 - UMEI RAIMUNDO PINTO DE MESQUITA
+
+SSID: Administrativo
+Senha: 1516288515162885
+
+SSID: Pedagogico
+Senha: 5882615158826151
+
+SSID: Visitantes
+Senha: umei15162885
+----------------------------------------
+
+15162877 - UMEI WILSON DA SILVA NUNES
+
+SSID: Administrativo
+Senha: 1516287715162877
+
+SSID: Pedagogico
+Senha: 7782615177826151
+
+SSID: Visitantes
+Senha: umei15162877
+----------------------------------------
+
+15535592 - EMEF BARBARA DE ALENCAR
+
+SSID: Administrativo
+Senha: 1553559215535592
+
+SSID: Pedagogico
+Senha: 2955355129553551
+
+SSID: Visitantes
+Senha: emef15535592
+----------------------------------------
+
+15122263 - EMEF PADRE JOSIMO TAVARES
+
+SSID: Administrativo
+Senha: 1512226315122263
+
+SSID: Pedagogico
+Senha: 3622215136222151
+
+SSID: Visitantes
+Senha: emef15122263
+----------------------------------------
+
+15516741 - EMEIF CACHOEIRINHA
+
+SSID: Administrativo
+Senha: 1551674115516741
+
+SSID: Pedagogico
+Senha: 1476155114761551
+
+SSID: Visitantes
+Senha: emeif15516741
+----------------------------------------
+
+15585824 - EMEIF FUTURO DO AMANHA
+
+SSID: Administrativo
+Senha: 1558582415585824
+
+SSID: Pedagogico
+Senha: 4285855142858551
+
+SSID: Visitantes
+Senha: emeif15585824
+----------------------------------------
+
+15573060 - EMEI F PRESBITERIANA DORMELINDA GONCALVES
+
+SSID: Administrativo
+Senha: 1557306015573060
+
+SSID: Pedagogico
+Senha: 0603755106037551
+
+SSID: Visitantes
+Senha: emei15573060
+----------------------------------------
+
+15538893 - EMEF PROFESSORA CARMINA GOMES
+
+SSID: Administrativo
+Senha: 1553889315538893
+
+SSID: Pedagogico
+Senha: 3988355139883551
+
+SSID: Visitantes
+Senha: emef15538893
+----------------------------------------
+
+15162869 - UMEI JULINO DE SOUZA PORTO
+
+SSID: Administrativo
+Senha: 1516286915162869
+
+SSID: Pedagogico
+Senha: 9682615196826151
+
+SSID: Visitantes
+Senha: umei15162869
+----------------------------------------
+
+15590313 - EMEF JOAO CIRO DE MOURA
+
+SSID: Administrativo
+Senha: 1559031315590313
+
+SSID: Pedagogico
+Senha: 3130955131309551
+
+SSID: Visitantes
+Senha: emef15590313
+----------------------------------------
+
+15171205 - EMEF ABRAO CARLOS BANDEIRA
+
+SSID: Administrativo
+Senha: 1517120515171205
+
+SSID: Pedagogico
+Senha: 5021715150217151
+
+SSID: Visitantes
+Senha: emef15171205
+----------------------------------------
+
+15121623 - EMEF MARECHAL RONDON
+
+SSID: Administrativo
+Senha: 1512162315121623
+
+SSID: Pedagogico
+Senha: 3261215132612151
+
+SSID: Visitantes
+Senha: emef15121623
+----------------------------------------
+
+15121593 - EMEF PASSARO AZUL
+
+SSID: Administrativo
+Senha: 1512159315121593
+
+SSID: Pedagogico
+Senha: 3951215139512151
+
+SSID: Visitantes
+Senha: emef15121593
+----------------------------------------
+
+15121682 - EMEF TEORIA DO SABER
+
+SSID: Administrativo
+Senha: 1512168215121682
+
+SSID: Pedagogico
+Senha: 2861215128612151
+
+SSID: Visitantes
+Senha: emef15121682
+----------------------------------------
+
+15151425 - EMEIF 24 DE JUNHO
+
+SSID: Administrativo
+Senha: 1515142515151425
+
+SSID: Pedagogico
+Senha: 5241515152415151
+
+SSID: Visitantes
+Senha: emeif15151425
+----------------------------------------
+
+15139889 - EMEI F NOVO HORIZONTE
+
+SSID: Administrativo
+Senha: 1513988915139889
+
+SSID: Pedagogico
+Senha: 9889315198893151
+
+SSID: Visitantes
+Senha: emei15139889
+----------------------------------------
+
+15158543 - EMEF MISSAO EDUCAR
+
+SSID: Administrativo
+Senha: 1515854315158543
+
+SSID: Pedagogico
+Senha: 3458515134585151
+
+SSID: Visitantes
+Senha: emef15158543
+----------------------------------------
+
+15121984 - EMEF DOM EURICO KRAUTLER
+
+SSID: Administrativo
+Senha: 1512198415121984
+
+SSID: Pedagogico
+Senha: 4891215148912151
+
+SSID: Visitantes
+Senha: emef15121984
+----------------------------------------
+
+15122140 - EMEI F MARIA MADALENA
+
+SSID: Administrativo
+Senha: 1512214015122140
+
+SSID: Pedagogico
+Senha: 0412215104122151
+
+SSID: Visitantes
+Senha: emei15122140
+----------------------------------------
+
+15175812 - UMEI PROFESSORA RAIMUNDA DE OLIVEIRA PINTO
+
+SSID: Administrativo
+Senha: 1517581215175812
+
+SSID: Pedagogico
+Senha: 2185715121857151
+
+SSID: Visitantes
+Senha: umei15175812
+----------------------------------------
+
+15122026 - EMEF FILOMENO DE SOUSA REIS
+
+SSID: Administrativo
+Senha: 1512202615122026
+
+SSID: Pedagogico
+Senha: 6202215162022151
+
+SSID: Visitantes
+Senha: emef15122026
+----------------------------------------
+
+15141071 - EMEF GLOBO VERDE
+
+SSID: Administrativo
+Senha: 1514107115141071
+
+SSID: Pedagogico
+Senha: 1701415117014151
+
+SSID: Visitantes
+Senha: emef15141071
+----------------------------------------
+
+29041120 - ESCOLA MUNICIPAL RAUL TEIXEIRA BRAGA
+
+SSID: Administrativo
+Senha: 2904112029041120
+
+SSID: Pedagogico
+Senha: 0211409202114092
+
+SSID: Visitantes
+Senha: escola29041120
+----------------------------------------
+
+29041139 - COLEGIO MUNICIPAL SENHOR DO BONFIM
+
+SSID: Administrativo
+Senha: 2904113929041139
+
+SSID: Pedagogico
+Senha: 9311409293114092
+
+SSID: Visitantes
+Senha: colegio29041139
+----------------------------------------
+
+29041228 - ESCOLA JOSENILDA NUNES LIMA
+
+SSID: Administrativo
+Senha: 2904122829041228
+
+SSID: Pedagogico
+Senha: 8221409282214092
+
+SSID: Visitantes
+Senha: escola29041228
+----------------------------------------
+
+29041295 - ESCOLA MARIA PEREGRINO CUNHA
+
+SSID: Administrativo
+Senha: 2904129529041295
+
+SSID: Pedagogico
+Senha: 5921409259214092
+
+SSID: Visitantes
+Senha: escola29041295
+----------------------------------------
+
+29041341 - ESCOLA MUNICIPAL FRANCISCO MARCAL DA SILVA
+
+SSID: Administrativo
+Senha: 2904134129041341
+
+SSID: Pedagogico
+Senha: 1431409214314092
+
+SSID: Visitantes
+Senha: escola29041341
+----------------------------------------
+
+29041368 - ESCOLA MUNICIPAL HERMENEGILDO DE SOUZA NOGUEIRA
+
+SSID: Administrativo
+Senha: 2904136829041368
+
+SSID: Pedagogico
+Senha: 8631409286314092
+
+SSID: Visitantes
+Senha: escola29041368
+----------------------------------------
+
+29041376 - ESCOLA IRMA DULCE
+
+SSID: Administrativo
+Senha: 2904137629041376
+
+SSID: Pedagogico
+Senha: 6731409267314092
+
+SSID: Visitantes
+Senha: escola29041376
+----------------------------------------
+
+29041384 - ESCOLA JOSE PETITINGA
+
+SSID: Administrativo
+Senha: 2904138429041384
+
+SSID: Pedagogico
+Senha: 4831409248314092
+
+SSID: Visitantes
+Senha: escola29041384
+----------------------------------------
+
+29041392 - ESCOLA MUNICIPAL MINISTRO LUIZ VIANA FILHO
+
+SSID: Administrativo
+Senha: 2904139229041392
+
+SSID: Pedagogico
+Senha: 2931409229314092
+
+SSID: Visitantes
+Senha: escola29041392
+----------------------------------------
+
+29041430 - ESCOLA MUNICIPAL POLIVALENTE DE XIQUE XIQUE
+
+SSID: Administrativo
+Senha: 2904143029041430
+
+SSID: Pedagogico
+Senha: 0341409203414092
+
+SSID: Visitantes
+Senha: escola29041430
+----------------------------------------
+
+29041473 - ESCOLA MUNICIPAL PROFESSORA ANITA DE CARVALHO SILVA
+
+SSID: Administrativo
+Senha: 2904147329041473
+
+SSID: Pedagogico
+Senha: 3741409237414092
+
+SSID: Visitantes
+Senha: escola29041473
+----------------------------------------
+
+29041740 - ESCOLA NOSSA SENHORA DA CONCEICAO - SEDE
+
+SSID: Administrativo
+Senha: 2904174029041740
+
+SSID: Pedagogico
+Senha: 0471409204714092
+
+SSID: Visitantes
+Senha: escola29041740
+----------------------------------------
+
+29041783 - ESCOLA MUNICIPAL ESTER PEREGRINO DE CARVALHO
+
+SSID: Administrativo
+Senha: 2904178329041783
+
+SSID: Pedagogico
+Senha: 3871409238714092
+
+SSID: Visitantes
+Senha: escola29041783
+----------------------------------------
+
+29041791 - ESCOLA PROFESSORA MARIA CUSTODIO CHAVES
+
+SSID: Administrativo
+Senha: 2904179129041791
+
+SSID: Pedagogico
+Senha: 1971409219714092
+
+SSID: Visitantes
+Senha: escola29041791
+----------------------------------------
+
+29041813 - ESCOLA DR ALIPIO CASTELO BRANCO PINHEIRO
+
+SSID: Administrativo
+Senha: 2904181329041813
+
+SSID: Pedagogico
+Senha: 3181409231814092
+
+SSID: Visitantes
+Senha: escola29041813
+----------------------------------------
+
+29042305 - CENTRO EDUCACIONAL MUNICIPAL MANOEL BESSA
+
+SSID: Administrativo
+Senha: 2904230529042305
+
+SSID: Pedagogico
+Senha: 5032409250324092
+
+SSID: Visitantes
+Senha: centro29042305
+----------------------------------------
+
+29042550 - ESCOLA MUNICIPAL ANTONIO MARCAL DA SILVA
+
+SSID: Administrativo
+Senha: 2904255029042550
+
+SSID: Pedagogico
+Senha: 0552409205524092
+
+SSID: Visitantes
+Senha: escola29042550
+----------------------------------------
+
+29341450 - ESCOLA MUNICIPAL 1º GRAU SAO JOSE
+
+SSID: Administrativo
+Senha: 2934145029341450
+
+SSID: Pedagogico
+Senha: 0541439205414392
+
+SSID: Visitantes
+Senha: escola29341450
+----------------------------------------
+
+29369720 - ESCOLA BATISTA FILHOS DE SIAO
+
+SSID: Administrativo
+Senha: 2936972029369720
+
+SSID: Pedagogico
+Senha: 0279639202796392
+
+SSID: Visitantes
+Senha: escola29369720
+----------------------------------------
+
+29379997 - CENTRO SOCIAL NANITA LACERDA MAGALHAES
+
+SSID: Administrativo
+Senha: 2937999729379997
+
+SSID: Pedagogico
+Senha: 7999739279997392
+
+SSID: Visitantes
+Senha: centro29379997
+----------------------------------------
+
+29396530 - CRECHE MUNICIPAL GILDETE DE SOUZA VIANA
+
+SSID: Administrativo
+Senha: 2939653029396530
+
+SSID: Pedagogico
+Senha: 0356939203569392
+
+SSID: Visitantes
+Senha: creche29396530
+----------------------------------------
+
+29396549 - CRECHE MUNICIPAL ANTONIO CARLOS MAGALHAES
+
+SSID: Administrativo
+Senha: 2939654929396549
+
+SSID: Pedagogico
+Senha: 9456939294569392
+
+SSID: Visitantes
+Senha: creche29396549
+----------------------------------------
+
+29409659 - ESCOLA BATISTA
+
+SSID: Administrativo
+Senha: 2940965929409659
+
+SSID: Pedagogico
+Senha: 9569049295690492
+
+SSID: Visitantes
+Senha: escola29409659
+----------------------------------------
+
+29418950 - ESCOLA MUNICIPAL DAMAZIO GONZAGA DE SENA
+
+SSID: Administrativo
+Senha: 2941895029418950
+
+SSID: Pedagogico
+Senha: 0598149205981492
+
+SSID: Visitantes
+Senha: escola29418950
+----------------------------------------
+
+29418976 - ESCOLA MUNICIPAL ALMIR PEREIRA BESSA
+
+SSID: Administrativo
+Senha: 2941897629418976
+
+SSID: Pedagogico
+Senha: 6798149267981492
+
+SSID: Visitantes
+Senha: escola29418976
+----------------------------------------
+
+29423155 - ESCOLA COMUNITARIA NOVA VIDA
+
+SSID: Administrativo
+Senha: 2942315529423155
+
+SSID: Pedagogico
+Senha: 5513249255132492
+
+SSID: Visitantes
+Senha: escola29423155
+----------------------------------------
+
+29441900 - ESCOLA PROJETO FONTE DO SABER
+
+SSID: Administrativo
+Senha: 2944190029441900
+
+SSID: Pedagogico
+Senha: 0091449200914492
+
+SSID: Visitantes
+Senha: escola29441900
+----------------------------------------
+
+29448379 - COLEGIO MUNICIPAL ESDRAS ROCHA
+
+SSID: Administrativo
+Senha: 2944837929448379
+
+SSID: Pedagogico
+Senha: 9738449297384492
+
+SSID: Visitantes
+Senha: colegio29448379
+----------------------------------------
+
+29456177 - CRECHE MUNICIPAL LIONS CLUBE
+
+SSID: Administrativo
+Senha: 2945617729456177
+
+SSID: Pedagogico
+Senha: 7716549277165492
+
+SSID: Visitantes
+Senha: creche29456177
+----------------------------------------
+
+29463599 - CENTRO MUNICIPAL DE EDUCACAO INFANTIL MARIA ALCIONE MALAQUIAS BARRETO
+
+SSID: Administrativo
+Senha: 2946359929463599
+
+SSID: Pedagogico
+Senha: 9953649299536492
+
+SSID: Visitantes
+Senha: centro29463599
+----------------------------------------
+
+29482330 - CENTRO MUNICIPAL DE EDUCACAO INFANTIL PROFESSORA MARINEIDE NUNES DE BRITO
+
+SSID: Administrativo
+Senha: 2948233029482330
+
+SSID: Pedagogico
+Senha: 0332849203328492
+
+SSID: Visitantes
+Senha: centro29482330
+----------------------------------------
+
+29649625 - ESCOLA MUNICIPAL RAUL MARCAL DA SILVA
+
+SSID: Administrativo
+Senha: 2964962529649625
+
+SSID: Pedagogico
+Senha: 5269469252694692
+
+SSID: Visitantes
+Senha: escola29649625
+----------------------------------------
+
+29666627 - CRECHE MUNICIPAL DR ZILDA ARNS NEWMANN
+
+SSID: Administrativo
+Senha: 2966662729666627
+
+SSID: Pedagogico
+Senha: 7266669272666692
+
+SSID: Visitantes
+Senha: creche29666627
+----------------------------------------
+
+15181642 - ESCOLA MUNICIPAL ALANA DE SOUZA BARBOSA I
+
+SSID: Administrativo
+Senha: 1518164215181642
+
+SSID: Pedagogico
+Senha: 2461815124618151
+
+SSID: Visitantes
+Senha: escola15181642
+----------------------------------------
+
+15181669 - ESCOLA MUNICIPAL SANTO AGOSTINHO DA ALDEIA
+
+SSID: Administrativo
+Senha: 1518166915181669
+
+SSID: Pedagogico
+Senha: 9661815196618151
+
+SSID: Visitantes
+Senha: escola15181669
+----------------------------------------
+
+15181677 - ESCOLA MUNICIPAL LIONS CLUBE DE BELEM
+
+SSID: Administrativo
+Senha: 1518167715181677
+
+SSID: Pedagogico
+Senha: 7761815177618151
+
+SSID: Visitantes
+Senha: escola15181677
+----------------------------------------
+
+15181685 - ESCOLA MUNICIPAL CRISTO REDENTOR
+
+SSID: Administrativo
+Senha: 1518168515181685
+
+SSID: Pedagogico
+Senha: 5861815158618151
+
+SSID: Visitantes
+Senha: escola15181685
+----------------------------------------
+
+15181693 - ESCOLA MUNICIPAL VISCONDE DE INHAUMA
+
+SSID: Administrativo
+Senha: 1518169315181693
+
+SSID: Pedagogico
+Senha: 3961815139618151
+
+SSID: Visitantes
+Senha: escola15181693
+----------------------------------------
+
+15181723 - ESCOLA MUNICIPAL NOVA ESPERANCA
+
+SSID: Administrativo
+Senha: 1518172315181723
+
+SSID: Pedagogico
+Senha: 3271815132718151
+
+SSID: Visitantes
+Senha: escola15181723
+----------------------------------------
+
+15181740 - ESCOLA MUNICIPAL BETINHO
+
+SSID: Administrativo
+Senha: 1518174015181740
+
+SSID: Pedagogico
+Senha: 0471815104718151
+
+SSID: Visitantes
+Senha: escola15181740
+----------------------------------------
+
+15181766 - ESCOLA MUNICIPAL DE EDUCACAO DO CAMPO SAO JOSE
+
+SSID: Administrativo
+Senha: 1518176615181766
+
+SSID: Pedagogico
+Senha: 6671815166718151
+
+SSID: Visitantes
+Senha: escola15181766
+----------------------------------------
+
+15181774 - ESCOLA MUNICIPAL SAO JOAO PAULO II
+
+SSID: Administrativo
+Senha: 1518177415181774
+
+SSID: Pedagogico
+Senha: 4771815147718151
+
+SSID: Visitantes
+Senha: escola15181774
+----------------------------------------
+
+15181782 - ESCOLA MUNICIPAL JOAO NELSON RIBEIRO I
+
+SSID: Administrativo
+Senha: 1518178215181782
+
+SSID: Pedagogico
+Senha: 2871815128718151
+
+SSID: Visitantes
+Senha: escola15181782
+----------------------------------------
+
+15181820 - ESCOLA MUNICIPAL HONORATO FILGUEIRAS I
+
+SSID: Administrativo
+Senha: 1518182015181820
+
+SSID: Pedagogico
+Senha: 0281815102818151
+
+SSID: Visitantes
+Senha: escola15181820
+----------------------------------------
+
+15181847 - ESCOLA MUNICIPAL MARIA DA CONCEICAO DE SOUZA
+
+SSID: Administrativo
+Senha: 1518184715181847
+
+SSID: Pedagogico
+Senha: 7481815174818151
+
+SSID: Visitantes
+Senha: escola15181847
+----------------------------------------
+
+15181855 - ESCOLA MUNICIPAL FAVEIRA
+
+SSID: Administrativo
+Senha: 1518185515181855
+
+SSID: Pedagogico
+Senha: 5581815155818151
+
+SSID: Visitantes
+Senha: escola15181855
+----------------------------------------
+
+15181863 - ESCOLA MUNICIPAL ALANA DE SOUZA BARBOSA II
+
+SSID: Administrativo
+Senha: 1518186315181863
+
+SSID: Pedagogico
+Senha: 3681815136818151
+
+SSID: Visitantes
+Senha: escola15181863
+----------------------------------------
+
+15181871 - ESCOLA MUNICIPAL SANTA RITA DE CASSIA
+
+SSID: Administrativo
+Senha: 1518187115181871
+
+SSID: Pedagogico
+Senha: 1781815117818151
+
+SSID: Visitantes
+Senha: escola15181871
+----------------------------------------
+
+15181880 - ESCOLA MUNICIPAL VERDEJANTE I
+
+SSID: Administrativo
+Senha: 1518188015181880
+
+SSID: Pedagogico
+Senha: 0881815108818151
+
+SSID: Visitantes
+Senha: escola15181880
+----------------------------------------
+
+15181979 - ESCOLA MUNICIPAL NOSSA SENHORA APARECIDA
+
+SSID: Administrativo
+Senha: 1518197915181979
+
+SSID: Pedagogico
+Senha: 9791815197918151
+
+SSID: Visitantes
+Senha: escola15181979
+----------------------------------------
+
+15181790 - ESCOLA MUNICIPAL FRANCISCO DE ASSIS
+
+SSID: Administrativo
+Senha: 1518179015181790
+
+SSID: Pedagogico
+Senha: 0971815109718151
+
+SSID: Visitantes
+Senha: escola15181790
+----------------------------------------
+
+15181634 - ESCOLA MUNICIPAL SAO FRANCISCO DE ASSIS
+
+SSID: Administrativo
+Senha: 1518163415181634
+
+SSID: Pedagogico
+Senha: 4361815143618151
+
+SSID: Visitantes
+Senha: escola15181634
+----------------------------------------
+
+15172392 - ESCOLA MUNICIPAL DE EDUCACAO DO CAMPO SEBASTIAO DOS SANTOS QUARESMA
+
+SSID: Administrativo
+Senha: 1517239215172392
+
+SSID: Pedagogico
+Senha: 2932715129327151
+
+SSID: Visitantes
+Senha: escola15172392
+----------------------------------------
+
+15181731 - ESCOLA MUNICIPAL ANETE MONTEIRO RODRIGUES
+
+SSID: Administrativo
+Senha: 1518173115181731
+
+SSID: Pedagogico
+Senha: 1371815113718151
+
+SSID: Visitantes
+Senha: escola15181731
+----------------------------------------
+
+15181936 - ESCOLA MUNICIPAL PROFESSORA JOANA DARC GUIMARAES DE OLIVEIRA
+
+SSID: Administrativo
+Senha: 1518193615181936
+
+SSID: Pedagogico
+Senha: 6391815163918151
+
+SSID: Visitantes
+Senha: escola15181936
+----------------------------------------
+
+15181901 - ESCOLA MUNICIPAL PROFESSORA PERPETUO SOCORRO JESUS FIGUEIREDO
+
+SSID: Administrativo
+Senha: 1518190115181901
+
+SSID: Pedagogico
+Senha: 1091815110918151
+
+SSID: Visitantes
+Senha: escola15181901
+----------------------------------------

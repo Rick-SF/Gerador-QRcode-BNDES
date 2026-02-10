@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QR Wi-Fi (Administrativo / Pedagógico / Visitantes)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <h1>Gerador de QR Code Wi-Fi</h1>
+      <p>Digite ou cole o INEP da escola e os QR Codes serão preenchidos automaticamente.</p>
+    </header>
+
+    <section class="selector">
+      <label for="inepSearch">Digite ou cole o INEP</label>
+      <div class="comboInput" id="inepCombo">
+        <input
+          type="search"
+          id="inepSearch"
+          placeholder="Ex.: 15005771"
+          autocomplete="off"
+          role="combobox"
+          aria-haspopup="listbox"
+          aria-expanded="false"
+        />
+        <button
+          type="button"
+          class="comboToggle"
+          id="inepToggle"
+          aria-label="Mostrar lista de INEPs"
+        ></button>
+        <div class="comboList" id="inepDropdown" role="listbox" hidden></div>
+      </div>
+
+    </section>
+
+    <section class="grid" id="cards"></section>
+
+    <footer class="foot">
+      <small>Formato do QR: <code>WIFI:T:WPA;S:SSID;P:SENHA;;</code></small>
+    </footer>
+  </main>
+
+  <!-- Lib QRCode (CDN). Se sua rede não tiver internet, veja a seção "Sem internet". -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
